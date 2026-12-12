@@ -1,4 +1,4 @@
-# Research checkpoint · Cubic relative distance
+# Conjecture: cubic relative distance at weight 30
 
 **Open question.** The cubic minimum outside the complete minimum span is either **30 or 32**. The reviewed computation excludes weights 24, 26 and 28, and an explicit original weight-32 witness supplies the upper bound. The ordinary cubic CSS code has parameters `[[1024,96,16]]`.
 
