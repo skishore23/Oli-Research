@@ -21,6 +21,7 @@ Comparative performance has separate evidence. In the Latin-square comparison, a
 - [Lean catalog](formal/README.md) lists the exact claims admitted through the repository's review and publication checks.
 - [Studies](studies/README.md) links to reviewed studies and historical reports by topic.
 - [Research under review](conjectures/README.md) identifies the checked results and open questions in each dossier.
+- [Cubic constraint composition](conjectures/cubic-relative-distance/README.md) gives a public replay of a labelled deduction and a weight-32 witness, plus the reviewed search coverage and open weight-30 cases.
 - [Research archive](archive/README.md) preserves earlier results, comparisons, corrections, and release history.
 
 Use the reproduction instructions in each study. Cite the study and the commit or release used. Counterexamples, reproduction reports, and pointers to prior work are welcome. [Publication rules](formal/CONTRIBUTING.md) · [Citation metadata](CITATION.cff) · [Issue tracker](https://github.com/skishore23/emergent-discoveries/issues)

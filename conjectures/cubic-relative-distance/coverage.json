@@ -1,0 +1,611 @@
+{
+  "source_commit": "17ff6d47a6ee45bbde59bee0c64e128b54c63b70",
+  "original_native_source_sha256": "60a01d054c4cf2c2b0267418a19ddd5b2af92541add12cc34503dcb363902e56",
+  "scope_review_sha256": "afd9f05310090ef549d54757684d3290e435d1402b6d11141a619aa57d4d39f4",
+  "reviewed_internal_receipts": {
+    "24": {
+      "status": "ORIGINAL_WEIGHT24_OUTSIDE_MINIMUM_SPAN_EXCLUDED",
+      "sha256": "ad03f54bf2b5406589b0299f608c376d267f20faacfb0d095f9b7e119a12a7f0"
+    },
+    "26": {
+      "status": "ORIGINAL_WEIGHT26_OUTSIDE_MINIMUM_SPAN_EXCLUDED",
+      "sha256": "ad90e72d087577d5bb7e5d095b41b20b43d56c2946c6f73c1aba7d92fafb37d7"
+    },
+    "28": {
+      "status": "ORIGINAL_WEIGHT28_OUTSIDE_MINIMUM_SPAN_EXCLUDED",
+      "sha256": "fd10ae1126888651466d62a738ded7c8fb7b9172d3f9207ba20cefb8028c7702"
+    },
+    "30": {
+      "status": "PARTIAL_ORIGINAL_WEIGHT30_OUTSIDE_MINIMUM_SPAN_COVERAGE",
+      "sha256": "231067ea61cb4a51b29e40c8a3b5489da580cf75fce96fbe2430ae27b69c75f9"
+    }
+  },
+  "relative_interval": [
+    30,
+    32
+  ],
+  "cap30_dispositions": {
+    "2": "EXCLUDED",
+    "4": "OPEN",
+    "6": "EXCLUDED",
+    "8": "EXCLUDED"
+  },
+  "cap30_maximum_four_closed_roots": 152,
+  "cap30_maximum_four_registered_roots": 247,
+  "cap30_maximum_four_open_roots": [
+    {
+      "id": "fresh-n19-11",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 45,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n19-13",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 35,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n19-14",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 29,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n18-11",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 53,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n18-13",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 21,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n18-14",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 56,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n17-01",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 31,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n17-11",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 45,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n17-13",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 34,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n17-14",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 33,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n17-15",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 31,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n16-01",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 26,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n16-11",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 55,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n16-13",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 68,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n16-14",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 37,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n16-15",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 51,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n15-01",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 24,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n15-05",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 40,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n15-11",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 33,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n15-13",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 28,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n15-14",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 34,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n15-15",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 39,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n14-01",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 34,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n14-05",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 16,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n14-10",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 24,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n14-11",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 40,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n14-13",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 54,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n14-14",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 51,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n14-15",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 21,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n13-01",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 34,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n13-05",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 31,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n13-08",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 25,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n13-10",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 31,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n13-11",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 37,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n13-13",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 57,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n13-14",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 25,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n13-15",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 41,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n12-01",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 39,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n12-02",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 41,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n12-05",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 41,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n12-06",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 53,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n12-08",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 21,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n12-10",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 45,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n12-11",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 58,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n12-12",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 27,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n12-13",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 40,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n12-14",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 42,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n12-15",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 54,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n11-01",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 39,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n11-02",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 46,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n11-03",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 33,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n11-05",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 40,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n11-06",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 50,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n11-08",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 31,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n11-10",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 27,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n11-11",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 51,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n11-12",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 30,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n11-13",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 42,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n11-14",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 36,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n11-15",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 48,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n10-00",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 33,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n10-01",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 40,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n10-02",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 39,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n10-03",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 43,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n10-05",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 59,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n10-06",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 36,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n10-07",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 41,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n10-08",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 46,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n10-09",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 26,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n10-10",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 47,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n10-11",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 36,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n10-12",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 49,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n10-13",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 36,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n10-14",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 51,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n10-15",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 63,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n10-16",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 24,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n09-00",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 42,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n09-01",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 37,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n09-02",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 42,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n09-03",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 45,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n09-04",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 45,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n09-05",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 63,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n09-06",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 44,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n09-07",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 47,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n09-08",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 41,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n09-09",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 57,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n09-10",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 48,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n09-11",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 41,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n09-12",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 45,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n09-13",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 56,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n09-14",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 44,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n09-15",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 49,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n09-16",
+      "status": "CHECKED_PREFIX_OPEN",
+      "retained_ordered_states": 25,
+      "next_packet_bound_and_unreplayed": false
+    },
+    {
+      "id": "fresh-n09-17",
+      "status": "AWAITING_INITIAL_REPLAY",
+      "retained_ordered_states": 1,
+      "next_packet_bound_and_unreplayed": true
+    },
+    {
+      "id": "fresh-n09-18",
+      "status": "AWAITING_INITIAL_REPLAY",
+      "retained_ordered_states": 1,
+      "next_packet_bound_and_unreplayed": true
+    }
+  ],
+  "cap30_maximum_four_frontier_sha256": "220150a84ecb482d37f1f06fb7d786827178fc2550be2ccd02e8db83eb60c45e",
+  "weight30_witness_status": "NO_VERIFIED_WITNESS_AT_CHECKPOINT",
+  "prior_relative_lower_bound": 24,
+  "prior_relative_lower_bound_receipt_sha256": "6150c6a0a0187928f66f369ba16f11f1b402a9da3e86b6582bff68e3e3c0b9fa"
+}
