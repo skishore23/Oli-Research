@@ -17,6 +17,12 @@ Each entry links to the result and states the scope of the available evidence. T
 | [Seven-cycle Shannon capacity](seven-cycle-capacity/README.md) | Executable code certificate at power 700. Full Lean independence proof and outside replay are pending. |
 | [Storage on folded odd cubes](odd-folded-cube-storage/README.md) | Scoped Lean bounds in dimensions seven and nine and exact finite replays. The dimension-uniform paper argument is pending formal verification. [Scalar rule classification](odd-folded-cube-storage/scalar/README.md) |
 
+## Quantum codes
+
+| Project | Evidence |
+| --- | --- |
+| [Cubic relative distance and constraint composition](cubic-relative-distance/README.md) | Reviewed computational exclusions through weight 28 outside the complete minimum span. The interval is [30,32], with 95 maximum-four roots still open at weight 30. The public replay checks the worked composition and the weight-32 witness. |
+
 ## Strict circle charts
 
 | Project | Evidence |
