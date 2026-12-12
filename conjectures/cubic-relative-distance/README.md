@@ -16,7 +16,7 @@ Over the binary field, let `H` have the original check rows, `K = ker(H)`, and `
 
 ## Reviewed computational coverage
 
-The original weight-24 search exhausted its remaining 133 marked roots in 14,484,296 independently checked records. The earlier class certificates complete that shell. Subsequent internal replays close the weight-26 and weight-28 shells. At weight 30, adding an original weight-16 row with at least nine common sites would produce a shorter cycle in the same relative problem. Thus every remaining candidate has maximum even check intersection two, four, six or eight.
+The shell search starts from a previously verified relative lower bound of 24. The original weight-24 search exhausted its remaining 133 marked roots in 14,484,296 independently checked records. The earlier class certificates complete that shell. Subsequent internal replays close the weight-26 and weight-28 shells. At weight 30, adding an original weight-16 row with at least nine common sites would produce a shorter cycle in the same relative problem. Thus every remaining candidate has maximum even check intersection two, four, six or eight.
 
 | Maximum intersection at weight 30 | Status | Checked coverage |
 | --- | --- | --- |

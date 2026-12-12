@@ -605,5 +605,7 @@
     }
   ],
   "cap30_maximum_four_frontier_sha256": "220150a84ecb482d37f1f06fb7d786827178fc2550be2ccd02e8db83eb60c45e",
-  "weight30_witness_status": "NO_VERIFIED_WITNESS_AT_CHECKPOINT"
+  "weight30_witness_status": "NO_VERIFIED_WITNESS_AT_CHECKPOINT",
+  "prior_relative_lower_bound": 24,
+  "prior_relative_lower_bound_receipt_sha256": "6150c6a0a0187928f66f369ba16f11f1b402a9da3e86b6582bff68e3e3c0b9fa"
 }
