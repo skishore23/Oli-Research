@@ -1,8 +1,8 @@
-# The somewhere-dense point-picking game · proof dossier
+# Conjecture: an undetermined somewhere-dense point-picking game in ZFC
 
 At an open-point history, fix the proposed point-picker strategy and let it respond to every legal open offer. Its possible replies meet each nonempty open set, since that set itself is a legal offer. For example, if an offer \(V\) elicits \(x\), an occurrence of \(x\) in the simulated dense-set game can be turned back into a legal open-point round by replaying \(V\). The proof below makes both strategy quantifiers hold on the same open subspace. The paper argument and complete Lean proof are available for review.
 
-In each round the first player names a nonempty open set and the second player chooses a point in it. The first player wins if the closure of the selected points has nonempty interior. An undetermined game has a losing play against each proposed strategy of either player. Juhász's problem Y3 asks about the dense and/or the somewhere-dense versions. The displayed question at the end of his companion article uses the dense payoff. [Problem section, Y3, p. 416](https://topology.nipissingu.ca/tp/reprints/v10/tp10213.pdf#page=5) · [Game definitions and discussion](https://topology.nipissingu.ca/tp/reprints/v10/tp10112s.pdf#page=8)
+In each round the first player names a nonempty open set and the second player chooses a point in it. The first player wins if the closure of the selected points has nonempty interior. An undetermined game has a losing play against each proposed strategy of either player. Juhász's problem Y3 asks about the dense and/or the somewhere-dense versions. The displayed question at the end of his companion article uses the dense payoff. [Problem section, Y3, p. 416](https://topology.nipissingu.ca/tp/reprints/v10/tp10213.pdf#page=5) · [Game definitions and discussion](https://topology.nipissingu.ca/tp/reprints/v10/tp10112.pdf#page=8)
 
 ## Paper argument
 
