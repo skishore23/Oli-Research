@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "Please cite this repository and the version of the research note used."
-title: "Emergent Discoveries"
+title: "Oli Research"
 authors:
-  - name: "Emergent Project"
+  - name: "Oli Project"
 version: 0.33.0
 date-released: 2026-12-07
-repository-code: "https://github.com/skishore23/emergent-discoveries"
+repository-code: "https://github.com/skishore23/Oli-Research"
 license: MIT
-abstract: "Reproducible research notes, executable witnesses, and independent checks from Emergent."
+abstract: "Reproducible research notes, executable witnesses, and independent checks from Oli."
