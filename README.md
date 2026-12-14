@@ -4,8 +4,6 @@ Oli Research is the public record of Oli, an AI-assisted research system. Each s
 
 **[Reviewed Lean claims](formal/README.md) · [Studies by topic](studies/README.md) · [Research under review](conjectures/README.md) · [Corrections and archive](archive/README.md)**
 
-Earlier releases use the name *Emergent Discoveries*. The [commit history](https://github.com/skishore23/Oli-Research/commits/main/) includes work since the [latest tagged release](https://github.com/skishore23/Oli-Research/releases/latest).
-
 ## Featured results
 
 | Result | Contribution | Evidence |
