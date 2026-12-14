@@ -1,6 +1,10 @@
-# Emergent Discoveries
+# Oli Research
 
-A public record of AI-assisted mathematical research, with proofs and computations readers can check. Emergent's research system is private. This repository provides the statements, worked examples, proof sources, and replay instructions.
+Oli Research is the public record of Oli, an AI-assisted research system. Each study starts from a mathematical question and provides evidence readers can inspect or reproduce. The system itself is private.
+
+**[Reviewed Lean claims](formal/README.md) · [Studies by topic](studies/README.md) · [Research under review](conjectures/README.md) · [Corrections and archive](archive/README.md)**
+
+Earlier releases use the name *Emergent Discoveries*. The [commit history](https://github.com/skishore23/Oli-Research/commits/main/) includes work since the [latest tagged release](https://github.com/skishore23/Oli-Research/releases/latest).
 
 ## Featured results
 
@@ -16,12 +20,15 @@ These cases show how the project connects existing mathematics to an external qu
 
 Comparative performance has separate evidence. In the Latin-square comparison, all five arms solved all 16 masked cases in each of three blocks. The experiment found no advantage from theorem reuse on that workload. The archive also retains failed approaches and corrections, including the four-cycle that refuted the original universal claim about binary transport. [Matched comparison](studies/latin-witness-capacity/data/five-arm-summary.json) · [Binary transport correction](studies/binary-periodic-transport/ERRATUM.md)
 
-## Browse, reproduce, or cite
+## How to read the evidence
 
 - [Lean catalog](formal/README.md) lists the exact claims admitted through the repository's review and publication checks.
 - [Studies](studies/README.md) links to reviewed studies and historical reports by topic.
 - [Research under review](conjectures/README.md) identifies the checked results and open questions in each dossier.
-- [Cubic constraint composition](conjectures/cubic-relative-distance/README.md) gives a public replay of a labelled deduction and a weight-32 witness, plus the reviewed search coverage and open weight-30 cases.
+  - [Somewhere-dense point-picking](conjectures/somewhere-dense-point-picking/README.md) includes a Lean replay. Publication and priority review remain open.
+  - [Cubic constraint composition](conjectures/cubic-relative-distance/README.md) includes a weight-32 witness and identifies the open weight-30 cases.
 - [Research archive](archive/README.md) preserves earlier results, comparisons, corrections, and release history.
 
-Use the reproduction instructions in each study. Cite the study and the commit or release used. Counterexamples, reproduction reports, and pointers to prior work are welcome. [Publication rules](formal/CONTRIBUTING.md) · [Citation metadata](CITATION.cff) · [Issue tracker](https://github.com/skishore23/emergent-discoveries/issues)
+## Reproduce or cite a result
+
+Follow the reproduction instructions in the study. Cite its title and the exact commit or release you used. The [citation file](CITATION.cff) identifies the latest tagged release. Counterexamples, reproduction reports, and pointers to prior work are welcome. [Publication rules](formal/CONTRIBUTING.md) · [Issue tracker](https://github.com/skishore23/Oli-Research/issues)
