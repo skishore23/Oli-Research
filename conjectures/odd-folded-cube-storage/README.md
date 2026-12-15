@@ -1,8 +1,10 @@
 # Conjecture: Storage bounds on antipodal folded odd cubes
 
-This is a mathematical proof draft for a dimension-uniform bound. The one-cross lemma and the individual bounds for dimensions seven and nine are the scoped Lean claims. The dimension-uniform upper bound for every odd folded cube ($2k+1 \ge 3$) is now kernel-verified as a standalone [reviewed Lean study](../../studies/odd-folded-cube-uniform/README.md) (extending the earlier [recovery-entropy study](../../studies/recovery-entropy-certificates/README.md)). Matching storage-code constructions remain open.
+**Open question.** Can a storage code attain the upper bound in every odd dimension? In dimension seven the known binary code stores 36 bits on 64 vertices. The upper bound is 38.
 
-For $k\ge 2$, put $n=2^{2k}$, and write $2s$ for an even integer nearest $k$. The proposed bound for the antipodal folded $(2k+1)$-cube is
+The [reviewed Lean study](../../studies/odd-folded-cube-uniform/README.md) proves the upper bound for every odd dimension $2k+1$ with $k \ge 1$. The [recovery-entropy study](../../studies/recovery-entropy-certificates/README.md) gives the underlying recovery argument and the earlier bounds for dimensions seven and nine. This dossier explains the construction of the upper bound and the remaining gap.
+
+For $k\ge 2$, put $n=2^{2k}$, and write $2s$ for an even integer nearest $k$. The upper bound for the antipodal folded $(2k+1)$-cube is
 
 $$
 h(V)\ \le\ \frac n2+\frac12\binom{2s}{s}\binom{2k-2s}{k-s}.
@@ -33,7 +35,6 @@ Among the vertices of $J^\ast$, the only ones in the closed neighborhood of $P$ 
 $$
 |S|+|T|=n-|J^\ast|-|D|.
 $$
-
 
 To choose $D$, fix a block of $2s$ coordinates and take all $k$-sets containing more than $s$ of them. Two such sets have at least two coordinates of that block in common. Complement interchanges strict majorities and strict minorities, leaving exactly $\binom{2s}{s}\binom{2k-2s}{k-s}$ ties. Thus $|D|$ is half the count of middle-layer sets after subtracting the ties, and substitution gives the stated formula. The even block nearest $k$ minimizes the tie count among these majority families. Stirling's formula gives the asymptotic expression.
 
