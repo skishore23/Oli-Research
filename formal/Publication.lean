@@ -23,6 +23,8 @@ import Publication.StructuralRounding.Spec
 import Publication.StructuralRounding.Proof
 import Publication.PhaseQuotient.Spec
 import Publication.PhaseQuotient.Proof
+import Publication.OddFoldedCubeUniform.Spec
+import Publication.OddFoldedCubeUniform.Proof
 
 #publication_check latinCapacity : LatinSpec.statement
 #publication_check twoRingRepair : RingSpec.statement
@@ -35,3 +37,4 @@ import Publication.PhaseQuotient.Proof
 #publication_check Emergent.SymmetricRank.nativeDiagonalFiberRankEquality_proved : Emergent.SymmetricRank.NativeDiagonalFiberRankEquality
 #publication_check StructuralRounding.result : StructuralRounding.statement
 #publication_check Emergent.RepresentationObstruction.result : Emergent.RepresentationObstruction.statement
+#publication_check OddFoldedCubeUniform.result : OddFoldedCubeUniform.statement

@@ -1,6 +1,6 @@
 # Conjecture: Storage bounds on antipodal folded odd cubes
 
-This is a mathematical proof draft for a dimension-uniform bound. The one-cross lemma and the individual bounds for dimensions seven and nine are the scoped Lean claims. The all-dimension combinatorial specialization described here awaits its own Lean proof. The exact replay checks dimensions 5 through 17. [Lean study](../../studies/recovery-entropy-certificates/README.md)
+This is a mathematical proof draft for a dimension-uniform bound. The one-cross lemma and the individual bounds for dimensions seven and nine are the scoped Lean claims. The dimension-uniform upper bound for every odd folded cube ($2k+1 \ge 3$) is now kernel-verified as a standalone [reviewed Lean study](../../studies/odd-folded-cube-uniform/README.md) (extending the earlier [recovery-entropy study](../../studies/recovery-entropy-certificates/README.md)). Matching storage-code constructions remain open.
 
 For $k\ge 2$, put $n=2^{2k}$, and write $2s$ for an even integer nearest $k$. The proposed bound for the antipodal folded $(2k+1)$-cube is
 

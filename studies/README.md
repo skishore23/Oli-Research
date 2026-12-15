@@ -4,7 +4,7 @@ The [Lean catalog](../formal/README.md) gives the precise reviewed statements. T
 
 ## Reviewed Lean claims
 
-**Information and representation.** [Chronological replay memory](chronological-replay-memory/README.md) · [Joint finite-state replay](finite-shared-state-replay/README.md) · [Recovery entropy](recovery-entropy-certificates/README.md) · [Diagonal-fiber rank for symmetric parity](symmetric-parity-fiber/README.md) · [Folded 5-cube storage upper bound](folded-cube-storage/README.md)
+**Information and representation.** [Chronological replay memory](chronological-replay-memory/README.md) · [Joint finite-state replay](finite-shared-state-replay/README.md) · [Recovery entropy](recovery-entropy-certificates/README.md) · [Diagonal-fiber rank for symmetric parity](symmetric-parity-fiber/README.md) · [Folded 5-cube storage upper bound](folded-cube-storage/README.md) · [Dimension-uniform odd folded-cube storage](odd-folded-cube-uniform/README.md)
 
 **Exact search and repair.** [Latin-square query capacity](latin-witness-capacity/README.md) · [Two assigned rings](two-assigned-ring-repair/README.md) · [Force calibration](passive-force-calibration/README.md) · [Shared-role rounding](structural-rounding/README.md) · [Phase-quotient reachability](phase-quotient-obstruction/README.md) · [Five-halves chart obstruction](native-five-halves-obstruction/README.md)
 

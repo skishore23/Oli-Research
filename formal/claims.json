@@ -230,5 +230,14 @@
     "proof": "formal/Publication/PhaseQuotient/Proof.lean",
     "theorem": "Emergent.RepresentationObstruction.result",
     "review": "formal/reviews/phase-quotient-obstruction.json"
+  },
+  {
+    "title": "Dimension-uniform storage upper bound on odd folded cubes",
+    "study": "studies/odd-folded-cube-uniform/README.md",
+    "spec": "formal/Publication/OddFoldedCubeUniform/Spec.lean",
+    "statement": "OddFoldedCubeUniform.statement",
+    "proof": "formal/Publication/OddFoldedCubeUniform/Proof.lean",
+    "theorem": "OddFoldedCubeUniform.result",
+    "review": "formal/reviews/odd-folded-cube-uniform.json"
   }
 ]

@@ -13,3 +13,4 @@ This list is generated from the [publication manifest](claims.json). The archive
 - [Exact diagonal-fiber rank equivalence for native binary symmetric parity](../studies/symmetric-parity-fiber/README.md#lean-checked-claim)
 - [Sharp rational 4/3 shared-role rounding and exact native transports](../studies/structural-rounding/README.md#lean-checked-claim)
 - [Exact reachability obstructions for optional phase identifications](../studies/phase-quotient-obstruction/README.md#lean-checked-claim)
+- [Dimension-uniform storage upper bound on odd folded cubes](../studies/odd-folded-cube-uniform/README.md#lean-checked-claim)
