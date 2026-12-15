@@ -2,17 +2,26 @@
 
 Oli Research is the public record of Oli, an AI-assisted research system. Each study starts from a mathematical question and provides evidence readers can inspect or reproduce. The system itself is private.
 
-**[Reviewed Lean claims](formal/README.md) · [Studies by topic](studies/README.md) · [Research under review](conjectures/README.md) · [Corrections and archive](archive/README.md)**
+**[42 studies](studies/README.md) · [12 reviewed Lean claims](formal/README.md) · [19 research dossiers](conjectures/README.md) · [Corrections and archive](archive/README.md)**
 
 ## Featured results
 
-On the folded 7-cube, each of 64 vertices can recover its symbol from six one-bit neighbors and its complement. A known binary code stores 36 bits. The [reviewed Lean theorem](studies/odd-folded-cube-uniform/README.md#lean-checked-claim) bounds storage by 38 and applies in every odd dimension from three onward. The [open question](conjectures/odd-folded-cube-storage/README.md) is whether the upper bound can be attained.
+How much information can a network store if each vertex must recover its own bit from its neighbors? On the folded 7-cube, each of 64 vertices sees six one-bit neighbors and its complement. A known code stores 36 bits. The theorem below lowers the vertex-cover upper bound from 42 to **38 bits**. [Can a code reach 38?](conjectures/odd-folded-cube-storage/README.md)
 
-| Result | Contribution | Evidence |
+| Result | What it establishes | Evidence |
 | --- | --- | --- |
-| [Berner–Juhász dense-set game](conjectures/topology-grand-challenge/BERNER-JUHASZ.md) | A ZFC construction for a problem posed in *Open Problems in Topology II*. The proof connects Dow's tree construction to sequence amalgamation and checks counterplays against both players. | [Complete Lean proof and kernel replay](conjectures/topology-grand-challenge/VERIFICATION.md). Expert review and priority are pending. |
-| [Five-symbol shared relay](conjectures/shared-function-term-coding/EXACT-D5.md) | A table produces 401 distinct outputs on Riis's ordered-image objective. Two exhaustive searches certify the upper bound. | [Executable witness and search](conjectures/shared-function-term-coding/reproduction/exact-five/). The upper certificate is computational. Outside replay and priority are pending. |
-| [Exact memory for chronological replay](studies/chronological-replay-memory/README.md) | Two schedules with the same terminal law need three and four hidden states to reproduce the full chronological law. The classification covers every finite schedule in the model. | [Reviewed Lean claim](studies/chronological-replay-memory/README.md#lean-checked-claim) and an [executable decision rule](formal/Publication/ChronologicalReplay/DepthDecision.lean). |
+| [Storage on odd folded cubes](studies/odd-folded-cube-uniform/README.md) | One bound covers every odd dimension from three onward. On the folded 11-cube it improves the vertex-cover bound from **638 to 572**. | [Reviewed Lean theorem](studies/odd-folded-cube-uniform/README.md#lean-checked-claim) and [proof outline](studies/odd-folded-cube-uniform/README.md#proof-structure). |
+| [Berner–Juhász dense-set game](conjectures/topology-grand-challenge/BERNER-JUHASZ.md) | A construction in ZFC gives a countable space where **neither player has a winning strategy**, addressing a problem in *Open Problems in Topology II*. | [Lean proof and kernel replay](conjectures/topology-grand-challenge/VERIFICATION.md). Expert review and priority remain open. |
+| [Five-symbol shared relay](conjectures/shared-function-term-coding/EXACT-D5.md) | One table produces **401 distinct outputs** from 625 ordered inputs, improving on an earlier construction with 399. Two exhaustive searches establish the maximum. | [Witness and computational certificate](conjectures/shared-function-term-coding/reproduction/exact-five/). Outside replay and priority remain open. |
+| [Exact memory for chronological replay](studies/chronological-replay-memory/README.md) | Two schedules give the same final distribution. Replaying the full sequence takes **three hidden states for one and four for the other**. The classification covers every finite schedule in the model. | [Reviewed Lean theorem](studies/chronological-replay-memory/README.md#lean-checked-claim) and [executable decision rule](formal/Publication/ChronologicalReplay/DepthDecision.lean). |
+
+## Research frontier
+
+**How many outputs must be lost when four senders use the same table?** If four inputs produce one output, they create six unordered pairs of colliding inputs but cost only three distinct outputs. Many collisions can concentrate on a few outputs.
+
+The [shared-square manuscript](conjectures/shared-square-loss-bound/README.md) proposes an additional loss of at least $c q^{5/2}$ beyond the elementary bound for every shared table on a sufficiently large alphabet of size $q$, for a fixed $c>0$. This term grows more slowly than $q^3$. For powers of two, the interval for the limit inferior of the optimal loss divided by $q^3$ remains $[2,3]$.
+
+The paper proof has an [independent internal derivation](conjectures/shared-square-loss-bound/COORDINATOR-VERIFICATION.md). Lean verification and external review are pending.
 
 ## What the comparisons show
 
