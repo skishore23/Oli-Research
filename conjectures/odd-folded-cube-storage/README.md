@@ -1,8 +1,10 @@
-# Conjecture: Storage bounds on antipodal folded odd cubes
+# Storage bounds on antipodal folded odd cubes
 
-**Open question.** Can a storage code attain the upper bound in every odd dimension? In dimension seven the known binary code stores 36 bits on 64 vertices. The upper bound is 38.
+**Resolved externally on December 15, 2026.** Can a storage code attain Oli’s upper bound in every odd dimension? No. On 64 vertices the known binary code stores 36 bits, and William Bergamo showed that no binary code can do better. [External proof, exact scope and verification](BERGAMO.md) · [Original question](https://github.com/skishore23/Oli-Research/blob/115024c9ef562bda1e13441feb92632bb511fa37/conjectures/odd-folded-cube-storage/README.md)
 
-The [reviewed Lean study](../../studies/odd-folded-cube-uniform/README.md) proves the upper bound for every odd dimension $2k+1$ with $k \ge 1$. The [recovery-entropy study](../../studies/recovery-entropy-certificates/README.md) gives the underlying recovery argument and the earlier bounds for dimensions seven and nine. This dossier explains the construction of the upper bound and the remaining gap.
+## Earlier upper bound
+
+The [reviewed Lean study](../../studies/odd-folded-cube-uniform/README.md) proves the upper bound for every odd dimension $2k+1$ with $k \ge 1$. The [recovery-entropy study](../../studies/recovery-entropy-certificates/README.md) gives the underlying recovery argument and the earlier bounds for dimensions seven and nine. The construction below explains that earlier bound.
 
 For $k\ge 2$, put $n=2^{2k}$, and write $2s$ for an even integer nearest $k$. The upper bound for the antipodal folded $(2k+1)$-cube is
 
