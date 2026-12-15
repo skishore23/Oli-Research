@@ -1,4 +1,4 @@
-# Storage bounds on antipodal folded odd cubes
+# Conjecture: Attaining the earlier odd folded-cube bound (resolved externally)
 
 **Resolved externally on December 15, 2026.** Can a storage code attain Oli’s upper bound in every odd dimension? No. On 64 vertices the known binary code stores 36 bits, and William Bergamo showed that no binary code can do better. [External proof, exact scope and verification](BERGAMO.md) · [Original question](https://github.com/skishore23/Oli-Research/blob/115024c9ef562bda1e13441feb92632bb511fa37/conjectures/odd-folded-cube-storage/README.md)
 
