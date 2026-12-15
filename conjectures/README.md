@@ -43,6 +43,7 @@ Each entry links to the result and states the scope of the available evidence. T
 | [Joint singleton recovery and collision moments](joint-cycle-singleton-moment/README.md) | Separate Lean replay of the stated simultaneous bounds and constructions. |
 | [Semilinear square image deficit](semilinear-square-image-gap/README.md) | Replayed Lean bound for the semilinear class. |
 | [Symmetric square image deficit](symmetric-square-deficit/README.md) | Replayed Lean finite inequality for symmetric tables. The unrestricted leading coefficient remains open in this work. |
+| [Unconditional $q^{5/2}$ shared-square loss bound](shared-square-loss-bound/README.md) | Paper proof and separate internal rederivation of $E\ge c_*q^{5/2}$ for arbitrary shared tables, plus a paired-semilinear obstruction $h\ge 2(m(d)-m(a))$ and finite executable checks. Leading cubic interval remains $[2,3]$; Lean formalization and external review are pending. |
 
 ## Exact repair and state identification
 

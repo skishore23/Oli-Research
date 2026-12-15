@@ -22,7 +22,7 @@ Two exhaustive implementations establish $D_4=162$ and reproduce the
 published two- and three-symbol values. The unrestricted five-symbol
 maximum is $D_5=401$. Restricting to permutation rows gives 365.
 [Exact five-symbol certificate](EXACT-D5.md)
-[Five-symbol evidence](FIVE-SYMBOL-RELAY.md) · [Trace-shift construction](TRACE-SHIFT.md)
+[Five-symbol evidence](FIVE-SYMBOL-RELAY.md) · [Trace-shift construction](TRACE-SHIFT.md) · [Unconditional $q^{5/2}$ loss dossier](../shared-square-loss-bound/README.md)
 [Manuscript](MANUSCRIPT.md) · [Reproduction](reproduction/README.md)
 
 **Review status.** The pinned Lean check covers guarded unique recovery
