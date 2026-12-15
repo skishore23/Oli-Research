@@ -15,7 +15,7 @@ Each entry links to the result and states the scope of the available evidence. T
 | --- | --- |
 | [Graph accumulation, density and continuity](graph-spectrum-accumulation/README.md) | Separate Lean replays for qualitative accumulation, the graph-density counterexample, and a restricted pentagon-boundary construction. The quantitative accumulation comparison assumes Tardif's formula. |
 | [Seven-cycle Shannon capacity](seven-cycle-capacity/README.md) | Executable code certificate at power 700. Full Lean independence proof and outside replay are pending. |
-| [Storage on folded odd cubes](odd-folded-cube-storage/README.md) | Scoped Lean bounds in dimensions seven and nine and exact finite replays. The dimension-uniform bound for all $k\ge 1$ is now promoted to a [reviewed Lean study](../studies/odd-folded-cube-uniform/README.md); matching codes remain open. [Scalar rule classification](odd-folded-cube-storage/scalar/README.md) |
+| [Storage on folded odd cubes](odd-folded-cube-storage/README.md) | Can a code attain the [reviewed upper bound](../studies/odd-folded-cube-uniform/README.md)? In dimension seven the known lower and upper bounds are 36 and 38. [Scalar rule classification](odd-folded-cube-storage/scalar/README.md) |
 
 ## Quantum codes
 
