@@ -1,0 +1,42 @@
+cam 6845804b3844ac7b4eaf980163d8e2eec528b888 Lean (version 4.37.0-rc2, arm64-apple-darwin24.6.0, commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea, Release)
+'GraphTheory.ES1.q13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphTheory.ES1.q14_part1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphTheory.ES1.q14_part2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphTheory.ES1.q14_part3' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SheetCheck
+'GraphTheory.ES1.q13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphTheory.ES1.q14_part1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphTheory.ES1.q14_part2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphTheory.ES1.q14_part3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphTheory.ES1.repeatedRow' does not depend on any axioms
+'GraphTheory.ES1.originalConclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Exercises
+REPLAY_OK cam
+econ 724d366b23cd0010e1e9f6340ead47cbf77594a0 Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+replaying EconCSLib.GameTheory.CoalitionalGame.ShapleyValue
+replaying EconCSLib.GameTheory.CoalitionalGame.ShapleyUniqueness
+'CoalitionalGame.marginalContrib_mono_of_isConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoalitionalGame.shapleyValue_mem_core_of_isConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoalitionalGame.core_nonempty_of_isConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoreCheck
+replaying Scope
+'CoalitionalGame.unanimityGame_isNullPlayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoalitionalGame.unanimityGame_areSymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoalitionalGame.payoff_unanimityGame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoalitionalGame.shapleyValue_satisfiesSymmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoalitionalGame.shapleyValue_satisfiesNullPlayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoalitionalGame.shapleyValue_satisfiesAdditivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoalitionalGame.unanimityGame_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoalitionalGame.shapleyValue_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoalitionalGame.shapleyValue_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'meetsTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'emptyPlayers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'signedPrize' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Audit
+REPLAY_OK econ
+info e891b3a0265bb8ac7682016c61268392a023d3d9 Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'DeviceExample.recover_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeviceExample.copy_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeviceExample.independent_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Recovery
+REPLAY_OK info

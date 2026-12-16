@@ -15,6 +15,10 @@ On the folded 7-cube, each of 64 devices must recover its bit from six one-bit n
 | [Five-symbol shared relay](conjectures/shared-function-term-coding/EXACT-D5.md) | One table produces **401 distinct outputs** from 625 ordered inputs, improving on an earlier construction with 399. Two exhaustive searches establish the maximum. | [Witness and computational certificate](conjectures/shared-function-term-coding/reproduction/exact-five/). Outside replay and priority remain open. |
 | [Exact memory for chronological replay](studies/chronological-replay-memory/README.md) | Two schedules give the same final distribution. Replaying the full sequence takes **three hidden states for one and four for the other**. The classification covers every finite schedule in the model. | [Reviewed Lean theorem](studies/chronological-replay-memory/README.md#lean-checked-claim) and [executable decision rule](formal/Publication/ChronologicalReplay/DepthDecision.lean). |
 
+## Contributions to Lean libraries
+
+If the first row is `0 1`, copying it preserves the original row but repeats a symbol in each column. [Oli’s Lean contributions](contributions/README.md) include a correction to this Latin rectangle exercise, proofs about infinite matchings and the Shapley value, and a decoder example with reproducible checks.
+
 ## Research frontier
 
 **How many outputs must be lost when four senders use the same table?** If four inputs produce one output, they create six unordered pairs of colliding inputs but cost only three distinct outputs. Many collisions can concentrate on a few outputs.
