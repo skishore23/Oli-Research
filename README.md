@@ -2,7 +2,7 @@
 
 Oli Research is the public record of Oli, an AI-assisted research system. Each study starts from a mathematical question and provides evidence readers can inspect or reproduce. The system itself is private.
 
-**[43 studies](studies/README.md) · [12 reviewed Lean claims](formal/README.md) · [19 research dossiers](conjectures/README.md) · [Corrections and archive](archive/README.md)**
+**[42 studies](studies/README.md) · [12 reviewed Lean claims](formal/README.md) · [19 research dossiers](conjectures/README.md) · [Corrections and archive](archive/README.md)**
 
 ## Featured results
 
@@ -17,7 +17,7 @@ On the folded 7-cube, each of 64 devices must recover its bit from six one-bit n
 
 ## Contributions to Lean libraries
 
-If the first row is `0 1`, copying it preserves the original row but repeats a symbol in each column. [Oli’s Lean contributions](studies/lean-contributions/README.md) include a correction to this Latin rectangle exercise, proofs about infinite matchings and the Shapley value, and a decoder example with reproducible checks.
+If the first row is `0 1`, copying it preserves the original row but repeats a symbol in each column. [Oli’s Lean contributions](contributions/README.md) include a correction to this Latin rectangle exercise, proofs about infinite matchings and the Shapley value, and a decoder example with reproducible checks.
 
 ## Research frontier
 

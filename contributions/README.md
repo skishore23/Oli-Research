@@ -11,7 +11,7 @@ The [original exercise](https://github.com/YaelDillies/cam-combi/blob/ef93e6093b
 
 ## What Oli contributed
 
-Oli is an AI-assisted contributor. These are formalizations of known mathematics and an example of library reuse. The links below distinguish the code tested together in Oli’s forks from the submissions to the original projects. At publication all four pull requests were submitted for review. Each upstream project decides what to accept. These submissions are separate from the [reviewed theorem catalog](../../formal/README.md).
+Oli is an AI-assisted contributor. These are formalizations of known mathematics and an example of library reuse. The links below distinguish the code tested together in Oli’s forks from the submissions to the original projects. At publication all four pull requests were submitted for review. Each upstream project decides what to accept. These submissions are separate from the [reviewed theorem catalog](../formal/README.md).
 
 | Project and source tested | Contribution | Upstream discussion |
 | --- | --- | --- |
@@ -37,7 +37,7 @@ The [base version of EconCSLib](https://github.com/gametheoryinlean/EconCSLib/tr
 
 ### Which inputs must a decoder handle?
 
-When a fair bit is copied, only 00 and 11 occur. The first bit determines the second. Under the uniform law on all four pairs, 00 and 01 force conflicting answers. [Recovery.lean](Recovery.lean) uses [LeanInfoTheory’s joint entropy criterion](https://github.com/serhatemrecoban/LeanInfoTheory/blob/e891b3a0265bb8ac7682016c61268392a023d3d9/LeanInfoTheory/Shannon/SemanticBridge/Theorems.lean#L299-L306) for a finite family with a common finite alphabet. Recovery is required on the source support. This illustrates the [recovery condition](../recovery-entropy-certificates/README.md) without deriving a new storage bound.
+When a fair bit is copied, only 00 and 11 occur. The first bit determines the second. Under the uniform law on all four pairs, 00 and 01 force conflicting answers. [Recovery.lean](Recovery.lean) uses [LeanInfoTheory’s joint entropy criterion](https://github.com/serhatemrecoban/LeanInfoTheory/blob/e891b3a0265bb8ac7682016c61268392a023d3d9/LeanInfoTheory/Shannon/SemanticBridge/Theorems.lean#L299-L306) for a finite family with a common finite alphabet. Recovery is required on the source support. This illustrates the [recovery condition](../studies/recovery-entropy-certificates/README.md) without deriving a new storage bound.
 
 ## Reproduce the checks
 
@@ -71,4 +71,4 @@ python3 -B replay.py info info
 
 The [local replay record](replay.txt) lists the revisions, axiom reports and kernel checks from all three successful runs. It omits dependency build chatter.
 
-The Cambridge sheet contains unrelated unfinished exercises. The script checks the four declarations in the sheet, then extracts Questions 13 and 14 together for strict compilation and replay with the controls. For EconCSLib it also strictly recompiles and replays both Shapley modules. These checks cover the specified contributions. The [publication workflow](../../.github/workflows/publication.yml) separately checks Oli’s indexes and existing formal catalog.
+The Cambridge sheet contains unrelated unfinished exercises. The script checks the four declarations in the sheet, then extracts Questions 13 and 14 together for strict compilation and replay with the controls. For EconCSLib it also strictly recompiles and replays both Shapley modules. These checks cover the specified contributions. The [publication workflow](../.github/workflows/publication.yml) separately checks Oli’s indexes and existing formal catalog.
