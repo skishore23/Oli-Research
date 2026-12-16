@@ -1,23 +1,18 @@
 import Scope
-import FranklCycle02
+import FranklCycle03
 
-/-!
-# Audit: Exact Binding of Proved Theorems to Pinned `Scope.lean` Targets
--/
+open FranklCycle03Scope
 
-open FranklCycle02Scope
-open FranklCycle02Proof
-
-theorem meetsBandInterpolation : BandInterpolationStatement := band_interpolation_thm
-theorem meetsPriceShape : PriceShapeStatement := price_shape_thm
-theorem meetsLateBranch : LateBranchStatement := late_branch_thm
-theorem meetsClockWeighted : ClockWeightedStatement := clock_weighted_thm
-theorem meetsGlobalTransfer : GlobalTransferStatement := global_transfer_thm
-theorem meetsExactBound : ExactBoundStatement := exact_bound_thm
-
-/-- Combined statement binding all six pinned targets in `Scope.lean`. -/
 theorem meetsAllTargets :
-    BandInterpolationStatement ∧ PriceShapeStatement ∧ LateBranchStatement ∧
-      ClockWeightedStatement ∧ GlobalTransferStatement ∧ ExactBoundStatement :=
-  ⟨meetsBandInterpolation, meetsPriceShape, meetsLateBranch,
-    meetsClockWeighted, meetsGlobalTransfer, meetsExactBound⟩
+    CurvatureRecoveryStatement ∧
+    ThreePiecePlaneStatement ∧
+    TailEndpointStatement ∧
+    GroupedPriceEnvelopeStatement ∧
+    SignedClockAndTransferStatement ∧
+    ExactCycle03BoundStatement :=
+  ⟨FranklCycle03Proof.curvature_recovery_thm,
+   FranklCycle03Proof.three_piece_plane_thm,
+   FranklCycle03Proof.tail_endpoint_thm,
+   FranklCycle03Proof.grouped_price_envelope_thm,
+   FranklCycle03Proof.signed_clock_and_transfer_thm,
+   FranklCycle03Proof.exact_cycle03_bound_thm⟩

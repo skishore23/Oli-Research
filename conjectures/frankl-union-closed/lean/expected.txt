@@ -1,17 +1,17 @@
 Lean 4.36.0 (leanprover/lean4:v4.36.0)
-479ab085537f52b9256941b53e24d0f74561faec0304c8592df03ef1151d4e49  Scope.lean
-b8015194dbde845bba7b983c79ba554f836eeac11f7edf96450f9e9b95b4ea29  FranklCycle02.lean
-50c3e93b6d7b3ed9f38da38818e66f78c3ddaa375f1e49f077751088004e023b  Audit.lean
-a2f096cc57c1ad650008c9fdc175c3708d1091bf4ff0ab62e72c59ed9018c139  Report.lean
-'FranklCycle02Proof.band_interpolation_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FranklCycle02Proof.price_shape_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FranklCycle02Proof.late_branch_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FranklCycle02Proof.clock_weighted_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FranklCycle02Proof.global_transfer_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FranklCycle02Proof.exact_bound_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
+3310a65ca192ab9373b02be8554265c8bc43754c5faf0dee0b9228e41b7a5431  Scope.lean
+0c151ec2ae8742ab9a06f587410f2993368bbf6f6adbe9d6063ac8205cddf28d  FranklCycle03.lean
+8754ff041ef3d86a73bf7ba7211b9c07ef8aaabce55d31e5ecf5e9de4dd3614a  Audit.lean
+99e555b00ce843e29d4d5e16a5a0e43aec7fd5f847645b45a08942d1087abf25  Report.lean
+'FranklCycle03Proof.curvature_recovery_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FranklCycle03Proof.three_piece_plane_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FranklCycle03Proof.tail_endpoint_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FranklCycle03Proof.grouped_price_envelope_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FranklCycle03Proof.signed_clock_and_transfer_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FranklCycle03Proof.exact_cycle03_bound_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
 'meetsAllTargets' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 replaying Scope
-replaying FranklCycle02
+replaying FranklCycle03
 replaying Audit
 REPLAY_OK 4.36.0

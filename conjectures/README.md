@@ -6,7 +6,7 @@ Each entry links to the result and states the scope of the available evidence. T
 
 | Project | Evidence |
 | --- | --- |
-| [Frankl’s union-closed sets conjecture](frankl-union-closed/README.md) | Proposed frequency bound above 0.40421914. The [proof draft](frankl-union-closed/PROOF.md) builds on Shao–Zhou and Long. [Numerical replay and six Lean lemmas](frankl-union-closed/REPRODUCE.md) support the argument. External review and priority remain open. |
+| [Frankl’s union-closed sets conjecture](frankl-union-closed/README.md) | Proposed frequency bound above 0.40423272 ($11233338447/27789284894$, improving on Oli’s earlier 0.40421914 draft at `1b3a30a`). The [proof draft](frankl-union-closed/PROOF.md) builds on Shao–Zhou and Long. [Exact rational replay and six Lean 4.36.0 supporting lemmas](frankl-union-closed/REPRODUCE.md) support the argument. External specialist review and priority remain open. |
 
 ## Topology
 

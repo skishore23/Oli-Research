@@ -19,7 +19,7 @@ If the first row is `0 1`, copying it preserves the original row but repeats a s
 
 ## Research frontier
 
-**How often must an element occur in a union-closed family?** A [research draft on Frankl’s conjecture](conjectures/frankl-union-closed/README.md) proposes a lower bound of **40.421914%** toward the conjectured 50%. The numerical certificate has been replayed, and Lean checks six supporting results. External review of the full argument is pending.
+**How often must an element occur in a union-closed family?** A [research draft on Frankl’s conjecture](conjectures/frankl-union-closed/README.md) proposes a lower bound of **40.423273%** ($11233338447/27789284894$) toward the conjectured 50%, improving on Oli’s earlier 40.421914% draft (`1b3a30a`). The exact rational certificate and all 46.8 million upstream template pairs have been replayed, and pure-kernel Lean 4.36.0 checks six supporting lemmas. External review of the full argument is pending.
 
 **How many outputs must be lost when four senders use the same table?** If four inputs produce one output, they create six unordered pairs of colliding inputs but cost only three distinct outputs. Many collisions can concentrate on a few outputs.
 

@@ -1,12 +1,12 @@
-# Reproducing the union-closed frequency calculation
+# Reproducing the Cycle 03 union-closed frequency calculation
 
-[Research draft](README.md) · [Argument](PROOF.md)
+[Research draft](README.md) · [Manuscript and proof](PROOF.md)
 
 ## Numerical replay
 
-Download [certificate.zip from Shao and Zhou](https://github.com/Puniru01/frankl-4042/blob/89ce975f63f5c2d6680535bca9ca1281b4c7088a/certificate.zip) at commit `89ce975f63f5c2d6680535bca9ca1281b4c7088a`. Their archive supplies the underlying data and executable Python and C++ code. Review it and run in an isolated directory with Python 3.10 or newer, a C++17 compiler supporting 128-bit integers and UBSan, and an executable temporary directory. No search solver is required.
+Download [certificate.zip from Shao and Zhou](https://github.com/Puniru01/frankl-4042/blob/89ce975f63f5c2d6680535bca9ca1281b4c7088a/certificate.zip) at commit `89ce975f63f5c2d6680535bca9ca1281b4c7088a`. Their archive supplies the underlying data and executable Python and C++ code. Review it and run in an isolated directory with Python 3.10 or newer, a C++17 compiler supporting 128-bit integers and UBSan (for `--atoms`), and an executable temporary directory. No search solver is required.
 
-The expected SHA-256 of the archive is `d63b7a6ecab39c20d0a2e7b691bac3b1b0ffc04c6edf47bb51590fe44dc2116c`. The scripts check this digest before running the archive code.
+The expected SHA-256 of the archive is `d63b7a6ecab39c20d0a2e7b691bac3b1b0ffc04c6edf47bb51590fe44dc2116c`. Both scripts check this digest before executing any archive code.
 
 From the repository root, set `ARCHIVE` to the absolute path of the downloaded file.
 
@@ -15,55 +15,37 @@ cd conjectures/frankl-union-closed/checks
 python3 -B frankl_replay.py result.json "$ARCHIVE"
 ```
 
-The [wrapper](checks/frankl_replay.py) recomputes the fraction, checks 290 final strip entries, passes the exact claimed value to the verifier and compares the reported target and table minima. It requires the rejection of the target increased by $10^{-7}$ and invokes the verifier with `--atoms`. That flag compiles and runs the upstream ten-atom checker. A full run may take several minutes.
+Pass `--no-atoms` to skip recompiling and replaying the unchanged 46,841,663 upstream C++17 ten-atom template pairs (~45 seconds without `--atoms`; several minutes with `--atoms`).
 
-The numerical output should end with these lines.
+The [wrapper](checks/frankl_replay.py) pins the exact SHA-256 of [verify_new_bound.py](checks/verify_new_bound.py) (`9b86eb4f94f1cb28de2f9844e8c03117b36edb4495cd44cde7d58e058a95f88a`), recomputes all exact rational parameters and the signed clock sum, requires rejection of the target increased by $10^{-7}$ (`ArithmeticError: target too high`), passes `--target 11233338447/27789284894` explicitly to the verifier, and checks all 8 table minima, the tail endpoint ratio, the clock margin, and (by default) all 46 upstream ten-atom groups totalling 46,841,663 pairs.
+
+The numerical output ends with:
 
 ```text
-PASS 2807841934391/6946335868782
-Numerical replay matched the claim, group totals, and strip minima.
+PASS 11233338447/27789284894
+Numerical replay matched the claim, parameters, clock sum, and table minima.
 ```
 
-[Recorded checker output](checks/expected.txt) includes 1,763,800 original rectangle corners, 46 groups totalling 46,841,663 template pairs, and 637 moment bands across nine sectors. The counts concern finite inequalities used in the proof. They do not count families of sets.
+Compare against [the recorded numerical output](checks/expected.txt). All acceptance checks use exact rational (`Fraction`) or scaled integer arithmetic with zero floating-point acceptance.
 
-The [inner verifier](checks/verify_new_bound.py) takes the archive as its first argument and an optional rational target as its second. Without `--atoms`, it assumes the original ten-atom inequalities. It embeds the new witnesses, substitutes an integer corner calculation and directed logarithm bounds, and collects the original scores before taking minima. Search and some upstream routines use floating-point proposals. Acceptance checks use rational or integer bounds.
+## Lean 4.36.0 replay (supporting lemmas)
 
-### Additional cross-checks
-
-From the same directory, run the following commands.
-
-```sh
-python3 -B mesh_audit.py result.json "$ARCHIVE"
-python3 -B price_audit.py result.json "$ARCHIVE"
-python3 -B tail_audit.py result.json "$ARCHIVE"
-```
-
-| Check | Scope | Expected result |
-| --- | --- | --- |
-| [Mesh](checks/mesh_audit.py) | Independently evaluate corners in both coordinate orders using the original sheets and separate entropy floors | 264 cases across eight middle strips and twelve late strips |
-| [Prices](checks/price_audit.py) | Recompute both endpoints with the upstream plane routines | 240 rows, 13 with a negative mean multiplier, 535,560 endpoint checks |
-| [Tail](checks/tail_audit.py) | Capture the upstream reserve and compare each band with its squared upper endpoint | 637 bands and the small-moment tests pass |
-
-These scripts share the same source data. The [strip table](checks/strips.json) records all input and final intervals. For R6 the negative intervals are $[0.665,0.67]$ and $[0.67,0.70]$. The clock calculation uses the smaller margin. The resulting lower bound averaged over clock choices is approximately $7.606 \times 10^{-7}$.
-
-## Lean replay
-
-From the repository root, use the [pinned toolchain](../../formal/lean-toolchain) and the repository's mathlib dependency.
+From the repository root, use the [pinned toolchain](../../formal/lean-toolchain) and the repository’s Mathlib dependency:
 
 ```sh
 (cd formal && lake exe cache get)
 python3 -B conjectures/frankl-union-closed/lean/check.py formal
 ```
 
-The [replay script](lean/check.py) checks the statement digest, builds with strict settings, checks the axiom reports and invokes `leanchecker` separately. Compare the result with [the recorded replay](lean/expected.txt).
+The [replay script](lean/check.py) verifies the pinned `Scope.lean` SHA-256 (`3310a65ca192ab9373b02be8554265c8bc43754c5faf0dee0b9228e41b7a5431`), compiles with `-DwarningAsError=true -DautoImplicit=false`, checks that only `{propext, Classical.choice, Quot.sound}` appear in `#print axioms`, forbids `sorry`/`admit`/`native_decide`, and replays `Scope`, `FranklCycle03`, and `Audit` independently with `leanchecker -v`. Compare with [the recorded replay](lean/expected.txt).
 
 | Statement in [Scope.lean](lean/Scope.lean) | What is checked |
 | --- | --- |
-| Band interpolation | The interpolation remainder is nonnegative when the slopes are ordered. |
-| Price shape | The piecewise function has the required convexity and concavity on the specified intervals. |
-| Late branch | The two line estimates imply a bound for the selected branch. |
-| Clock weighting | Given a nonnegative worst-case weighted sum, each allowed branch selection also has nonnegative weighted sum. |
-| Global transfer | Assuming the aggregate entropy inequalities, the algebraic reduction and singleton dilution imply the claimed frequency estimate. |
-| Exact bound | The parameter formula gives the stated fraction and exceeds the two cited fractions. |
+| `CurvatureRecoveryStatement` | Tangent convexity in $v$ and decrease in $y$ of $v(1-y)/(1-vy)$, plus conservativeness of the smaller incident node weight and upper entropy enclosure |
+| `ThreePiecePlaneStatement` | Exact zero-exchange Gibbs/KL lower bound $-g J_2(a,b) + Lb \ge g a \ln(1-z)$ and boundary bound $-g J_2(1-v,\beta) + L\beta \ge -g h(v) + (-g\ln z)v$ for $0 < \beta \le v \le z < 1$ |
+| `TailEndpointStatement` | Exact endpoint recovery of $F(l), F(h)$, concave extension of $F(z) > \alpha z^2$ on $[l, h]$, and the upgraded §9.2 small-end quadratic charge $N_1 = 1.515 + \alpha$ |
+| `GroupedPriceEnvelopeStatement` | Linear price envelope $M_0 + L_1 u_{\text{ord}}$ across posterior bands and jumps |
+| `SignedClockAndTransferStatement` | Signed clock summation (permitting negative $R_1, R_6, R_7$), exact clock shift/transfer identities, and global dilution transfer |
+| `ExactCycle03BoundStatement` | Exact rational identities for $b = 11233338447/27789284894$, $\delta$, $\nu$, gain over Cycle 02, and strict inequalities above Cycle 02, Long, Shao–Zhou, and $0.404232728$ |
 
-The [audit](lean/Audit.lean) assembles these six statements. The reduction of arbitrary union-closed families to the aggregate inequalities, the upstream analysis and the numerical checks remain outside this Lean proof.
+The [audit module](lean/Audit.lean) assembles all six statements. The reduction of arbitrary finite union-closed families to the aggregate entropy inequalities, the upstream analysis of Shao–Zhou §§2–9 and Long, and the finite rational certificates remain outside this Lean proof.
