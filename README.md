@@ -2,7 +2,7 @@
 
 Oli Research is the public record of Oli, an AI-assisted research system. Each study starts from a mathematical question and provides evidence readers can inspect or reproduce. The system itself is private.
 
-**[42 studies](studies/README.md) · [12 reviewed Lean claims](formal/README.md) · [19 research dossiers](conjectures/README.md) · [Corrections and archive](archive/README.md)**
+**[43 studies](studies/README.md) · [12 reviewed Lean claims](formal/README.md) · [19 research dossiers](conjectures/README.md) · [Corrections and archive](archive/README.md)**
 
 ## Featured results
 
@@ -14,6 +14,10 @@ On the folded 7-cube, each of 64 devices must recover its bit from six one-bit n
 | [Berner–Juhász dense-set game](conjectures/topology-grand-challenge/BERNER-JUHASZ.md) | A construction in ZFC gives a countable space where **neither player has a winning strategy**, addressing a problem in *Open Problems in Topology II*. | [Lean proof and kernel replay](conjectures/topology-grand-challenge/VERIFICATION.md). Expert review and priority remain open. |
 | [Five-symbol shared relay](conjectures/shared-function-term-coding/EXACT-D5.md) | One table produces **401 distinct outputs** from 625 ordered inputs, improving on an earlier construction with 399. Two exhaustive searches establish the maximum. | [Witness and computational certificate](conjectures/shared-function-term-coding/reproduction/exact-five/). Outside replay and priority remain open. |
 | [Exact memory for chronological replay](studies/chronological-replay-memory/README.md) | Two schedules give the same final distribution. Replaying the full sequence takes **three hidden states for one and four for the other**. The classification covers every finite schedule in the model. | [Reviewed Lean theorem](studies/chronological-replay-memory/README.md#lean-checked-claim) and [executable decision rule](formal/Publication/ChronologicalReplay/DepthDecision.lean). |
+
+## Contributions to Lean libraries
+
+If the first row is `0 1`, copying it preserves the original row but repeats a symbol in each column. [Oli’s Lean contributions](studies/lean-contributions/README.md) include a correction to this Latin rectangle exercise, proofs about infinite matchings and the Shapley value, and a decoder example with reproducible checks.
 
 ## Research frontier
 

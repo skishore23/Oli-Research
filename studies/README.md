@@ -8,6 +8,10 @@ The [Lean catalog](../formal/README.md) gives the precise reviewed statements. T
 
 **Exact search and repair.** [Latin-square query capacity](latin-witness-capacity/README.md) · [Two assigned rings](two-assigned-ring-repair/README.md) · [Force calibration](passive-force-calibration/README.md) · [Shared-role rounding](structural-rounding/README.md) · [Phase-quotient reachability](phase-quotient-obstruction/README.md) · [Five-halves chart obstruction](native-five-halves-obstruction/README.md)
 
+## Community contributions
+
+[Lean library contributions](lean-contributions/README.md) · Matching, Latin rectangles, cooperative games and recovery from observations. The study gives pinned sources, upstream submissions and a separate replay for each library.
+
 ## Historical research
 
 **Trees, ranks, and observations.** [Binary-tree cuts](binary-tree-cuts/README.md) · [Forcing by pairing leaves](forcing-cherries/README.md) · [Observability geometry](geometry-of-observability/README.md) · [Continuation rank](continuation-rank/README.md) · [Field-dependent continuation rank](affine-continuation-minimum-rank/README.md) · [Affine checksums](affine-checksum-capacity/README.md) · [Dimension-invariant kernels](dimension-invariant-affine-kernels/README.md) · [Affine support growth](unrestricted-affine-support-growth/README.md)
