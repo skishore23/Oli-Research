@@ -1,9 +1,9 @@
 import Audit
 
-#print axioms FranklCycle02Proof.band_interpolation_thm
-#print axioms FranklCycle02Proof.price_shape_thm
-#print axioms FranklCycle02Proof.late_branch_thm
-#print axioms FranklCycle02Proof.clock_weighted_thm
-#print axioms FranklCycle02Proof.global_transfer_thm
-#print axioms FranklCycle02Proof.exact_bound_thm
+#print axioms FranklCycle03Proof.curvature_recovery_thm
+#print axioms FranklCycle03Proof.three_piece_plane_thm
+#print axioms FranklCycle03Proof.tail_endpoint_thm
+#print axioms FranklCycle03Proof.grouped_price_envelope_thm
+#print axioms FranklCycle03Proof.signed_clock_and_transfer_thm
+#print axioms FranklCycle03Proof.exact_cycle03_bound_thm
 #print axioms meetsAllTargets

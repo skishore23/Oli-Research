@@ -1,84 +1,80 @@
-import Mathlib.Basic.Real.Basic
 import Mathlib.Data.Rat.Defs
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Tactic
 
-/-!
-# Scope: ADR-FRANKL-002 — Composition & Reduction Theorems for `b = 2807841934391 / 6946335868782`
+namespace FranklCycle03Scope
 
-Pinned standalone theorem statements formalizing every new algebraic, convexity,
-clock-averaging, moment-cancellation, and singleton-dilution reduction used by Oli
-in ADR-FRANKL-002 to push the Frankl union-closed frequency bound from Long's
-`2126275533073 / 5260386890946` (`> 0.40420516155`) to
-`2807841934391 / 6946335868782` (`> 0.40421914336`).
--/
+/-- Second-derivative curvature ratio `∂_{yy} h(vy) / h''(y) = v(1-y)/(1-vy)`. -/
+noncomputable def curvRatio (y v : ℝ) : ℝ := v * (1 - y) / (1 - v * y)
 
-namespace FranklCycle02Scope
+/-- Two-argument Shannon entropy `J₂(a, b) = -(a ln(a/(a+b)) + b ln(b/(a+b)))`. -/
+noncomputable def J2 (a b : ℝ) : ℝ :=
+  -(a * Real.log (a / (a + b)) + b * Real.log (b / (a + b)))
 
-/-- Hat tent function `u₀(q) = min(q, 1 - q)`. -/
-noncomputable def u0 (q : ℝ) : ℝ := min q (1 - q)
+/-- Binary entropy in nats `h(v) = -(v ln v + (1-v) ln(1-v))`. -/
+noncomputable def binEnt (v : ℝ) : ℝ :=
+  -(v * Real.log v + (1 - v) * Real.log (1 - v))
 
-/-- Kink tent function `ψ_t(q) = max(0, min((q - 1/2)/(t - 1/2), (1 - q)/(1 - t)))`. -/
-noncomputable def psi (t q : ℝ) : ℝ := max 0 (min ((q - 1 / 2) / (t - 1 / 2)) ((1 - q) / (1 - t)))
+/-- Target 1: Curvature recovery in posterior rounding.
+(a) Tangent convexity of `curvRatio y v` in `v` (supporting `E[curvRatio y V] ≥ curvRatio y s`).
+(b) Decrease of `curvRatio y s` in `y`, giving cell floor `w = s(1-t)/(1-st)`.
+(c) Conservativeness of taking the smaller incident node weight `w_node ≤ w_cell` and
+    upper entropy enclosure `E ≥ h_x`. -/
+def CurvatureRecoveryStatement : Prop :=
+  (∀ (y s v : ℝ), 0 ≤ y → y < 1 → 0 ≤ s → s ≤ 1 → 0 ≤ v → v ≤ 1 →
+    curvRatio y v ≥ curvRatio y s + ((1 - y) / (1 - s * y) ^ 2) * (v - s)) ∧
+  (∀ (y t s : ℝ), 0 ≤ y → y ≤ t → t ≤ 1 → 0 ≤ s → s ≤ 1 → s * t < 1 →
+    curvRatio y s ≥ curvRatio t s) ∧
+  (∀ (r w_node w_cell H h_x E : ℝ),
+    0 ≤ r → 0 ≤ w_node → w_node ≤ w_cell → h_x ≤ E → h_x ≤ H →
+    r * H - min r w_cell * (H - h_x) ≤ r * H - min r w_node * max 0 (H - E))
 
-/-- Common-mask price function `W(M, D, C, t; q) = M + D * u₀(q) - C * ψ_t(q)`. -/
-noncomputable def maskPrice (M D C t q : ℝ) : ℝ := M + D * u0 q - C * psi t q
+/-- Target 2: Exact three-piece zero-exchange transfer plane inequalities.
+(a) Unconstrained Gibbs/KL bound `-g J₂(a,b) + L b ≥ g a ln(1-z)` for `L ≥ -g ln z`.
+(b) Boundary bound on `0 < β ≤ v ≤ z < 1`: `-g J₂(1-v,β) + L β ≥ -g h(v) + (-g ln z) v`. -/
+def ThreePiecePlaneStatement : Prop :=
+  (∀ (a b z g L : ℝ), 0 < a → 0 < b → 0 < z → z < 1 → 0 ≤ g → L ≥ -g * Real.log z →
+    -g * J2 a b + L * b ≥ g * a * Real.log (1 - z)) ∧
+  (∀ (v β z g L : ℝ), 0 < β → β ≤ v → v ≤ z → z < 1 → 0 ≤ g → L ≥ -g * Real.log z →
+    -g * J2 (1 - v) β + L * β ≥ -g * binEnt v + (-g * Real.log z) * v)
 
-/-- Target 1: Band-dependent common-mask interpolation with signed `w₀, w₁` and `n₀ ≥ n₁`. -/
-def BandInterpolationStatement : Prop :=
-  ∀ (b₀ b₁ b u q s n₀ n₁ w₀ w₁ F₀ F₁ : ℝ),
-    b₀ < b₁ → b₀ ≤ b → b ≤ b₁ → n₁ ≤ n₀ →
-    F₀ ≥ n₀ * (u - b₀) + w₀ * (q - s) →
-    F₁ ≥ n₁ * (u - b₁) + w₁ * (q - s) →
-    let ω := (b - b₀) / (b₁ - b₀)
-    (1 - ω) * F₀ + ω * F₁ ≥
-      ((1 - ω) * n₀ + ω * n₁) * (u - b) + ((1 - ω) * w₀ + ω * w₁) * (q - s)
+/-- Target 3: Exact tail endpoint concavity + recovery and upgraded small-end quadratic charge. -/
+def TailEndpointStatement : Prop :=
+  (∀ (C0 slope N l h α : ℝ), l < h → 0 ≤ N → 0 ≤ α →
+    let F := fun z : ℝ => C0 + slope * z - N * z ^ 2
+    let gap := min (F l) (F h)
+    let diff := (h - l) * (slope - N * (l + h))
+    F l = gap - min 0 diff ∧
+    F h = gap + max 0 diff ∧
+    (F l > α * l ^ 2 → F h > α * h ^ 2 → ∀ z : ℝ, l ≤ z → z ≤ h → F z > α * z ^ 2)) ∧
+  (∀ (Cstar N1 D' A' e z' zold zplus a : ℝ),
+    0 < Cstar → 0 < N1 → 0 < D' → 0 < A' → 0 < e → 0 < z' →
+    0 ≤ zold → 0 ≤ zplus →
+    zold ^ 2 - zplus ^ 2 ≤ 24 * z' * e →
+    Cstar > 24 * N1 * z' →
+    ((2019 : ℝ) / 1000 * A') ^ 2 > N1 * D' →
+    a = ((2019 : ℝ) / 1000 * A' * zplus) / D' →
+    Cstar * e - N1 * zold ^ 2 + 2 * ((2019 : ℝ) / 1000) * A' * a * zplus - D' * a ^ 2 ≥ 0)
 
-/-- Target 2: Simultaneous concavity of `W` on `[0, t]`, affinity on `[t, 1]`,
-affinity on `[0, 1/2]`, and convexity of `W` on `[1/2, 1]` (so `-γ W` is concave on
-both halves `[0, 1/2]` and `[1/2, 1]`). -/
-def PriceShapeStatement : Prop :=
-  ∀ (M D C t : ℝ),
-    1 / 2 < t → t < 1 → 0 ≤ D → 0 ≤ C →
-    (∀ x y θ : ℝ, 0 ≤ x → x ≤ t → 0 ≤ y → y ≤ t → 0 ≤ θ → θ ≤ 1 →
-      (1 - θ) * maskPrice M D C t x + θ * maskPrice M D C t y ≤
-        maskPrice M D C t ((1 - θ) * x + θ * y)) ∧
-    (∀ x y θ : ℝ, t ≤ x → x ≤ 1 → t ≤ y → y ≤ 1 → 0 ≤ θ → θ ≤ 1 →
-      maskPrice M D C t ((1 - θ) * x + θ * y) =
-        (1 - θ) * maskPrice M D C t x + θ * maskPrice M D C t y) ∧
-    (∀ x y θ : ℝ, 0 ≤ x → x ≤ 1 / 2 → 0 ≤ y → y ≤ 1 / 2 → 0 ≤ θ → θ ≤ 1 →
-      maskPrice M D C t ((1 - θ) * x + θ * y) =
-        (1 - θ) * maskPrice M D C t x + θ * maskPrice M D C t y) ∧
-    (∀ x y θ : ℝ, 1 / 2 ≤ x → x ≤ 1 → 1 / 2 ≤ y → y ≤ 1 → 0 ≤ θ → θ ≤ 1 →
-      maskPrice M D C t ((1 - θ) * x + θ * y) ≤
-        (1 - θ) * maskPrice M D C t x + θ * maskPrice M D C t y)
+/-- Target 4: Grouped band linear price envelope across posterior bands and jumps. -/
+def GroupedPriceEnvelopeStatement : Prop :=
+  ∀ (M0 L1 b0 b1 V0 V1 ω u_ord : ℝ),
+    0 ≤ L1 → 0 ≤ ω → ω ≤ 1 →
+    M0 + L1 * b0 ≥ V0 →
+    M0 + L1 * b1 ≥ V1 →
+    (1 - ω) * b0 + ω * b1 ≤ u_ord →
+    (1 - ω) * V0 + ω * V1 ≤ M0 + L1 * u_ord
 
-/-- Target 3: Late-clock single-line branch separation (`R1`). -/
-def LateBranchStatement : Prop :=
-  ∀ (S γ c e K m₀ a₀ m₁ a₁ b' Eu z₀ z₁ : ℝ),
-    0 ≤ γ → 0 ≤ a₀ → 0 ≤ a₁ → b' ≤ Eu →
-    K ≤ max (m₀ + a₀ * b') (m₁ + a₁ * b') →
-    S + γ * (c * e - (m₀ + a₀ * Eu)) ≥ z₀ →
-    S + γ * (c * e - (m₁ + a₁ * Eu)) ≥ z₁ →
-    S + γ * (c * e - K) ≥ min z₀ z₁
-
-/-- Target 4: Clock-weighted absolute residual summation on `R` (probabilities `16/20, 1/20, 1/20, 2/20`). -/
-def ClockWeightedStatement : Prop :=
-  ∀ (d₁ d₂ d₃ d₄ d₅ d₆ d₇ : ℝ),
-    0 ≤ 16 * d₁ + min d₂ d₃ + min d₄ d₅ + 2 * min d₆ d₇ →
-    ∀ (x₂ x₄ x₆ : ℝ),
-      (x₂ = d₂ ∨ x₂ = d₃) → (x₄ = d₄ ∨ x₄ = d₅) → (x₆ = d₆ ∨ x₆ = d₇) →
-      0 ≤ (16 / 20 : ℝ) * d₁ + (1 / 20 : ℝ) * x₂ + (1 / 20 : ℝ) * x₄ + (2 / 20 : ℝ) * x₆
-
-/-- Target 5: Moment cancellation + singleton dilution from `(1+δ)L ≤ (1-ν)J + νZ` to `p_* ≥ (1-s)/(1-δ)`. -/
-def GlobalTransferStatement : Prop :=
-  (∀ (L Z J S_sum K_shift A B γ α ρ s r δ ν : ℝ),
-    0 ≤ γ → 0 < B + γ + 1 / 2 + α →
-    r = ρ + (2 * s - 1) * α →
-    δ = r / (B + γ + 1 / 2 + α) →
-    ν = 1 - (1 / 2) / (B + γ + 1 / 2 + α) →
-    S_sum ≤ B * (Z - L) + (J - L) / 2 →
-    K_shift ≤ Z - L + A →
-    S_sum + γ * K_shift + α * (Z - L) ≥ γ * A + r * L →
-    (1 + δ) * L ≤ (1 - ν) * J + ν * Z) ∧
+/-- Target 5: Signed clock summation (permitting negative R1/R6/R7), clock identities,
+and global moment cancellation + singleton dilution. -/
+def SignedClockAndTransferStatement : Prop :=
+  (∀ (d₁ d₂ d₃ d₄ d₅ d₆ d₇ : ℝ),
+    (16 * d₁ + min d₂ d₃ + min d₄ d₅ + 2 * min d₆ d₇) / 20 ≥ 0 →
+    ∀ (x₂ x₄ x₆ : ℝ), (x₂ = d₂ ∨ x₂ = d₃) → (x₄ = d₄ ∨ x₄ = d₅) → (x₆ = d₆ ∨ x₆ = d₇) →
+    (16 * d₁ + x₂ + x₄ + 2 * x₆) / 20 ≥ 0) ∧
+  ((5 : ℚ) / 100 * (1206 / 100000) + (10 / 100) * (-161 / 100000) +
+      (5 / 100) * (-884 / 100000) = 0 ∧
+    (5 : ℚ) / 100 * (20 / 100) + (10 / 100) * (8 / 100) = (80 / 100) * (225 / 10000)) ∧
   (∀ (p_star s δ ν L0 : ℝ),
     0 < p_star → 0 < 1 - s → 0 < L0 → 0 < δ → δ < 1 → 0 ≤ ν → ν ≤ 1 →
     (∀ Z : ℝ, Z ≤ L0 → ¬ ((1 + δ) * L0 ≤ (1 - ν) * L0 + ν * Z)) ∧
@@ -89,19 +85,24 @@ def GlobalTransferStatement : Prop :=
       ∀ Z : ℝ, Z ≤ J → (1 + δ) * L ≤ (1 - ν) * J + ν * Z →
         p_star ≥ (1 - s) / (1 - δ)))
 
-/-- Target 6: Exact rational arithmetic certificate binding Oli's new bound strictly above
-Long (`2126275533073 / 5260386890946`) and Shao–Zhou (`2807169 / 6944990`). -/
-def ExactBoundStatement : Prop :=
-  let s : ℚ := 5958 / 10000
+/-- Target 6: Exact rational arithmetic certificate for Cycle 03 bound
+`11233338447 / 27789284894 > 0.404232728`, strictly exceeding Cycle 02, Long, and Shao–Zhou. -/
+def ExactCycle03BoundStatement : Prop :=
+  let s : ℚ := 2979 / 5000
   let K : ℚ := 1389 / 1000
-  let ρ : ℚ := 2 / 1000000
-  let α : ℚ := 332971 / 1000000000
+  let ρ : ℚ := 1 / 500000
+  let α : ℚ := 2307 / 4000000
   let r : ℚ := ρ + (2 * s - 1) * α
   let δ : ℚ := r / (K + α)
-  let b_oli : ℚ := (1 - s) / (1 - δ)
-  b_oli = 2807841934391 / 6946335868782 ∧
-    b_oli > 2126275533073 / 5260386890946 ∧
-    b_oli > 2807169 / 6944990 ∧
-    b_oli > 404219143 / 1000000000
+  let ν : ℚ := 1 - (1 / 2) / (K + α)
+  let b_oli3 : ℚ := (1 - s) / (1 - δ)
+  b_oli3 = 11233338447 / 27789284894 ∧
+    δ = 1125053 / 13895767500 ∧
+    ν = 3558307 / 5558307 ∧
+    b_oli3 > 2807841934391 / 6946335868782 ∧
+    b_oli3 > 2126275533073 / 5260386890946 ∧
+    b_oli3 > 2807169 / 6944990 ∧
+    b_oli3 > 404232728 / 1000000000 ∧
+    b_oli3 - 2807841934391 / 6946335868782 = 655582113108068000 / 48258426606748499694777
 
-end FranklCycle02Scope
+end FranklCycle03Scope

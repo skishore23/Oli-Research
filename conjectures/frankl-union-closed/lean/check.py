@@ -1,4 +1,4 @@
-"""Compile, axiom-audit, and kernel-replay the ADR-FRANKL-002 Lean 4 modules."""
+"""Compile, axiom-audit, and kernel-replay the ADR-FRANKL-003 Lean 4 modules."""
 
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ from tempfile import TemporaryDirectory
 SOURCE = Path(__file__).resolve().parent
 DEFAULT_FORMAL = SOURCE.parents[2] / "formal"
 ALLOWED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
-PINNED_SCOPE_SHA256: str = "479ab085537f52b9256941b53e24d0f74561faec0304c8592df03ef1151d4e49"
+PINNED_SCOPE_SHA256: str | None = "3310a65ca192ab9373b02be8554265c8bc43754c5faf0dee0b9228e41b7a5431"
 
 
 def _resolve_bin_dir(formal: Path, lean_bin: Path | None = None) -> Path:
@@ -65,7 +65,7 @@ def run_check(formal: Path, work: Path, lean_bin: Path | None = None) -> None:
         PATH=str(bin_dir) + os.pathsep + os.environ.get("PATH", ""),
     )
     lean = [str(bin_dir / "lean"), "-DwarningAsError=true", "-DautoImplicit=false"]
-    modules = ["Scope", "FranklCycle02", "Audit"]
+    modules = ["Scope", "FranklCycle03", "Audit"]
     for name in [*modules, "Report"]:
         fname = f"{name}.lean"
         data = (SOURCE / fname).read_bytes()
@@ -95,12 +95,12 @@ def run_check(formal: Path, work: Path, lean_bin: Path | None = None) -> None:
     report.check_returncode()
 
     expected_names = [
-        "FranklCycle02Proof.band_interpolation_thm",
-        "FranklCycle02Proof.price_shape_thm",
-        "FranklCycle02Proof.late_branch_thm",
-        "FranklCycle02Proof.clock_weighted_thm",
-        "FranklCycle02Proof.global_transfer_thm",
-        "FranklCycle02Proof.exact_bound_thm",
+        "FranklCycle03Proof.curvature_recovery_thm",
+        "FranklCycle03Proof.three_piece_plane_thm",
+        "FranklCycle03Proof.tail_endpoint_thm",
+        "FranklCycle03Proof.grouped_price_envelope_thm",
+        "FranklCycle03Proof.signed_clock_and_transfer_thm",
+        "FranklCycle03Proof.exact_cycle03_bound_thm",
         "meetsAllTargets",
     ]
     lines = [line.strip() for line in report.stdout.splitlines() if line.strip()]
