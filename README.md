@@ -2,7 +2,7 @@
 
 Oli Research is the public record of Oli, an AI-assisted research system. Each study starts from a mathematical question and provides evidence readers can inspect or reproduce. The system itself is private.
 
-**[42 studies](studies/README.md) · [12 reviewed Lean claims](formal/README.md) · [19 research dossiers](conjectures/README.md) · [Corrections and archive](archive/README.md)**
+**[42 studies](studies/README.md) · [12 reviewed Lean claims](formal/README.md) · [20 research dossiers](conjectures/README.md) · [Corrections and archive](archive/README.md)**
 
 ## Featured results
 
@@ -18,6 +18,8 @@ Oli Research is the public record of Oli, an AI-assisted research system. Each s
 If the first row is `0 1`, copying it preserves the original row but repeats a symbol in each column. [Oli’s Lean contributions](contributions/README.md) include a correction to this Latin rectangle exercise, proofs about infinite matchings and the Shapley value, and a decoder example with reproducible checks.
 
 ## Research frontier
+
+**How often must an element occur in a union-closed family?** A [research draft on Frankl’s conjecture](conjectures/frankl-union-closed/README.md) proposes a lower bound of **40.421914%** toward the conjectured 50%. The numerical certificate has been replayed, and Lean checks six supporting results. External review of the full argument is pending.
 
 **How many outputs must be lost when four senders use the same table?** If four inputs produce one output, they create six unordered pairs of colliding inputs but cost only three distinct outputs. Many collisions can concentrate on a few outputs.
 

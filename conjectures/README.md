@@ -2,6 +2,12 @@
 
 Each entry links to the result and states the scope of the available evidence. The [Lean catalog](../formal/README.md) lists claims admitted through the repository's publication review.
 
+## Extremal set theory
+
+| Project | Evidence |
+| --- | --- |
+| [Frankl’s union-closed sets conjecture](frankl-union-closed/README.md) | Proposed frequency bound above 0.40421914. The [proof draft](frankl-union-closed/PROOF.md) builds on Shao–Zhou and Long. [Numerical replay and six Lean lemmas](frankl-union-closed/REPRODUCE.md) support the argument. External review and priority remain open. |
+
 ## Topology
 
 | Project | Evidence |

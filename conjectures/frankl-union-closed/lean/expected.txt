@@ -1,0 +1,17 @@
+Lean 4.36.0 (leanprover/lean4:v4.36.0)
+479ab085537f52b9256941b53e24d0f74561faec0304c8592df03ef1151d4e49  Scope.lean
+b8015194dbde845bba7b983c79ba554f836eeac11f7edf96450f9e9b95b4ea29  FranklCycle02.lean
+50c3e93b6d7b3ed9f38da38818e66f78c3ddaa375f1e49f077751088004e023b  Audit.lean
+a2f096cc57c1ad650008c9fdc175c3708d1091bf4ff0ab62e72c59ed9018c139  Report.lean
+'FranklCycle02Proof.band_interpolation_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FranklCycle02Proof.price_shape_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FranklCycle02Proof.late_branch_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FranklCycle02Proof.clock_weighted_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FranklCycle02Proof.global_transfer_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FranklCycle02Proof.exact_bound_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'meetsAllTargets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Scope
+replaying FranklCycle02
+replaying Audit
+REPLAY_OK 4.36.0
