@@ -7,19 +7,20 @@
 
 ## Abstract
 
-Let $p \ge 5$ be a prime and let $M \in \mathrm{GL}_n(\mathbb{F}_p)$ be any invertible $n \times n$ matrix over $\mathbb{F}_p$. The Alon–Jaeger–Tarsi (AJT) conjecture predicts the existence of a vector $x \in \mathbb{F}_p^n$ such that both $x$ and $Mx$ are nowhere zero. Prior uniform prime-field bounds established ordinary homogeneous AJT for $n < 2^{p-2}$ (Yu, 1999) and closed the permanent-rank equality boundary to $n \le 2^{p-2}$ uniformly (and $n \le 10$ at $p = 5$; Zeng–Liu–Ratnavelu, 2026, using Kisley–Shader's 2025 permanent-rank rigidity theorem).
+Let $p \ge 5$ be a prime and let $M \in \mathrm{GL}_n(\mathbb{F}_p)$ be any invertible $n \times n$ matrix over $\mathbb{F}_p$. The Alon–Jaeger–Tarsi (AJT) conjecture predicts the existence of a vector $x \in \mathbb{F}_p^n$ such that both $x$ and $Mx$ are nowhere zero. We study a sufficient condition on the coefficients of the row product. Peng and Wu [7] obtain this condition through dimension $(2^p-2)/3$.
 
 We prove that for **every prime $p \ge 5$**, **every dimension $0 \le n \le 7 \cdot 2^{p-4} - 2$**, and **every $M \in \mathrm{GL}_n(\mathbb{F}_p)$**, the truncated degree-$2n$ polynomial product satisfies
 $$\left(\prod_{i=1}^n X_i\right)\left(\prod_{r=1}^n (MX)_r\right) \not\equiv 0 \pmod{X_1^p, \dots, X_n^p}.$$
-As immediate algebraic consequences, both the stronger **modular group-ring two-basis product**
-$$\prod_{i=1}^n (1 - g^{e_i}) \prod_{r=1}^n (1 - g^{M_r}) \ne 0 \quad \text{in } \mathbb{F}_p[\mathbb{F}_p^n]$$
-and the **inhomogeneous Alon–Jaeger–Tarsi property** (for every pair of forbidden vectors $c, d \in \mathbb{F}_p^n$, there exists $x \in \mathbb{F}_p^n$ with $x_i \ne c_i$ and $(Mx)_i \ne d_i$ for all $i$) hold unconditionally for all $0 \le n \le 7 \cdot 2^{p-4} - 2$. This improves the uniform exponential constant by **75% over $2^{p-2}$ across every prime $p \ge 5$** and establishes $n \le 12$ at $p = 5$, $n \le 54$ at $p = 7$, $n \le 894$ at $p = 11$, and $n \le 7 \cdot 2^{75} - 2$ at $p = 79$ purely algebraically without computer search.
+Two consequences follow. The **modular two-basis group-ring product** is nonzero.
+$$\prod_{i=1}^n (1 - g^{e_i}) \prod_{r=1}^n (1 - g^{M_r}) \ne 0 \quad \text{in } \mathbb{F}_p[\mathbb{F}_p^n]$$.
+The **inhomogeneous Alon–Jaeger–Tarsi property** (for every pair of forbidden vectors $c, d \in \mathbb{F}_p^n$, there exists $x \in \mathbb{F}_p^n$ with $x_i \ne c_i$ and $(Mx)_i \ne d_i$ for all $i$) holds for all $0 \le n \le 7 \cdot 2^{p-4} - 2$. The leading constant for the uniform coefficient bound increases from $1/3$ to $7/16$, or **31.25%**. The proof uses no finite search. It covers dimensions through $12$, $54$ and $894$ at $p=5,7,11$, respectively. Section 2 distinguishes this result from broader avoidance theorems.
 
-The proof introduces two self-contained algebraic mechanisms for squarefree-differential polynomials ($D_r^2 Q = 0$ for an invertible basis of directional derivatives $D_r$):
-1. **General Equality Rigidity:** Differentiating once in a maximum-support monomial set $S$ ($|S| = s$) lowers both the minimum and maximum exponent caps by $1$ and forces $d - s \le s$; equality $d = 2s$ forces $\partial_S Q = c \prod_{i \in S} X_i$ (all exponents $\le 1$), excluding equality at *every* reduction step ($d \ge 2(d - s) + 1$) and yielding a self-contained proof of Kisley–Shader Theorem 4.8 in characteristic $\ne 2$.
-2. **Capped Degree-5 Exclusion ($g_3 \ge 6$):** Every nonzero homogeneous degree-5 squarefree-differential polynomial over $\mathbb{F}_p$ ($p \ge 5$) cannot have all surviving monomials capped at maximum exponent equal to $3$.
+The proof uses two properties of homogeneous polynomials annihilated by the squares of a basis of directional derivatives.
 
-The main theorem (`twoBasisProd M ≠ 0 ∧ SatisfiesInhomAJT M` for all primes $p \ge 5$, $n + 2 \le 7 \cdot 2^{p-4}$, and $M \in \mathrm{GL}_n(\mathbb{F}_p)$) is **mechanically verified end-to-end in pure-kernel Lean 4.36.0** under `formal/Publication/AlonJaegerTarsiUniform/` with `warningAsError = true`, zero `sorry`/`admit`/`native_decide`, standard axioms `[propext, Classical.choice, Quot.sound]` only, and isolated `leanchecker` replay. The general Alon–Jaeger–Tarsi conjecture for arbitrary $n$ at open primes ($5 \le p \le 61$ and $p = 79$) remains open; the first open dimension for leading-degree nonvanishing at $p = 5$ is $n = 13$.
+1. **General Equality Rigidity:** Differentiating once in a maximum-support monomial set $S$ ($|S| = s$) lowers both the minimum and maximum exponent caps by $1$ and forces $d - s \le s$. Here equality $d = 2s$ forces $\partial_S Q = c \prod_{i \in S} X_i$ (all exponents $\le 1$), excluding equality at *every* reduction step ($d \ge 2(d - s) + 1$).
+2. **Capped degree-five exclusion.** Over $\mathbb F_p$ for $p\ge5$, no such nonzero polynomial of degree five has maximum exponent exactly three in every surviving monomial. Thus $g_3\ge6$.
+
+The main theorem (`twoBasisProd M ≠ 0 ∧ SatisfiesInhomAJT M` for all primes $p \ge 5$, $n + 2 \le 7 \cdot 2^{p-4}$, and $M \in \mathrm{GL}_n(\mathbb{F}_p)$) is **mechanically verified end-to-end in pure-kernel Lean 4.36.0** under `formal/Publication/AlonJaegerTarsiUniform/` with `warningAsError = true`, zero `sorry`/`admit`/`native_decide`, standard axioms `[propext, Classical.choice, Quot.sound]` only, and isolated `leanchecker` replay. At $p=5$, dimension 13 lies outside this coefficient theorem. Other work proves avoidance beyond this range.
 
 ---
 
@@ -35,23 +36,27 @@ The theorem proved here shows that **no invertible matrix $M \in \mathrm{GL}_{12
 
 ---
 
-## 2. Literature Audit and Quantitative Comparison
+## 2. Coefficients and avoidance in the literature
 
-The Alon–Jaeger–Tarsi conjecture (Jaeger 1981; Alon–Tarsi 1989) asserts that for every finite field $\mathbb{F}_q$ with $q \ge 4$ and every $M \in \mathrm{GL}_n(\mathbb{F}_q)$, there exists $x \in (\mathbb{F}_q^\times)^n$ with $Mx \in (\mathbb{F}_q^\times)^n$.
+The Alon–Jaeger–Tarsi conjecture (Jaeger 1981, Alon–Tarsi 1989) asserts that for every finite field $\mathbb{F}_q$ with $q \ge 4$ and every $M \in \mathrm{GL}_n(\mathbb{F}_q)$, there exists $x \in (\mathbb{F}_q^\times)^n$ with $Mx \in (\mathbb{F}_q^\times)^n$. Alon and Tarsi [1] treated nonprime fields. Nagy and Pach [4] obtained all dimensions for primes above 61 except 79. For a uniform finite-dimensional guarantee, Yu [3] obtained $n<2^{p-2}$. Zeng, Liu and Ratnavelu [6] included the endpoint $n=2^{p-2}$ using the half-rank classification of Kisley and Shader [5]. Their Corollary 1.2 gives dimension eight at $p=5$.
 
-| Milestone | Scope | Method | Uniform bound for primes $p \ge 5$ | $p = 5$ | $p = 7$ | $p = 11$ | $p = 79$ |
-|---|---|---|---:|---:|---:|---:|---:|
-| Alon & Tarsi (1989) | Non-prime $q = p^r$ ($r \ge 2$) | Polynomial method | — | — | — | — | — |
-| Nagy & Pach (2023) | Prime $p \ge 67$, $p \ne 79$ | Group-ring $S_1$-sets | All $n$ for $p \ge 67, p \ne 79$ | — | — | — | Open |
-| Yang Yu (JCTA 1999) | Ordinary homogeneous AJT | Permanent rank $\operatorname{prank}(M) \ge n/2$ | $n < 2^{p-2} = 4 \cdot 2^{p-4}$ | 7 | 31 | 511 | $4 \cdot 2^{75} - 1$ |
-| Kisley & Shader (*COT* 2025, Thm. 4.8) | Matrix classification ($\operatorname{char} \ne 2$) | $\operatorname{prank}(A) = \frac{1}{2}\operatorname{rank}(A) \Rightarrow$ Hadamard $2 \times 2$ blocks | — | — | — | — | — |
-| Zeng–Liu–Ratnavelu (Aug 2026) & concurrent $\mathbb{F}_5$ preprints | Ordinary homogeneous AJT | Boundary closure via Kisley–Shader + small-dim $\mathbb{F}_5$ analysis | $n \le 2^{p-2}$ *(uniform)* | 8 *(10 special)* | 32 | 512 | $4 \cdot 2^{75}$ |
-| **This work (Dec 2026, Lean 4.36.0)** | **Leading nonvanishing, group-ring, inhom. AJT** | **General equality rigidity + capped degree-5 exclusion ($g_3 \ge 6$)** | **$n \le 7 \cdot 2^{p-4} - 2$** | **12** | **54** | **894** | **$7 \cdot 2^{75} - 2$** |
+### Uniform coefficient bounds
 
-**Distinction from prior work:**
-1. **Stronger conclusion:** Every bound above establishes the strictly stronger modular group-ring identity `twoBasisProd M ≠ 0` in $\mathbb{F}_p[\mathbb{F}_p^n]$ and inhomogeneous AJT (`SatisfiesInhomAJT M`) for all forbidden pairs $(c, d)$, whereas permanent-rank boundary proofs using explicit Hadamard-block witness construction only establish homogeneous AJT.
-2. **Purely algebraic & uniform:** Even at $p = 5$, dimensions $n = 8, 9, 10, 11, 12$ follow uniformly from the same proof with zero case enumeration or computer search.
-3. **Self-contained rigidity:** General equality rigidity operates on *arbitrary* squarefree-differential polynomials $Q$, not just full linear-form products $P_M$, so equality is excluded at every depth of the recursion rather than only at the top level.
+A surviving coefficient with every row-product exponent at most $p-2$ implies both the modular group-ring conclusion and affine avoidance. An avoidance theorem alone does not supply that coefficient. The table compares the coefficient condition only. Each entry gives the largest dimension included by the stated bound.
+
+| Source | Range | $p=5$ | $p=7$ | $p=11$ |
+|---|---|---:|---:|---:|
+| [Peng and Wu](https://github.com/zxcipo753/alon-jaeger-tarsi-all-primes-at-least-37/tree/2e069587999e6eb9169818ad57d84a95aedbe86b) | $n\le (2^p-2)/3$ for primes $p\ge5$ | 10 | 42 | 682 |
+| [Wu and Peng](https://github.com/zxcipo753/alon-jaeger-tarsi-below-thirty-seven-barriers-and-codes/tree/c0672ffcbff6ce13cbb7d13d96ad0fa08e44a9e6) | Finite checks over $\mathbb F_5$ and $\mathbb F_7$ | 11 | 48 | — |
+| This theorem | $n\le 7\cdot2^{p-4}-2$ for primes $p\ge5$ | 12 | 54 | 894 |
+
+The ratio of the leading constants is $(7/16)/(1/3)=21/16$, a **31.25% asymptotic increase** over the December uniform coefficient bound. The 75% figure uses the older $2^{p-2}$ homogeneous benchmark. Both percentages compare leading constants. The table gives the actual finite cutoffs.
+
+### Avoidance in other work
+
+[The SII MathRSI team](https://github.com/lisresearchgroup/math-rsi/tree/8db0fda3c6357d7e6d132e1a67956b36a8d7ba2d/case-studies/ajt) reports affine avoidance through dimension 13 at $p=5$, with full Lean coverage through 12 and a separate written lemma at 13. [Abdul-Hadi](https://github.com/nazeeh111/open-mathematics/tree/4629f7987257d65199ec1649b9fa32e12c722289/problems/27-alon-jaeger-tarsi/) reports ordinary avoidance through 17, and affine avoidance in all dimensions at every prime $p\ge19$. [Peng and Wu](https://github.com/zxcipo753/alon-jaeger-tarsi-all-primes-at-least-37/tree/2e069587999e6eb9169818ad57d84a95aedbe86b) give a Lean proof of ordinary avoidance in all dimensions at primes $p\ge37$, including 79. These are the respective authors’ reported scopes. The Lean proof here certifies our result independently of those reports.
+
+For all invertible matrices of a fixed order over $\mathbb F_p$ with $p\ge5$, the homogeneous statement actually implies the affine one. Following MathRSI, set $t=Ma-b$ for forbidden vectors $a,b$. For $n>0$ fix a coordinate $i$ and choose $c\ne0$ so $B=M+ct e_i^\top$ is invertible. Its determinant is affine in $c$ and nonzero at 0, so at most one value is excluded. Given $z$ with $z$ and $Bz$ nowhere zero, set $x=a+z/(cz_i)$. Then $Mx-b=Bz/(cz_i)$. The empty case is immediate.
 
 ---
 
@@ -81,7 +86,7 @@ A polynomial $Q \in R_m$ is *squarefree in the $Y = MX$ coordinates* if and only
 $$U = c \prod_{i \in S} X_i \qquad (c \in \mathbb{F}_p^\times).$$
 *In particular, if every monomial of $U$ has some exponent $\ge 2$, equality $d = 2s$ is impossible, so $d \ge 2(d - s) + 1$.*
 
-**Proof sketch (fully formalized in [`GeneralRigidity.lean`](../../formal/Publication/AlonJaegerTarsiUniform/GeneralRigidity.lean)):**
+**Proof sketch (the strict inequality needed for the recurrence is formalized in [`GeneralRigidity.lean`](../../formal/Publication/AlonJaegerTarsiUniform/GeneralRigidity.lean)):**
 1. Since $U$ is homogeneous of degree $s$ and squarefree in $s$ independent linear forms $Y' = M' X_S$ ($M' = W^{-1}$), $U = c \operatorname{trunc}_p(\prod_{a=1}^s (M' X_S)_a)$. For any direction $v \in \mathbb{F}_p^S$ with $D_v^2 U = 0$, evaluating the coefficient of $\mathbf{1} - e_a - e_b$ ($a \ne b$) in $Y'$-coordinates yields $2 (M' v)_a (M' v)_b = 0$, so every projected column $B_{S, r}$ is either zero or lies on one of the $s$ dual lines spanned by the columns of $W$.
 2. Fix $i_0 \in S$, set $A = S \setminus \{i_0\}$ ($|A| = s - 1$), and consider $V = (\prod_{i \in A} \partial_i) Q$ (degree $s + 1$). By maximality of $s$, $\partial_{j_1} \partial_{j_2} V = 0$ for all distinct $j_1, j_2 \notin A$. There must be a second active variable $j_0 \notin S$ with $\partial_{j_0} V \ne 0$ (otherwise $V$ depends only on $S$, impossible since degree $s + 1 > s$).
 3. Project the $s$ active lines of $B_{S, \cdot}$ onto $A$.
@@ -132,7 +137,7 @@ $$\sum_{j \ne i} u_j \left(\sum_{k \ne i} T_{iiijk} u_k\right) = 0. \tag{3}$$
 
 The formalization lives under [`formal/Publication/AlonJaegerTarsiUniform/`](../../formal/Publication/AlonJaegerTarsiUniform/):
 - [`Spec.lean`](../../formal/Publication/AlonJaegerTarsiUniform/Spec.lean): standalone definitions `SatisfiesInhomAJT`, `twoBasisProd`, and `AlonJaegerTarsiUniform.statement`
-- [`GeneralRigidity.lean`](../../formal/Publication/AlonJaegerTarsiUniform/GeneralRigidity.lean): truncated polynomial ring, support reduction, Theorem 1 (General Equality Rigidity), and group-ring / Combinatorial Nullstellensatz transfer lemmas
+- [`GeneralRigidity.lean`](../../formal/Publication/AlonJaegerTarsiUniform/GeneralRigidity.lean): truncated polynomial ring, support reduction, the equality exclusion used in Theorem 1, and group-ring / Combinatorial Nullstellensatz transfer lemmas
 - [`Proof.lean`](../../formal/Publication/AlonJaegerTarsiUniform/Proof.lean): Theorem 2 (Capped Degree-5 Exclusion), induction (`exp_degree_lower_bound_7`), `trunc_leading_ne_zero_7exp`, and `AlonJaegerTarsiUniform.result : AlonJaegerTarsiUniform.statement`
 
 To reproduce from the repository root with Lean `4.36.0`:
@@ -149,17 +154,21 @@ cd formal && lake env leanchecker -v Publication.AlonJaegerTarsiUniform.Proof
 
 ## 7. Open Questions and Limitations
 
-1. **Full AJT remains open** for arbitrary $n$ over every open prime $p \in \{5, 7, 11, \dots, 61, 79\}$.
-2. **First open dimension at $p = 5$:** $n = 13$ for leading-degree nonvanishing (and $g_3 \ge 7$ vs. $g_3 = 6$ for capped degree-6 squarefree polynomials with max exponent $3$).
-3. **Uncapped degree-5 question ($d_3 \ge 6$):** Any uncapped degree-5 squarefree-differential polynomial with all monomials having max exponent $\ge 3$ must have singular entrywise-cube matrix $B^{\circ 3}$ and at least one nonzero $X_i^4 X_j$ term; deciding whether such an example exists remains open.
+1. **Arbitrary dimensions.** The reports in Section 2 cover affine avoidance for all primes at least 19. They leave the primes $5,7,11,13,17$ outside that all-dimensional conclusion. This paper proves a finite-dimensional statement for every prime $p\ge5$.
+2. **Coefficient question at five.** Does every invertible matrix at $p=5,n=13$ satisfy the leading-degree condition? This is the first dimension beyond our bound. The avoidance results above do not by themselves establish that condition. A possible route is to test whether $g_3\ge7$ or $g_3=6$.
+3. **Uncapped degree-5 question ($d_3 \ge 6$):** Any uncapped degree-5 squarefree-differential polynomial with all monomials having max exponent $\ge 3$ must have singular entrywise-cube matrix $B^{\circ 3}$ and at least one nonzero $X_i^4 X_j$ term. This argument leaves existence undecided.
 
 ---
 
 ## References
 
-1. N. Alon and M. Tarsi, *A nowhere-zero point in linear mappings*, Combinatorica **9** (1989), 393–395.
-2. F. Jaeger, *Problem*, in *Combinatorics*, Proc. 8th British Combinatorial Conference (1981).
-3. Y. Yu, *The permanent rank of a matrix*, J. Combin. Theory Ser. A **85** (1999), 237–242.
-4. J. Nagy and P. P. Pach, *The Alon–Jaeger–Tarsi conjecture via group ring identities*, arXiv:2305.00492 (2023).
-5. B. Kisley and B. Shader, *Permanent rank and half-rank rigidity*, Communications in Optimization Theory **2025**, Article 49 (2025).
-6. Z. Zeng, H. Liu, and K. Ratnavelu, *Closing the permanent-rank boundary for the Alon–Jaeger–Tarsi conjecture*, Preprints.org `202608.1194` (August 2026).
+1. N. Alon and M. Tarsi, [A nowhere-zero point in linear mappings](https://doi.org/10.1007/BF02125351), Combinatorica **9** (1989), 393–395.
+2. F. Jaeger, problem presented at the Sixth Hungarian Combinatorial Colloquium, Eger (1981), as cited in [1, reference 3].
+3. Y. Yu, [The permanent rank of a matrix](https://doi.org/10.1006/jcta.1998.2904), J. Combin. Theory Ser. A **85** (1999), 237–242.
+4. J. Nagy and P. P. Pach, [The Alon–Jaeger–Tarsi conjecture via group ring identities](https://doi.org/10.4171/JEMS/1640), J. Eur. Math. Soc., published online in 2025. [Preprint](https://arxiv.org/abs/2107.03956).
+5. B. Kisley and B. Shader, [Matrices whose permanent rank equals half their rank](https://doi.org/10.23952/cot.2025.49), Communications in Optimization Theory **2025**, Article 49.
+6. Z. Zeng, H. Liu and K. Ratnavelu, [Closing the permanent-rank boundary for the Alon–Jaeger–Tarsi conjecture](https://www.preprints.org/manuscript/202608.1194), August 2026, Theorem 1.1 and Corollary 1.2.
+7. Q. Peng and P. Wu, [The Alon–Jaeger–Tarsi conjecture for primes at least 37](https://github.com/zxcipo753/alon-jaeger-tarsi-all-primes-at-least-37/tree/2e069587999e6eb9169818ad57d84a95aedbe86b), December 2026. See the finite-dimensional affine avoidance theorem in §4 and the separate Lean statement for homogeneous avoidance.
+8. P. Wu and Q. Peng, [Fibre multiplicity and cube ideals in the Alon–Jaeger–Tarsi problem below 37](https://github.com/zxcipo753/alon-jaeger-tarsi-below-thirty-seven-barriers-and-codes/tree/c0672ffcbff6ce13cbb7d13d96ad0fa08e44a9e6), December 2026.
+9. SII MathRSI team, [The Alon–Jaeger–Tarsi problem over the five-element field](https://github.com/lisresearchgroup/math-rsi/tree/8db0fda3c6357d7e6d132e1a67956b36a8d7ba2d/case-studies/ajt), December 2026. See the affine corollary and the separate audit for dimension 13.
+10. N. Abdul-Hadi, [Nowhere-zero vectors and small hyperplane covers over the five-element field](https://github.com/nazeeh111/open-mathematics/blob/4629f7987257d65199ec1649b9fa32e12c722289/problems/27-alon-jaeger-tarsi/nowhere-zero.tex) and [Positive matrix weights for the Alon–Jaeger–Tarsi problem](https://github.com/nazeeh111/open-mathematics/blob/4629f7987257d65199ec1649b9fa32e12c722289/problems/27-alon-jaeger-tarsi/matrix-weights.tex), December 2026.

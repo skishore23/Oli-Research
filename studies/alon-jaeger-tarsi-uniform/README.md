@@ -4,15 +4,25 @@ Take the prime field $\mathbb{F}_5$ and the $12 \times 12$ invertible matrix $M 
 
 The Lean-checked theorem below establishes simultaneously for **every prime $p \ge 5$**, **every dimension $0 \le n \le 7 \cdot 2^{p-4} - 2$**, and **every invertible matrix $M \in \mathrm{GL}_n(\mathbb{F}_p)$** that both the modular two-basis group-ring product $\prod_i (1 - g^{e_i}) \prod_r (1 - g^{M_r}) \in \mathbb{F}_p[\mathbb{F}_p^n]$ is nonzero and **inhomogeneous Alon–Jaeger–Tarsi** holds (and hence ordinary homogeneous AJT at $c = d = 0$).
 
-## Uniform bound and comparison
+## Comparing the same conclusions
 
-| Source | Conclusion | Uniform bound ($p \ge 5$) | $p = 5$ | $p = 7$ | $p = 11$ | $p = 79$ |
-|---|---|---:|---:|---:|---:|---:|
-| Yu (1999) | Homogeneous AJT | $n < 2^{p-2} = 4 \cdot 2^{p-4}$ | 7 | 31 | 511 | $4 \cdot 2^{75} - 1$ |
-| Zeng–Liu–Ratnavelu (Aug 2026) | Homogeneous AJT | $n \le 2^{p-2}$ *(uniform)* | 8 *(10 special)* | 32 | 512 | $4 \cdot 2^{75}$ |
-| **This theorem (Lean 4.36.0)** | **Group-ring nonvanishing & inhomogeneous AJT** | **$n \le 7 \cdot 2^{p-4} - 2$** | **12** | **54** | **894** | **$7 \cdot 2^{75} - 2$** |
+A surviving coefficient with every row-product exponent at most $p-2$ implies both the modular group-ring conclusion and affine avoidance. An avoidance theorem alone does not supply that coefficient. The table compares the coefficient condition only. Each entry gives the largest dimension included by the stated bound.
 
-Asymptotically, $7 \cdot 2^{p-4} - 2$ improves the uniform exponential threshold by **75%** over $2^{p-2}$ across every prime $p \ge 5$, while certifying the strictly stronger group-ring nonvanishing and inhomogeneous AJT conclusions purely algebraically with no finite search. See the [standalone manuscript and literature audit](MANUSCRIPT.md) for the complete mathematical writeup and bibliography.
+| Source | Range | $p=5$ | $p=7$ | $p=11$ |
+|---|---|---:|---:|---:|
+| [Peng and Wu](https://github.com/zxcipo753/alon-jaeger-tarsi-all-primes-at-least-37/tree/2e069587999e6eb9169818ad57d84a95aedbe86b) | $n\le (2^p-2)/3$ for primes $p\ge5$ | 10 | 42 | 682 |
+| [Wu and Peng](https://github.com/zxcipo753/alon-jaeger-tarsi-below-thirty-seven-barriers-and-codes/tree/c0672ffcbff6ce13cbb7d13d96ad0fa08e44a9e6) | Finite checks over $\mathbb F_5$ and $\mathbb F_7$ | 11 | 48 | — |
+| This theorem | $n\le 7\cdot2^{p-4}-2$ for primes $p\ge5$ | 12 | 54 | 894 |
+
+The ratio of the leading constants is $(7/16)/(1/3)=21/16$, a **31.25% asymptotic increase** over the December uniform coefficient bound. The 75% figure uses the older $2^{p-2}$ homogeneous benchmark. Both percentages compare leading constants. The table gives the actual finite cutoffs.
+
+### Avoidance in other work
+
+[The SII MathRSI team](https://github.com/lisresearchgroup/math-rsi/tree/8db0fda3c6357d7e6d132e1a67956b36a8d7ba2d/case-studies/ajt) reports affine avoidance through dimension 13 at $p=5$, with full Lean coverage through 12 and a separate written lemma at 13. [Abdul-Hadi](https://github.com/nazeeh111/open-mathematics/tree/4629f7987257d65199ec1649b9fa32e12c722289/problems/27-alon-jaeger-tarsi/) reports ordinary avoidance through 17, and affine avoidance in all dimensions at every prime $p\ge19$. [Peng and Wu](https://github.com/zxcipo753/alon-jaeger-tarsi-all-primes-at-least-37/tree/2e069587999e6eb9169818ad57d84a95aedbe86b) give a Lean proof of ordinary avoidance in all dimensions at primes $p\ge37$, including 79. These are the respective authors’ reported scopes. The Lean proof here certifies our result independently of those reports.
+
+For all invertible matrices of a fixed order over $\mathbb F_p$ with $p\ge5$, the homogeneous statement actually implies the affine one. Following MathRSI, set $t=Ma-b$ for forbidden vectors $a,b$. For $n>0$ fix a coordinate $i$ and choose $c\ne0$ so $B=M+ct e_i^\top$ is invertible. Its determinant is affine in $c$ and nonzero at 0, so at most one value is excluded. Given $z$ with $z$ and $Bz$ nowhere zero, set $x=a+z/(cz_i)$. Then $Mx-b=Bz/(cz_i)$. The empty case is immediate.
+
+See the [manuscript](MANUSCRIPT.md) for the proof and references.
 
 ## Proof structure
 
@@ -24,7 +34,7 @@ Asymptotically, $7 \cdot 2^{p-4} - 2$ improves the uniform exponential threshold
 ## Scope and limitations
 
 - The public Lean claim `AlonJaegerTarsiUniform.statement` certifies `twoBasisProd M ≠ 0 ∧ SatisfiesInhomAJT M` for every prime $p \ge 5$, every $n$ with $n + 2 \le 7 \cdot 2^{p-4}$, and every $M \in \mathrm{GL}_n(\mathbb{F}_p)$. The intermediate truncated-polynomial nonvanishing theorem `trunc_leading_ne_zero_7exp` is proved inside [`Proof.lean`](../../formal/Publication/AlonJaegerTarsiUniform/Proof.lean) as the engine driving both conjuncts.
-- The general Alon–Jaeger–Tarsi conjecture for arbitrary $n$ at open primes ($5 \le p \le 61$ and $p = 79$) remains open. The first open dimension for this method at $p = 5$ is $n = 13$.
+- The first dimension beyond this coefficient theorem at $p=5$ is 13. The avoidance literature covers larger dimensions.
 - Independent external mathematical peer review and exhaustive archival priority verification remain open; corrections and pointers to related work are welcome.
 
 <!-- BEGIN LEAN CLAIM -->
