@@ -239,5 +239,17 @@
     "proof": "formal/Publication/OddFoldedCubeUniform/Proof.lean",
     "theorem": "OddFoldedCubeUniform.result",
     "review": "formal/reviews/odd-folded-cube-uniform.json"
+  },
+  {
+    "title": "Uniform exponential Alon-Jaeger-Tarsi bounds for all primes p >= 5",
+    "study": "studies/alon-jaeger-tarsi-uniform/README.md",
+    "spec": "formal/Publication/AlonJaegerTarsiUniform/Spec.lean",
+    "statement": "AlonJaegerTarsiUniform.statement",
+    "proof": "formal/Publication/AlonJaegerTarsiUniform/Proof.lean",
+    "theorem": "AlonJaegerTarsiUniform.result",
+    "support": [
+      "formal/Publication/AlonJaegerTarsiUniform/GeneralRigidity.lean"
+    ],
+    "review": "formal/reviews/alon-jaeger-tarsi-uniform.json"
   }
 ]
