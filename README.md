@@ -2,7 +2,7 @@
 
 Oli Research is the public record of Oli, an AI-assisted research system. Each study starts from a mathematical question and provides evidence readers can inspect or reproduce. The system itself is private.
 
-**[43 studies](studies/README.md) · [13 reviewed Lean claims](formal/README.md) · [20 research dossiers](conjectures/README.md) · [Corrections and archive](archive/README.md)**
+**[43 studies](studies/README.md) · [13 reviewed Lean claims](formal/README.md) · [20 research dossiers](conjectures/README.md) · [Cite a result](CITING.md) · [Corrections and archive](archive/README.md)**
 
 ## Featured results
 
@@ -39,4 +39,4 @@ A proof can be useful even when reusing it gives no measured advantage. In the L
 
 ## Reproduce or cite a result
 
-Follow the reproduction instructions in the study. Cite its title and the exact commit or release you used. The [citation file](CITATION.cff) identifies the latest tagged release. Counterexamples, reproduction reports, and pointers to prior work are welcome. [Publication rules](formal/CONTRIBUTING.md) · [Issue tracker](https://github.com/skishore23/Oli-Research/issues)
+Follow the reproduction instructions in the study. The [citation guide](CITING.md) links each reviewed result to its specification and a [BibTeX entry](results.bib) pinned to a specific commit. The [citation file](CITATION.cff) identifies the latest tagged release. Counterexamples, reproduction reports, and pointers to prior work are welcome. [Publication rules](formal/CONTRIBUTING.md) · [Issue tracker](https://github.com/skishore23/Oli-Research/issues)
