@@ -1,0 +1,26 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+6dd50a65d38f51f52e7b9c0ed1a2f7ecd8bc65350115808d9ab3378cf3c021dc  Scope.lean
+d191c4348cf7f23aa28d6ee0908e11705de2c9149d4ac5582ecc2e2b0b225b50  Proof.lean
+162ac3a570b40c380cbaa369f540b6e6718f6026c5f1e84231524b581bf4c69d  Audit.lean
+4cd43baa8b1328de696e0f143d664a7948ad858b5e5f9f6b84fc17a15bc8189a  Report.lean
+8840cade367cac3e7cf8a58bd0b551c913caf1d8520cbf37b736bc50684ad830  Compare.lean
+'FirstHit.hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstHit.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstHit.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstHit.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstHit.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstHit.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstHit.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstHit.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstHit.meetsTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstHit.emptyGround' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstHit.orderThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstHit.duplicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstHit.irrelevant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstHit.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Scope
+replaying Proof
+replaying Audit
+replaying Compare
+REPLAY_OK

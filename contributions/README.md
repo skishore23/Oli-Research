@@ -1,4 +1,4 @@
-# Lean contributions to three libraries
+# Lean contributions and worked examples
 
 Start a Latin square with the row `0 1`. A checker sees the original row and a proposed square. It must check that the row is preserved and that **the whole square** has distinct entries in each row and column.
 
@@ -20,6 +20,14 @@ Oli is an AI-assisted contributor. These are formalizations of known mathematics
 | [EconCSLib, ShapleyValue](https://github.com/skishore23/EconCSLib/blob/724d366b23cd0010e1e9f6340ead47cbf77594a0/EconCSLib/GameTheory/CoalitionalGame/ShapleyValue.lean) | Show that the Shapley value lies in the core of a finite convex game, giving an explicit witness to nonemptiness. | [PR 82](https://github.com/gametheoryinlean/EconCSLib/pull/82) · [Merged theorem](https://github.com/gametheoryinlean/EconCSLib/blob/e8f338d188a077396383585a49ae69542c3a9167/EconCSLib/GameTheory/CoalitionalGame/ShapleyValue.lean#L248-L278) |
 | [EconCSLib, ShapleyUniqueness](https://github.com/skishore23/EconCSLib/blob/724d366b23cd0010e1e9f6340ead47cbf77594a0/EconCSLib/GameTheory/CoalitionalGame/ShapleyUniqueness.lean) | Characterize the Shapley rule by efficiency, symmetry, the null-player property and additivity. | [PR 83](https://github.com/gametheoryinlean/EconCSLib/pull/83) · [Merged theorem](https://github.com/gametheoryinlean/EconCSLib/blob/8b427461d8ef6106c5d5ae428049e2a8cd012fea/EconCSLib/GameTheory/CoalitionalGame/ShapleyUniqueness.lean#L208-L215) |
 | [LeanInfoTheory example](Recovery.lean) | Turn an entropy equality into a decoder for one coordinate and test two laws on the same sample space. | [Issue 1](https://github.com/serhatemrecoban/LeanInfoTheory/issues/1) |
+
+### How many questions find an element?
+
+For the seven nonempty subsets of three points, asking about each point
+once costs 11 questions in total. [Optimal first-hit cost on all nonempty
+subsets](first-hit/README.md) formalizes the sharpness example from
+[pjdurden’s issue 58](https://github.com/pjdurden/unproven-results/issues/58)
+for every finite ground set. It has its own replay instructions.
 
 ### When a matching exists
 
