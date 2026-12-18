@@ -1,0 +1,5 @@
+shortfall 0 exact True runner True reported fraction 1.0
+shortfall 1 exact False runner True reported fraction 0.999999999999
+shortfall 2 exact False runner False reported fraction 0.999999999998
+Base R controls passed
+PASS: published example, 93 valid and 7 rejected fixtures, 2304 small networks, 6 edge cases and 3 tolerance controls
