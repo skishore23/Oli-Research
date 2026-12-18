@@ -1,0 +1,18 @@
+Lean (version 4.34.0, arm64-apple-darwin24.6.0, commit 293d5d0c0c3f3dded4688b3ccd6a33939ac5102b, Release)
+7c12d88397d0955bd05935c4149a7703c1eabe5383ac00088e8dd2e515082337  Scope.lean
+9834c95a20585f821e6745ca9718488d061eec09d7311568c59345136e77f048  Proof.lean
+e234efa6a4fb862e2641c8dc90e5e08560aec96bd7e55fb984fa3ad5db2480a7  Audit.lean
+065277072c6860f235c10426f6fc90510fa84682dd3e078d03444294c97a0f14  Report.lean
+'CloudTransport.potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CloudTransport.dualBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CloudTransport.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CloudTransport.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CloudTransport.permute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CloudTransport.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CloudTransport.meetsTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CloudTransport.splitPlan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CloudTransport.missingColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Scope
+replaying Proof
+replaying Audit
+REPLAY_OK
