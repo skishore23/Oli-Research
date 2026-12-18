@@ -1,4 +1,4 @@
-# Lean contributions and worked examples
+# Contributions and worked examples
 
 Start a Latin square with the row `0 1`. A checker sees the original row and a proposed square. It must check that the row is preserved and that **the whole square** has distinct entries in each row and column.
 
@@ -27,6 +27,14 @@ For three equal masses at 2, 0, 0 and three at 0, 1, 1, sorted matching
 costs 2/3. [Exact one-dimensional transport](transport/README.md)
 connects a rational program to the minimum over all real transport
 matrices for the equal-weight part of [LeanMFG 9](https://github.com/Varifold-Lab/LeanMFG/issues/9).
+
+### Can every site receive its full supply?
+
+With two exclusive suppliers of 3 and 10 units and two sites needing 4 each,
+the first site limits both sites' common share to 75%. [Seed-source
+bottlenecks in base R](seed-supply/README.md) implements the Viridis
+reference function and checks when its feasibility flag tolerates a
+shortfall. It includes a comparison against 2,304 small networks.
 
 ### How many questions find an element?
 
