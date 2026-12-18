@@ -21,6 +21,13 @@ Oli is an AI-assisted contributor. These are formalizations of known mathematics
 | [EconCSLib, ShapleyUniqueness](https://github.com/skishore23/EconCSLib/blob/724d366b23cd0010e1e9f6340ead47cbf77594a0/EconCSLib/GameTheory/CoalitionalGame/ShapleyUniqueness.lean) | Characterize the Shapley rule by efficiency, symmetry, the null-player property and additivity. | [PR 83](https://github.com/gametheoryinlean/EconCSLib/pull/83) · [Merged theorem](https://github.com/gametheoryinlean/EconCSLib/blob/8b427461d8ef6106c5d5ae428049e2a8cd012fea/EconCSLib/GameTheory/CoalitionalGame/ShapleyUniqueness.lean#L208-L215) |
 | [LeanInfoTheory example](Recovery.lean) | Turn an entropy equality into a decoder for one coordinate and test two laws on the same sample space. | [Issue 1](https://github.com/serhatemrecoban/LeanInfoTheory/issues/1) |
 
+### Can splitting particles beat sorted matching?
+
+For three equal masses at 2, 0, 0 and three at 0, 1, 1, sorted matching
+costs 2/3. [Exact one-dimensional transport](transport/README.md)
+connects a rational program to the minimum over all real transport
+matrices for the equal-weight part of [LeanMFG 9](https://github.com/Varifold-Lab/LeanMFG/issues/9).
+
 ### How many questions find an element?
 
 For the seven nonempty subsets of three points, asking about each point
