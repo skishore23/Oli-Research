@@ -1,0 +1,22 @@
+{
+  "claim": {
+    "title": "Rota's Basis Conjecture for finite co-paving matroids with disjoint bases",
+    "study": "studies/rota-copaving/README.md",
+    "spec": "formal/Publication/RotaCopaving/Spec.lean",
+    "statement": "RotaCopaving.statement",
+    "proof": "formal/Publication/RotaCopaving/Proof.lean",
+    "theorem": "RotaCopaving.result",
+    "review": "formal/reviews/rota-copaving.json"
+  },
+  "proposer": "Oli (Antigravity)",
+  "statement_reviewer": "Independent Statement and Scope Reviewer (research subagent d94a4e60)",
+  "final_reviewer": "Independent Final Semantic Fidelity and Significance Reviewer (Claude CLI)",
+  "approved_statement_commit": "388343873bd2faa54ae047c07cbc729c5b47e6d5",
+  "spec_sha256": "c7ecae85ed0347447be4d13fa55c8b963c0cbc86155a635a635b9a567512a3a1",
+  "proof_sha256": "d3cb2d5e7ec9972b108c7f75df659d339a8e723a205ea48eeed6757c526797f9",
+  "support_sha256": {},
+  "readme_sha256": "752902b92f7dcbaac41d23561d1d00be7366711d426c5762a808d8de6220f165",
+  "decision": "APPROVED",
+  "scope": "The theorem proves Rota's Basis Conjecture for every finite co-paving matroid (dual is paving) of rank n when the n given bases are pairwise disjoint. The rows of the output array are bijections onto the given bases and every column is a basis. It says nothing about overlapping bases; the parallel-copy reduction breaks co-paving, so that case stays open. It is not a claim about general matroids.",
+  "significance": "This is the dual counterpart of Geelen-Humphries (2006) for paving matroids. It is a short, search-free, fully kernel-checked proof by a fiber double-count plus an exact first-moment identity with the equality case handled. It reaches matroids of arbitrary rank that are neither paving nor strongly base-orderable. It is a modest but genuine new structural class: the co-paving condition is strong (any two circuits span and have union at least n+2), and for rank at most 4 the result is already known computationally."
+}

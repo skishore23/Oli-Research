@@ -267,5 +267,14 @@
       "formal/Publication/ChordalPairEntropy/OnePageConeCert.lean"
     ],
     "review": "formal/reviews/chordal-pair-entropy.json"
+  },
+  {
+    "title": "Rota's Basis Conjecture for finite co-paving matroids with disjoint bases",
+    "study": "studies/rota-copaving/README.md",
+    "spec": "formal/Publication/RotaCopaving/Spec.lean",
+    "statement": "RotaCopaving.statement",
+    "proof": "formal/Publication/RotaCopaving/Proof.lean",
+    "theorem": "RotaCopaving.result",
+    "review": "formal/reviews/rota-copaving.json"
   }
 ]
