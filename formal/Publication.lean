@@ -29,6 +29,8 @@ import Publication.AlonJaegerTarsiUniform.Spec
 import Publication.AlonJaegerTarsiUniform.Proof
 import Publication.ChordalPairEntropy.Spec
 import Publication.ChordalPairEntropy.Proof
+import Publication.RotaCopaving.Spec
+import Publication.RotaCopaving.Proof
 
 #publication_check latinCapacity : LatinSpec.statement
 #publication_check twoRingRepair : RingSpec.statement
@@ -44,3 +46,4 @@ import Publication.ChordalPairEntropy.Proof
 #publication_check OddFoldedCubeUniform.result : OddFoldedCubeUniform.statement
 #publication_check AlonJaegerTarsiUniform.result : AlonJaegerTarsiUniform.statement
 #publication_check ChordalPairEntropy.result : ChordalPairEntropy.statement
+#publication_check RotaCopaving.result : RotaCopaving.statement
