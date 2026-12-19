@@ -251,5 +251,21 @@
       "formal/Publication/AlonJaegerTarsiUniform/GeneralRigidity.lean"
     ],
     "review": "formal/reviews/alon-jaeger-tarsi-uniform.json"
+  },
+  {
+    "title": "Exact forbidden-subgraph characterization of pairwise entropy on chordal graphs",
+    "study": "studies/chordal-pair-entropy/README.md",
+    "spec": "formal/Publication/ChordalPairEntropy/Spec.lean",
+    "statement": "ChordalPairEntropy.statement",
+    "proof": "formal/Publication/ChordalPairEntropy/Proof.lean",
+    "theorem": "ChordalPairEntropy.result",
+    "support": [
+      "formal/Publication/ChordalPairEntropy/BinaryRealization.lean",
+      "formal/Publication/ChordalPairEntropy/ChordalDecomp.lean",
+      "formal/Publication/ChordalPairEntropy/EntropyCore.lean",
+      "formal/Publication/ChordalPairEntropy/OnePageCone.lean",
+      "formal/Publication/ChordalPairEntropy/OnePageConeCert.lean"
+    ],
+    "review": "formal/reviews/chordal-pair-entropy.json"
   }
 ]

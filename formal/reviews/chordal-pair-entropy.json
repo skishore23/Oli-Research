@@ -1,0 +1,35 @@
+{
+  "decision": "APPROVED",
+  "proposer": "Oli formalization session (ADR-RECOVERY-005 pure-kernel Lean 4.36.0 proof of the chordal pairwise-entropy forbidden-subgraph classification)",
+  "statement_reviewer": "Independent Statement & Scope Reviewer subagent (separate statement-first scope and edge-case audit at pinned commit f38c6cb7)",
+  "final_reviewer": "Independent Final Semantic Fidelity & Significance Reviewers (Claude CLI post-build Lean/leanchecker audit + independent research subagent full-source audit)",
+  "approved_statement_commit": "f38c6cb7cb2e167e27e75c55961bc86cd76fd539",
+  "claim": {
+    "title": "Exact forbidden-subgraph characterization of pairwise entropy on chordal graphs",
+    "study": "studies/chordal-pair-entropy/README.md",
+    "spec": "formal/Publication/ChordalPairEntropy/Spec.lean",
+    "statement": "ChordalPairEntropy.statement",
+    "proof": "formal/Publication/ChordalPairEntropy/Proof.lean",
+    "theorem": "ChordalPairEntropy.result",
+    "support": [
+      "formal/Publication/ChordalPairEntropy/BinaryRealization.lean",
+      "formal/Publication/ChordalPairEntropy/ChordalDecomp.lean",
+      "formal/Publication/ChordalPairEntropy/EntropyCore.lean",
+      "formal/Publication/ChordalPairEntropy/OnePageCone.lean",
+      "formal/Publication/ChordalPairEntropy/OnePageConeCert.lean"
+    ],
+    "review": "formal/reviews/chordal-pair-entropy.json"
+  },
+  "spec_sha256": "b91958bc5c5265c8288d81bb13888d505d164dc4ad0faf6c381bee9348fee257",
+  "proof_sha256": "d505b080bc1fe7062d631ac4b97637c830155120a05335a972cfaade195f532e",
+  "support_sha256": {
+    "formal/Publication/ChordalPairEntropy/BinaryRealization.lean": "1fa8015e8245015f3c9708eb409100fa75e8cd2885f8ec9cfcae0ce73067a2ec",
+    "formal/Publication/ChordalPairEntropy/ChordalDecomp.lean": "c768d7607e0ce08f930f12895072e3e357ac1744477f6630d22cfbf5728f2a10",
+    "formal/Publication/ChordalPairEntropy/EntropyCore.lean": "10c5f3ac88c7cb4c1ae30d79c21fa42dd4503227c99e5fb6a73a7d4fded86a76",
+    "formal/Publication/ChordalPairEntropy/OnePageCone.lean": "752ffaa4fa3acd608100f264574a6791157cc07d0fad7676430d5cc3d013efb4",
+    "formal/Publication/ChordalPairEntropy/OnePageConeCert.lean": "77b0de2ed1249c11714e5e69b5c8111b5a06c1afef4a9450afdf857098ae14f2"
+  },
+  "readme_sha256": "bae25a2d35ba6be4cc34938ce22d249059ef21973ec6353a27a3b8b6a20921b1",
+  "scope": "The standalone statement ChordalPairEntropy.statement quantifies over every natural number n and every simple graph G : SimpleGraph (Fin n) satisfying IsChordal G (every injective cycle of length >= 4 has a chord; complete graphs satisfy this). It characterizes exact equality between the Euclidean closure of observable finite-distribution Shannon entropies in bits (InPairEntropyClosure G, on singletons and graph edges) and the projection of full Shannon polymatroids (InPairPolymatroid G, matching Fritz and Chaves's non-contextual partial polymatroids) as equivalent to containing neither K_5 (HasInducedK5 G) nor H_6 (HasInducedH6 G, using a full iff adjacency condition against symmetric irreflexive H6Adj) as an induced subgraph. Edge cases n = 0..4 are handled cleanly without vacuity; IsProbDist enforces nonempty finite probability spaces with zero-mass outcomes contributing negMulLog 0 = 0. ChordalPairEntropy.result proves ChordalPairEntropy.statement verbatim with axioms strictly [propext, Classical.choice, Quot.sound], zero sorry/admit/native_decide, and passes leanchecker on all seven modules. The result formalizes the closure / Shannon-inequality-sufficiency formulation for chordal pairwise scenarios only, leaving non-chordal graphs and higher-order marginal scenarios outside its scope.",
+  "significance": "This is a complete iff forbidden-subgraph classification for an infinite, natural graph family, with both directions mathematically substantive: the negative direction formalizes the Copy Lemma and the four-variable Zhang-Yeung inequality from scratch while eliminating unobserved triple entropies, and the positive direction combines a pure-kernel 26-step double-description cone certificate with canonical binary-subspace book realizations, clique-separator gluing, and chordal decomposition. It directly settles the complete-graph example and chordal case of Fritz and Chaves (arXiv:1112.4788, Section 8, Question 3) under the Shannon-inequality-sufficiency formulation: K_n is Shannon-tight on pairs iff n <= 4, and pair-only non-Shannon inequalities exist from K_5 and H_6 onward. External mathematical peer review and exhaustive archival priority verification remain open, as stated in the study."
+}

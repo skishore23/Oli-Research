@@ -15,3 +15,4 @@ This list is generated from the [publication manifest](claims.json). The archive
 - [Exact reachability obstructions for optional phase identifications](../studies/phase-quotient-obstruction/README.md#lean-checked-claim)
 - [Dimension-uniform storage upper bound on odd folded cubes](../studies/odd-folded-cube-uniform/README.md#lean-checked-claim)
 - [Uniform exponential Alon-Jaeger-Tarsi bounds for all primes p >= 5](../studies/alon-jaeger-tarsi-uniform/README.md#lean-checked-claim)
+- [Exact forbidden-subgraph characterization of pairwise entropy on chordal graphs](../studies/chordal-pair-entropy/README.md#lean-checked-claim)
