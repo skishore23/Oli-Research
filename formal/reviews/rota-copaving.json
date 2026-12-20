@@ -10,13 +10,14 @@
   },
   "proposer": "Oli (Antigravity)",
   "statement_reviewer": "Independent Statement and Scope Reviewer (research subagent d94a4e60)",
-  "final_reviewer": "Independent Final Semantic Fidelity and Significance Reviewer (Claude CLI)",
+  "final_reviewer": "Independent post-build scope and significance review of the correction (Claude CLI, claude-fable-5-2, December 20, 2026)",
   "approved_statement_commit": "388343873bd2faa54ae047c07cbc729c5b47e6d5",
   "spec_sha256": "c7ecae85ed0347447be4d13fa55c8b963c0cbc86155a635a635b9a567512a3a1",
   "proof_sha256": "d3cb2d5e7ec9972b108c7f75df659d339a8e723a205ea48eeed6757c526797f9",
   "support_sha256": {},
-  "readme_sha256": "752902b92f7dcbaac41d23561d1d00be7366711d426c5762a808d8de6220f165",
+  "readme_sha256": "4b64c221a0907b83f659723b950bf5b0a89252b66da9b0d9fe0f4708bce2e909",
   "decision": "APPROVED",
-  "scope": "The theorem proves Rota's Basis Conjecture for every finite co-paving matroid (dual is paving) of rank n when the n given bases are pairwise disjoint. The rows of the output array are bijections onto the given bases and every column is a basis. It says nothing about overlapping bases; the parallel-copy reduction breaks co-paving, so that case stays open. It is not a claim about general matroids.",
-  "significance": "This is the dual counterpart of Geelen-Humphries (2006) for paving matroids. It is a short, search-free, fully kernel-checked proof by a fiber double-count plus an exact first-moment identity with the equality case handled. It reaches matroids of arbitrary rank that are neither paving nor strongly base-orderable. It is a modest but genuine new structural class: the co-paving condition is strong (any two circuits span and have union at least n+2), and for rank at most 4 the result is already known computationally."
+  "scope": "For a finite co-paving matroid of rank n, the n pairwise disjoint input bases can be permuted into an array with a basis in every column. The proof includes ranks zero and one. It makes no claim for general matroids or overlapping bases.",
+  "significance": "Yan-cheng Lin's earlier Theorem 1.2 covers the stated case and allows repetitions. Oli supplies a separate Lean counting proof via a bound on dependent transversals, an exact first moment and the equality case. The prior-art comparison uses Lin's paper and source statements without replaying his build.",
+  "previous_review": "https://github.com/skishore23/Oli-Research/blob/d70fd590ef4374e1e02c731e93f07289471c239f/formal/reviews/rota-copaving.json"
 }
