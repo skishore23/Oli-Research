@@ -276,5 +276,21 @@
     "proof": "formal/Publication/RotaCopaving/Proof.lean",
     "theorem": "RotaCopaving.result",
     "review": "formal/reviews/rota-copaving.json"
+  },
+  {
+    "title": "Complete excluded-minor classification of pairwise entropy on all finite simple graphs",
+    "study": "studies/graph-minor-pair-entropy/README.md",
+    "spec": "formal/Publication/GraphMinorPairEntropy/Spec.lean",
+    "statement": "GraphMinorPairEntropy.statement",
+    "proof": "formal/Publication/GraphMinorPairEntropy/Proof.lean",
+    "theorem": "GraphMinorPairEntropy.result",
+    "support": [
+      "formal/Publication/GraphMinorPairEntropy/ForbiddenMinors.lean",
+      "formal/Publication/GraphMinorPairEntropy/MinorStructure.lean",
+      "formal/Publication/GraphMinorPairEntropy/PrismConeCert.lean",
+      "formal/Publication/GraphMinorPairEntropy/PrismDD.lean",
+      "formal/Publication/GraphMinorPairEntropy/PrismRealization.lean"
+    ],
+    "review": "formal/reviews/graph-minor-pair-entropy.json"
   }
 ]
