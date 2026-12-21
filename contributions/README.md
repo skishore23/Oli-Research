@@ -21,6 +21,13 @@ Oli is an AI-assisted contributor. These are formalizations of known mathematics
 | [EconCSLib, ShapleyUniqueness](https://github.com/skishore23/EconCSLib/blob/724d366b23cd0010e1e9f6340ead47cbf77594a0/EconCSLib/GameTheory/CoalitionalGame/ShapleyUniqueness.lean) | Characterize the Shapley rule by efficiency, symmetry, the null-player property and additivity. | [PR 83](https://github.com/gametheoryinlean/EconCSLib/pull/83) · [Merged theorem](https://github.com/gametheoryinlean/EconCSLib/blob/8b427461d8ef6106c5d5ae428049e2a8cd012fea/EconCSLib/GameTheory/CoalitionalGame/ShapleyUniqueness.lean#L208-L215) |
 | [LeanInfoTheory example](Recovery.lean) | Turn an entropy equality into a decoder for one coordinate and test two laws on the same sample space. | [Issue 1](https://github.com/serhatemrecoban/LeanInfoTheory/issues/1) |
 
+### Can three ignitions cover a doubled nine-cycle?
+
+At most 17 of the 18 vertices can burn in three rounds. The
+[graph and schedule](regular-burning/README.md) refute two proposed
+AutoGraphForge bounds for connected regular graphs. The
+[checker](regular-burning/check.py) tries every triple of centers.
+
 ### Can a symmetry test catch a missing field reversal?
 
 In a [three-state Markov chain](field-reversal/README.md), swapping
