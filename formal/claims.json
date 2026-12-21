@@ -305,5 +305,20 @@
       "formal/Publication/SimplicialMarginalEntropy/SimplicialRealization.lean"
     ],
     "review": "formal/reviews/simplicial-marginal-entropy.json"
+  },
+  {
+    "title": "Cohomological descent, cyclic completeness, and site classification for iterated Cech contextuality",
+    "study": "studies/cech-cohomology-descent/README.md",
+    "spec": "formal/Publication/CechCohomologyDescent/Spec.lean",
+    "statement": "CechCohomologyDescent.statement",
+    "proof": "formal/Publication/CechCohomologyDescent/Proof.lean",
+    "theorem": "CechCohomologyDescent.result",
+    "support": [
+      "formal/Publication/CechCohomologyDescent/Core.lean",
+      "formal/Publication/CechCohomologyDescent/CyclicCompleteness.lean",
+      "formal/Publication/CechCohomologyDescent/GraphClassification.lean",
+      "formal/Publication/CechCohomologyDescent/PawWitness.lean"
+    ],
+    "review": "formal/reviews/cech-cohomology-descent.json"
   }
 ]
