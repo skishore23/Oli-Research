@@ -19,3 +19,4 @@ This list is generated from the [publication manifest](claims.json). The archive
 - [Rota's Basis Conjecture for finite co-paving matroids with disjoint bases](../studies/rota-copaving/README.md#lean-checked-claim)
 - [Complete excluded-minor classification of pairwise entropy on all finite simple graphs](../studies/graph-minor-pair-entropy/README.md#lean-checked-claim)
 - [Complete excluded-minor classification of Shannon-tight marginal scenarios for all finite simplicial complexes](../studies/simplicial-marginal-entropy/README.md#lean-checked-claim)
+- [Cohomological descent, cyclic completeness, and site classification for iterated Cech contextuality](../studies/cech-cohomology-descent/README.md#lean-checked-claim)

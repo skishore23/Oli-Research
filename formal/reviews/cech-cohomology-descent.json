@@ -1,0 +1,33 @@
+{
+  "decision": "APPROVED",
+  "proposer": "Oli formalization session (ADR-SHEAF-COHOMOLOGY-001 pure-kernel Lean 4.36.0 proof of cohomological descent, universal ring-independent cyclic completeness, K_4 - e refutation of Caru Prop. 8.1 / Thm. 8.3 / Conj. 9.1, complete graph site classification, and M_paw sharpness witness)",
+  "statement_reviewer": "Independent Statement & Scope Reviewer subagent (f06cff84, statement-first scope and operator-precedence audit at pinned commit 402dec56)",
+  "final_reviewer": "Independent Final Semantic Fidelity & Significance Reviewer subagents (050c847c full post-build source/semantic/attribution audit; cfbea7a1 blocker-resolution verification)",
+  "approved_statement_commit": "402dec56bf8f64b04afee3426f158140363072a5",
+  "claim": {
+    "title": "Cohomological descent, cyclic completeness, and site classification for iterated Cech contextuality",
+    "study": "studies/cech-cohomology-descent/README.md",
+    "spec": "formal/Publication/CechCohomologyDescent/Spec.lean",
+    "statement": "CechCohomologyDescent.statement",
+    "proof": "formal/Publication/CechCohomologyDescent/Proof.lean",
+    "theorem": "CechCohomologyDescent.result",
+    "support": [
+      "formal/Publication/CechCohomologyDescent/Core.lean",
+      "formal/Publication/CechCohomologyDescent/CyclicCompleteness.lean",
+      "formal/Publication/CechCohomologyDescent/GraphClassification.lean",
+      "formal/Publication/CechCohomologyDescent/PawWitness.lean"
+    ],
+    "review": "formal/reviews/cech-cohomology-descent.json"
+  },
+  "spec_sha256": "42440dbd3558964468f99e7a6b9500f327ce03be538fa0e9f4a584cfa66230ff",
+  "proof_sha256": "221a8460c5032cedbe6eb6c361b14b149f8f25b6aec824acd288b6c3cb01d4dc",
+  "support_sha256": {
+    "formal/Publication/CechCohomologyDescent/Core.lean": "2c91c6d81b670a872ae7c2eb48a5d4fbc419632c9eb53d811c0a716bb89679a3",
+    "formal/Publication/CechCohomologyDescent/CyclicCompleteness.lean": "f4b38f8a974e1bf000c54cf6c14c7db6cca3595fee2c2f52dd8152dc938fdd35",
+    "formal/Publication/CechCohomologyDescent/GraphClassification.lean": "664919e562e61ca26012d016395288eaba3fa504e5cef1bea26ddaf76f8ac693",
+    "formal/Publication/CechCohomologyDescent/PawWitness.lean": "df01988bf5d238fd57aa1bca3683c0b8fd99c6d1e47932ebcb878472fbca1a24"
+  },
+  "readme_sha256": "7c8c3e1501d4f83758ff2ceae7070ed668b9082a643bc1b2fc7ee6d6880121cb",
+  "scope": "CechCohomologyDescent.statement (pinned in Spec.lean at 402dec56bf8f64b04afee3426f158140363072a5) formalizes five results for possibilistic empirical models (flasque subpresheaves of finite event sheaves with global sheaf gluing) on finite connected measurement scenarios over arbitrary small commutative rings (R : Type): (1) completeness of iterated Cech cohomology at depth |M| - 1 for both logical (IsLC <-> IsCLCk) and strong (IsSC <-> IsCSC) contextuality on every cyclic scenario (IsCyclicScenario, chordless cycle of length m >= 3) over every nontrivial R; (2) surjective 0-cocycle lifting across jointScenario/jointModel preserving pure basis elements over every commutative ring R; (3) an explicit strongly contextual Fin 3 model on the 4-vertex, 5-edge diamond graph K_4 - e satisfying Caru's Cyclic Contextuality Property (HasCCP, witnessed by chordless 3-cycle and 4-cycle subcovers) with a fixed logically contextual section failing IsCSC and IsCLCk at every depth k and over every nontrivial R; (4) a complete two-way classification for all connected finite simple graphs on Fin n (n >= 2) and every nontrivial R, showing universal local or strong iterated completeness holds iff G.IsTree or IsSimpleCycle G; and (5) the 4-context sharpness witness M_paw = {{0,1,3},{1,2},{2,0},{3,4}}, which is non-cyclic and admits a strongly contextual model yet is complete at depth k = 3 for all finite outcome assignments, empirical models, and nontrivial R. CechCohomologyDescent.result proves the full 5-part statement with axioms [propext, Classical.choice, Quot.sound], zero sorry/admit/axiom/native_decide/unsafe/implemented_by, warningAsError = true, and separate leanchecker -v replay across all six modules. Scope is limited to possibilistic (not probabilistic/signed-distribution) models and small rings R : Type; Part 4 classifies 1-dimensional (graph) sites only while general higher-dimensional hypergraph classification remains open; and the refutation of Caru Proposition 8.1 follows from Part 3 combined with Part 1 on its 3-cycle subcover rather than a separate subcover coercion lemma in Spec.lean.",
+  "significance": "This five-part theorem simultaneously resolves Giovanni Caru's universal completeness conjecture (arXiv:1807.04203, Conjecture 9.1) in the negative and refutes his Cyclic Contextuality Property completeness claim (Theorem 8.3) and subcover transfer claim (Proposition 8.1) on the minimal 4-vertex, 5-edge diamond graph K_4 - e across every iteration depth and every nontrivial commutative ring. Positively, it strengthens Caru's Z/2Z cyclic completeness theorem (Theorem 7.5) to all nontrivial commutative rings by replacing the parity-specific No-Z algorithm with a 3-line functoriality lemma on the fiber product (one_partial_standard), and explains all-depth failure structurally via division-free fiberwise pivot (rank-<= 2) 0-cocycle lifting (part2_cocycle_lift) that propagates any pure-basis triangle K_3 in the intersection graph to all depths. Together, the exact tree-or-cycle dichotomy for all connected simple graphs and the M_paw sharpness witness delineate the precise boundary of iterated Cech cohomology descent on 1-dimensional sites while showing that higher-dimensional completeness cannot be decided by intersection-graph topology alone. Independent external specialist peer review and exhaustive archival priority verification remain open, as stated in the study."
+}
