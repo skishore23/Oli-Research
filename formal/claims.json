@@ -292,5 +292,18 @@
       "formal/Publication/GraphMinorPairEntropy/PrismRealization.lean"
     ],
     "review": "formal/reviews/graph-minor-pair-entropy.json"
+  },
+  {
+    "title": "Complete excluded-minor classification of Shannon-tight marginal scenarios for all finite simplicial complexes",
+    "study": "studies/simplicial-marginal-entropy/README.md",
+    "spec": "formal/Publication/SimplicialMarginalEntropy/Spec.lean",
+    "statement": "SimplicialMarginalEntropy.statement",
+    "proof": "formal/Publication/SimplicialMarginalEntropy/Proof.lean",
+    "theorem": "SimplicialMarginalEntropy.result",
+    "support": [
+      "formal/Publication/SimplicialMarginalEntropy/ForbiddenMinors.lean",
+      "formal/Publication/SimplicialMarginalEntropy/SimplicialRealization.lean"
+    ],
+    "review": "formal/reviews/simplicial-marginal-entropy.json"
   }
 ]

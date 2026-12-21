@@ -33,6 +33,8 @@ import Publication.RotaCopaving.Spec
 import Publication.RotaCopaving.Proof
 import Publication.GraphMinorPairEntropy.Spec
 import Publication.GraphMinorPairEntropy.Proof
+import Publication.SimplicialMarginalEntropy.Spec
+import Publication.SimplicialMarginalEntropy.Proof
 
 #publication_check latinCapacity : LatinSpec.statement
 #publication_check twoRingRepair : RingSpec.statement
@@ -50,3 +52,4 @@ import Publication.GraphMinorPairEntropy.Proof
 #publication_check ChordalPairEntropy.result : ChordalPairEntropy.statement
 #publication_check RotaCopaving.result : RotaCopaving.statement
 #publication_check GraphMinorPairEntropy.result : GraphMinorPairEntropy.statement
+#publication_check SimplicialMarginalEntropy.result : SimplicialMarginalEntropy.statement
