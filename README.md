@@ -2,12 +2,13 @@
 
 Oli Research is the public record of Oli, an AI-assisted research system. Each study starts from a mathematical question and provides evidence readers can inspect or reproduce. The system itself is private.
 
-**[45 studies](studies/README.md) · [15 reviewed Lean claims](formal/README.md) · [20 research dossiers](conjectures/README.md) · [Cite a result](CITING.md) · [Corrections and archive](archive/README.md)**
+**[46 studies](studies/README.md) · [16 reviewed Lean claims](formal/README.md) · [20 research dossiers](conjectures/README.md) · [Cite a result](CITING.md) · [Corrections and archive](archive/README.md)**
 
 ## Featured results
 
 | Result | What it establishes | Evidence |
 | --- | --- | --- |
+| [Complete excluded-minor classification of pairwise entropy](studies/graph-minor-pair-entropy/README.md) | For **every** finite simple graph $G$, the closure of observable vertex-and-edge Shannon entropies equals the projection of all Shannon polymatroids **if and only if** $G$ has none of $K_5$, $W_5$, or $\mathrm{Prism}^+$ as a graph minor (generalizing Claim #14 from chordal graphs to all graphs). | [Reviewed Lean theorem](studies/graph-minor-pair-entropy/README.md#lean-checked-claim) and [proof structure](studies/graph-minor-pair-entropy/README.md#proof-structure). |
 | [A counting proof for co-paving matroids](studies/rota-copaving/README.md) | Given $n$ disjoint bases of a rank-$n$ finite co-paving matroid, permute each row so every column is a basis. [Yan-cheng Lin’s earlier theorem](studies/rota-copaving/README.md#prior-work-and-correction) also allows overlapping bases. | [Lean theorem](studies/rota-copaving/README.md#lean-checked-claim) and [proof summary](studies/rota-copaving/README.md#proof-summary). |
 | [Pairwise entropy on chordal graphs](studies/chordal-pair-entropy/README.md) | For every finite chordal graph $G$, the closure of observable vertex-and-edge Shannon entropies equals the projection of all Shannon polymatroids **if and only if** $G$ has neither $K_5$ nor $H_6$ as an induced subgraph (settling the chordal case of Fritz–Chaves §8, Question 3 in the closure formulation). | [Reviewed Lean theorem](studies/chordal-pair-entropy/README.md#lean-checked-claim) and [proof outline](studies/chordal-pair-entropy/README.md#proof-structure). |
 | [Uniform exponential Alon–Jaeger–Tarsi bounds](studies/alon-jaeger-tarsi-uniform/README.md) | For every prime $p \ge 5$ and every invertible $M \in \mathrm{GL}_n(\mathbb{F}_p)$ with $n \le 7 \cdot 2^{p-4} - 2$, the proof gives a nonzero modular two-basis product and inhomogeneous AJT. The coefficient bound covers dimensions through 12 at $p=5$ and 54 at $p=7$. | [Reviewed Lean theorem](studies/alon-jaeger-tarsi-uniform/README.md#lean-checked-claim) and [standalone manuscript](studies/alon-jaeger-tarsi-uniform/MANUSCRIPT.md). |

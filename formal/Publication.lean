@@ -31,6 +31,8 @@ import Publication.ChordalPairEntropy.Spec
 import Publication.ChordalPairEntropy.Proof
 import Publication.RotaCopaving.Spec
 import Publication.RotaCopaving.Proof
+import Publication.GraphMinorPairEntropy.Spec
+import Publication.GraphMinorPairEntropy.Proof
 
 #publication_check latinCapacity : LatinSpec.statement
 #publication_check twoRingRepair : RingSpec.statement
@@ -47,3 +49,4 @@ import Publication.RotaCopaving.Proof
 #publication_check AlonJaegerTarsiUniform.result : AlonJaegerTarsiUniform.statement
 #publication_check ChordalPairEntropy.result : ChordalPairEntropy.statement
 #publication_check RotaCopaving.result : RotaCopaving.statement
+#publication_check GraphMinorPairEntropy.result : GraphMinorPairEntropy.statement
