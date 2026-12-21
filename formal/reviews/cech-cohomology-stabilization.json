@@ -1,0 +1,33 @@
+{
+  "decision": "APPROVED",
+  "proposer": "Oli formalization session (ADR-SHEAF-COHOMOLOGY-002 pure-kernel Lean 4.36.0 proof of unconditional monotonicity, |M|-1 finite stabilization, exact depth-0 pure-locus obstruction, all-cycle tightness for m >= 3, and K_4 - e identical-intersection-graph completeness separation)",
+  "statement_reviewer": "Independent AI Statement & Scope Reviewer subagent (33e0cf2c, statement-first scope and visibility audit at pinned commit 701c51a0)",
+  "final_reviewer": "Independent AI Final Semantic Fidelity & Significance Reviewer subagent (8315b852, full post-build source/semantic/attribution audit across all 6 Lean modules and study README, plus prose-blocker re-verification)",
+  "approved_statement_commit": "701c51a023e6bee72de5cfb2bf847ad0e98774fd",
+  "claim": {
+    "title": "Finite stabilization, exact depth-0 obstruction, and intersection-graph separation for iterated Cech contextuality",
+    "study": "studies/cech-cohomology-stabilization/README.md",
+    "spec": "formal/Publication/CechCohomologyStabilization/Spec.lean",
+    "statement": "CechCohomologyStabilization.statement",
+    "proof": "formal/Publication/CechCohomologyStabilization/Proof.lean",
+    "theorem": "CechCohomologyStabilization.result",
+    "support": [
+      "formal/Publication/CechCohomologyStabilization/Core.lean",
+      "formal/Publication/CechCohomologyStabilization/Stabilization.lean",
+      "formal/Publication/CechCohomologyStabilization/Tightness.lean",
+      "formal/Publication/CechCohomologyStabilization/Separation.lean"
+    ],
+    "review": "formal/reviews/cech-cohomology-stabilization.json"
+  },
+  "spec_sha256": "91d288a4ec3bed2fb06e5e8f4ac9df4385c57b9e2bb615068078387aa9d74b14",
+  "proof_sha256": "b54e0c75c1f31b5067e21d75dba7c17c2b9502c928ea9155220a5a3d0df7a29d",
+  "support_sha256": {
+    "formal/Publication/CechCohomologyStabilization/Core.lean": "34f200539472c49179c39eb35ec73d806c9731eb672b0eee2f0505cf47861288",
+    "formal/Publication/CechCohomologyStabilization/Stabilization.lean": "c129a02d7573fb9a228ff4d1a5dc7138db5621572bb4b06a1dfdde83330a239d",
+    "formal/Publication/CechCohomologyStabilization/Tightness.lean": "1e44e68ebab3d8e3e9bfe8623ea59ed998b87d375d7445538869d996e3ee8418",
+    "formal/Publication/CechCohomologyStabilization/Separation.lean": "ce8231e86411e1b9be03aae4df9956a2d22a2226c404368603cfaabb4eb1b40e"
+  },
+  "readme_sha256": "325b77371fd326ac095e4a313341e9c52ed5b1fd1cab0617410caf2310b6f4f0",
+  "scope": "CechCohomologyStabilization.statement (pinned in Spec.lean at 701c51a023e6bee72de5cfb2bf847ad0e98774fd) formalizes four results for possibilistic empirical models (flasque subpresheaves of finite event sheaves with global sheaf gluing) on arbitrary finite connected measurement scenarios over arbitrary small nontrivial commutative rings (R : Type, [CommRing R] [Nontrivial R]): (1) unconditional monotonicity of iterated local cohomological contextuality (IsCLCk, generalizing Caru Proposition 8.3 from Z/2Z to all nontrivial commutative rings), finite stabilization at depth |M| - 1 under IsLC, and an exact if-and-only-if depth-0 pure-basis obstruction characterization (HasDepth0PureNonPathWitness, requiring a depth-0 Cech 0-cocycle with value [s_0] at C_0 whose pure-basis locus contains a connected non-path induced subgraph of I(M) covering C_0); (2) unconditional monotonicity and finite stabilization at depth |M| - 1 for iterated strong cohomological contextuality (IsCSC); (3) exact sharpness of depth |M| - 1 for every cover size m >= 3 via a strongly contextual Fin 3 equality/inequality model on the m-cycle escaping both IsCLCk and IsCSC at depth m - 2 and detected by both at depth m - 1 over every nontrivial R; and (4) an explicit identical-intersection-graph completeness separation on two 4-context hypergraphs (k4MinusEIncompleteScenario on Fin 5 and k4MinusEAcyclicScenario on Fin 6) with isomorphic intersection graphs (≃g K_4 - e), where the latter is universally complete at depth 0 for all finite outcome spaces, empirical models, and nontrivial R, while the former admits a strongly contextual Fin 3 model escaping both IsCLCk and IsCSC at every depth k >= 0 over every nontrivial R. CechCohomologyStabilization.result proves the full four-part statement with axioms [propext, Classical.choice, Quot.sound], zero sorry/admit/axiom/native_decide/unsafe/implemented_by, warningAsError = true, and separate leanchecker -v replay across all six modules. Scope is limited to possibilistic (not probabilistic/signed-distribution) models and small rings R : Type; in Part 1 the stabilization and depth-0 obstruction equivalences are stated under IsLC (which is mathematically necessary for the depth-0 characterization on paths); and a full hypergraph-level classification of all universally complete finite measurement scenarios remains open.",
+  "significance": "This four-part theorem resolves the termination, obstruction, and intersection-graph structure of Giovanni Caru's iterated Cech cohomology hierarchy (arXiv:1807.04203; Oxford DPhil thesis, 2019) following the refutation of Conjecture 9.1 and graph-site classification in Claim #18. First, it proves over every nontrivial commutative ring that the infinite hierarchy stabilizes universally at depth |M| - 1 for both logical and strong contextuality, and that this bound is sharp for every cover size m >= 3 (attained by the m-cycle), reducing unbounded-depth search to a fixed depth and showing |M| - 1 cannot be improved. Second, it characterizes all-depth escape for logically contextual sections purely at depth 0 via HasDepth0PureNonPathWitness: line-graph iteration shrinks any acyclic max-degree-<= 2 pure locus to empty in at most |M| - 1 steps, whereas any connected non-path pure locus (cycle or degree->= 3 vertex) persists inductively to all depths under fiberwise 0-cocycle lifting. Third, the explicit K_4 - e hypergraph pair proves strictly that the intersection graph I(M) alone does not determine universal completeness for higher-dimensional measurement covers, sharpening Claim #18's M_paw observation into a direct identical-intersection-graph separation. Internal reviews were conducted by independent AI subagents; independent external human specialist peer review and exhaustive archival priority verification remain open, as disclosed in the study."
+}
