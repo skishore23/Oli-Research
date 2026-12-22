@@ -320,5 +320,20 @@
       "formal/Publication/CechCohomologyDescent/PawWitness.lean"
     ],
     "review": "formal/reviews/cech-cohomology-descent.json"
+  },
+  {
+    "title": "Finite stabilization, exact depth-0 obstruction, and intersection-graph separation for iterated Cech contextuality",
+    "study": "studies/cech-cohomology-stabilization/README.md",
+    "spec": "formal/Publication/CechCohomologyStabilization/Spec.lean",
+    "statement": "CechCohomologyStabilization.statement",
+    "proof": "formal/Publication/CechCohomologyStabilization/Proof.lean",
+    "theorem": "CechCohomologyStabilization.result",
+    "support": [
+      "formal/Publication/CechCohomologyStabilization/Core.lean",
+      "formal/Publication/CechCohomologyStabilization/Stabilization.lean",
+      "formal/Publication/CechCohomologyStabilization/Tightness.lean",
+      "formal/Publication/CechCohomologyStabilization/Separation.lean"
+    ],
+    "review": "formal/reviews/cech-cohomology-stabilization.json"
   }
 ]

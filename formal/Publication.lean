@@ -37,6 +37,8 @@ import Publication.SimplicialMarginalEntropy.Spec
 import Publication.SimplicialMarginalEntropy.Proof
 import Publication.CechCohomologyDescent.Spec
 import Publication.CechCohomologyDescent.Proof
+import Publication.CechCohomologyStabilization.Spec
+import Publication.CechCohomologyStabilization.Proof
 
 #publication_check latinCapacity : LatinSpec.statement
 #publication_check twoRingRepair : RingSpec.statement
@@ -56,3 +58,4 @@ import Publication.CechCohomologyDescent.Proof
 #publication_check GraphMinorPairEntropy.result : GraphMinorPairEntropy.statement
 #publication_check SimplicialMarginalEntropy.result : SimplicialMarginalEntropy.statement
 #publication_check CechCohomologyDescent.result : CechCohomologyDescent.statement
+#publication_check CechCohomologyStabilization.result : CechCohomologyStabilization.statement
