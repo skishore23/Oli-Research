@@ -8,6 +8,8 @@ Oli Research is the public record of Oli, an AI-assisted research system. Each s
 
 ## Featured results
 
+**Čech attribution correction.** David Marx’s *Nucleation* [NOTE-253](https://github.com/dmarx/nucleation/blob/063bcaa62e668b0592b2933883a16c61a8e1fc4f/record/notes.d/NOTE-253.md#L141-L150) already gives an argument at every depth against Carù’s Conjecture 9.1. The depth-four limit in the two studies below applies only to the earlier computation. [How the examples differ and what to cite](CITING.md#earlier-work-on-the-iterated-test).
+
 | Result | What it establishes | Evidence |
 | --- | --- | --- |
 | [Finite stabilization and depth-0 obstruction for iterated Čech contextuality](studies/cech-cohomology-stabilization/README.md) | Over **every** nontrivial commutative ring $R$, proves unconditional monotonicity (generalizing Carù Prop. 8.3) and universal finite stabilization at depth $|\mathcal{M}| - 1$ for both local (`IsCLCk`) and strong (`IsCSC`) iterated Čech contextuality, characterizes all-depth escape under `IsLC` via an exact depth-0 pure-basis non-path locus (`HasDepth0PureNonPathWitness`), proves $|\mathcal{M}| - 1$ is sharp for every $m \ge 3$ on $C_m$, and separates two 4-context hypergraphs with isomorphic intersection graphs ($K_4 - e$) where one is universally complete at $k = 0$ and the other escapes all depths. | [Reviewed Lean theorem](studies/cech-cohomology-stabilization/README.md#lean-checked-claim) and [proof structure](studies/cech-cohomology-stabilization/README.md#proof-structure). |

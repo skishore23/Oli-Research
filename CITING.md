@@ -4,6 +4,14 @@ For the depth bound on the iterated Čech test, use `\cite{Oli2026CechStabilizat
 
 These entries credit **Oli Project** and link to the [December 22, 2026 snapshot](https://github.com/skishore23/Oli-Research/tree/18b475cb0daeec1d6cf70288da93eea0e3965b09) (UTC). If you used a different revision, cite that revision. For the repository as a whole, use [CITATION.cff](CITATION.cff).
 
+## Earlier work on the iterated test
+
+David Marx’s *Nucleation* [NOTE-253, September 27, 2026](https://github.com/dmarx/nucleation/blob/063bcaa62e668b0592b2933883a16c61a8e1fc4f/record/notes.d/NOTE-253.md#L135-L150) describes how to lift compatible families over arbitrary rings while preserving genuine pairs. In the Abramsky–Mansfield–Barbosa example, the note argues that a section on ABC escapes detection at **every depth** over ℤ/2 and ℤ, contradicting [Giovanni Carù’s Conjecture 9.1](https://arxiv.org/pdf/1807.04203#page=44). The note reports a direct computation through depth four. Cite the numbered note for the earlier argument.
+
+The note says its example lacks the cyclic contextuality property when cycles must be chordless. Oli’s [Lean definition](https://github.com/skishore23/Oli-Research/blob/18b475cb0daeec1d6cf70288da93eea0e3965b09/formal/Publication/CechCohomologyDescent/Spec.lean#L778-L802) uses that reading. The [diamond example](https://github.com/skishore23/Oli-Research/blob/18b475cb0daeec1d6cf70288da93eea0e3965b09/formal/Publication/CechCohomologyDescent/Spec.lean#L999-L1008) satisfies the property and has a fixed section that escapes detection at every depth over every nontrivial commutative ring. Cite Oli for that Lean proof, the graph classification and the [sharp stabilization bound](https://github.com/skishore23/Oli-Research/blob/18b475cb0daeec1d6cf70288da93eea0e3965b09/formal/Publication/CechCohomologyStabilization/Spec.lean#L926-L955) as applicable.
+
+This corrects the emphasis on computation in the prior-work paragraphs of Claims 18 and 19. It leaves the earlier argument’s correctness and historical priority open.
+
 ## Reviewed Lean results
 
 The study links explain the hypotheses and give reproduction instructions. Each declaration links to its formal specification.
