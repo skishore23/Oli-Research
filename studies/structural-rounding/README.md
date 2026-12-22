@@ -279,6 +279,6 @@ def statement : Prop :=
 end StructuralRounding
 ```
 
-[Independent scope and significance review](../../formal/reviews/structural-rounding.json)
+[Automated scope and significance audit](../../formal/reviews/structural-rounding.json)
 
 <!-- END LEAN CLAIM -->

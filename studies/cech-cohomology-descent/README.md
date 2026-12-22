@@ -25,7 +25,9 @@ Our key conceptual shift is categorical:
 - Conversely, a division-free fiberwise pivot (rank-$\le 2$) coupling lifts every 0-cocycle $F \in Z^0(\mathcal{M}, F_R \mathcal{S})$ to $F_1 \in Z^0(\mathcal{M}^{(1)}, F_R \mathcal{S}^{(1)})$ over **every** commutative ring $R$, showing that the cohomological obstruction on any graph containing both a cycle and a degree-$\ge 3$ vertex (which yields a $K_3$ in $I(\mathcal{M})$ outside the broken cycle edge) is a permanent structural invariant of iterated Čech descent rather than a finite-depth artifact or a ring-characteristic phenomenon.
 - On $\mathcal{M}_{\mathrm{paw}}$, every depth-3 context $P = \{Q_1, Q_2\} \in \mathcal{M}_{\mathrm{paw}}^{(3)}$ covers 3 of the 4 edges of the paw graph $\mathcal{M}_{\mathrm{paw}}^{(1)}$, so by pigeonhole every vertex of the 3-cycle $\{C_1, C_2, C_3\}$ carries a pure basis element in the projected 0-cocycle $F^{(0)}$, and `one_partial_standard` on $F^{(1)}$ closes compatibility along the entire cycle while flasqueness handles the pendant context $C_4 = \{3, 4\}$.
 
-Internal statement-first and post-build reviews were conducted by independent AI subagents (recorded in [`formal/reviews/cech-cohomology-descent.json`](../../formal/reviews/cech-cohomology-descent.json)); independent external human specialist peer review and exhaustive archival priority verification remain open. Corrections, simplifications, or pointers to closely related prior work are welcome.
+*Prior computational refutation note:* Earlier public GitHub research notes in `dmarx/nucleation` ([PR #53](https://github.com/dmarx/nucleation/pull/53) and [PR #54](https://github.com/dmarx/nucleation/pull/54), September 27, 2026) already reported that Carù's Conjecture 9.1 and Proposition 8.2 fail, supported by computational verification of a lifted witness through depth 4 (while verifying Theorem 7.7 on random cyclic models). Oli's work was developed separately and adds machine-checked **all-depth** ($k \in \mathbb{N}$) and **arbitrary-ring** ($R$) Lean proofs via division-free fiberwise pivot lifting (`part2_cocycle_lift`), universal ring-independent cyclic completeness, the exact two-way graph-site classification (`G.IsTree ∨ IsSimpleCycle G`), the $\mathcal{M}_{\mathrm{paw}}$ witness, and (in [Claim #19](../cech-cohomology-stabilization/README.md)) exact $|\mathcal{M}| - 1$ stabilization and depth-0 obstruction characterization.
+
+Internal statement-first and post-build checks were automated AI audits (recorded in [`formal/reviews/cech-cohomology-descent.json`](../../formal/reviews/cech-cohomology-descent.json)); external human specialist peer review and exhaustive archival priority verification remain open. Corrections, simplifications, or pointers to closely related prior work are welcome.
 
 ## Proof structure
 
@@ -1106,6 +1108,6 @@ def statement : Prop :=
 end CechCohomologyDescent
 ```
 
-[Independent scope and significance review](../../formal/reviews/cech-cohomology-descent.json)
+[Automated scope and significance audit](../../formal/reviews/cech-cohomology-descent.json)
 
 <!-- END LEAN CLAIM -->

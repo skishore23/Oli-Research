@@ -138,6 +138,6 @@ def statement : Prop :=
 end ChordalPairEntropy
 ```
 
-[Independent scope and significance review](../../formal/reviews/chordal-pair-entropy.json)
+[Automated scope and significance audit](../../formal/reviews/chordal-pair-entropy.json)
 
 <!-- END LEAN CLAIM -->

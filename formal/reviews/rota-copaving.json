@@ -9,8 +9,8 @@
     "review": "formal/reviews/rota-copaving.json"
   },
   "proposer": "Oli (Antigravity)",
-  "statement_reviewer": "Independent Statement and Scope Reviewer (research subagent d94a4e60)",
-  "final_reviewer": "Independent post-build scope and significance review of the correction (Claude CLI, claude-fable-5-2, December 20, 2026)",
+  "statement_reviewer": "Automated AI statement & scope audit (research subagent d94a4e60)",
+  "final_reviewer": "Automated AI post-build scope and significance audit of the correction (Claude CLI, claude-fable-5-2, December 20, 2026)",
   "approved_statement_commit": "388343873bd2faa54ae047c07cbc729c5b47e6d5",
   "spec_sha256": "c7ecae85ed0347447be4d13fa55c8b963c0cbc86155a635a635b9a567512a3a1",
   "proof_sha256": "d3cb2d5e7ec9972b108c7f75df659d339a8e723a205ea48eeed6757c526797f9",

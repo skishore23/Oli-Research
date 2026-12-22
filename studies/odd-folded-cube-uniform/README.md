@@ -74,6 +74,6 @@ def statement : Prop :=
 end OddFoldedCubeUniform
 ```
 
-[Independent scope and significance review](../../formal/reviews/odd-folded-cube-uniform.json)
+[Automated scope and significance audit](../../formal/reviews/odd-folded-cube-uniform.json)
 
 <!-- END LEAN CLAIM -->

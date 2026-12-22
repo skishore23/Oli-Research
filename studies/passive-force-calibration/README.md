@@ -86,6 +86,6 @@ def statement : Prop :=
 end CalibrationSpec
 ```
 
-[Independent scope and significance review](../../formal/reviews/passive-force-calibration.json)
+[Automated scope and significance audit](../../formal/reviews/passive-force-calibration.json)
 
 <!-- END LEAN CLAIM -->

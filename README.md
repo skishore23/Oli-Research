@@ -2,7 +2,9 @@
 
 Oli Research is the public record of Oli, an AI-assisted research system. Each study starts from a mathematical question and provides evidence readers can inspect or reproduce. The system itself is private.
 
-**[49 studies](studies/README.md) · [19 reviewed Lean claims](formal/README.md) · [20 research dossiers](conjectures/README.md) · [Cite a result](CITING.md) · [Corrections and archive](archive/README.md)**
+*Verification & review policy:* Every Lean claim in `formal/claims.json` is machine-checked by the Lean 4.36.0 kernel (plus separate `leanchecker` replay) using only Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`). Scope and significance records under `formal/reviews/` are **automated AI audits** (separate AI subagent or cross-model passes), **not** external human peer review; independent human specialist review and archival priority verification remain open unless explicitly noted.
+
+**[49 studies](studies/README.md) · [19 Lean-checked claims](formal/README.md) · [20 research dossiers](conjectures/README.md) · [Cite a result](CITING.md) · [Corrections and archive](archive/README.md)**
 
 ## Featured results
 
@@ -32,7 +34,7 @@ If the first row is `0 1`, copying it preserves the original row but repeats a s
 
 The [shared-square manuscript](conjectures/shared-square-loss-bound/README.md) proposes an additional loss of at least $c q^{5/2}$ beyond the elementary bound for every shared table on a sufficiently large alphabet of size $q$, for a fixed $c>0$. This term grows more slowly than $q^3$. For powers of two, the interval for the limit inferior of the optimal loss divided by $q^3$ remains $[2,3]$.
 
-The paper proof has an [independent internal derivation](conjectures/shared-square-loss-bound/COORDINATOR-VERIFICATION.md). Lean verification and external review are pending.
+The paper proof has a [separate internal derivation](conjectures/shared-square-loss-bound/COORDINATOR-VERIFICATION.md). Lean verification and external review are pending.
 
 ## What the comparisons show
 

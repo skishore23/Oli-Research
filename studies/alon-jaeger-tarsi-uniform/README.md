@@ -76,6 +76,6 @@ def statement : Prop :=
 end AlonJaegerTarsiUniform
 ```
 
-[Independent scope and significance review](../../formal/reviews/alon-jaeger-tarsi-uniform.json)
+[Automated scope and significance audit](../../formal/reviews/alon-jaeger-tarsi-uniform.json)
 
 <!-- END LEAN CLAIM -->

@@ -1,8 +1,8 @@
 {
   "decision": "APPROVED",
   "proposer": "Oli formalization session (ADR-RECOVERY-005 pure-kernel Lean 4.36.0 proof of the chordal pairwise-entropy forbidden-subgraph classification)",
-  "statement_reviewer": "Independent Statement & Scope Reviewer subagent (separate statement-first scope and edge-case audit at pinned commit f38c6cb7)",
-  "final_reviewer": "Independent Final Semantic Fidelity & Significance Reviewers (Claude CLI post-build Lean/leanchecker audit + independent research subagent full-source audit)",
+  "statement_reviewer": "Automated AI statement & scope audit (research subagent, statement-first scope and edge-case check at pinned commit f38c6cb7)",
+  "final_reviewer": "Automated AI semantic fidelity & significance audits (Claude CLI post-build Lean/leanchecker check + research subagent full-source audit)",
   "approved_statement_commit": "f38c6cb7cb2e167e27e75c55961bc86cd76fd539",
   "claim": {
     "title": "Exact forbidden-subgraph characterization of pairwise entropy on chordal graphs",

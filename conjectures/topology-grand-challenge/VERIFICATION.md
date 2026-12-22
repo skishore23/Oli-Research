@@ -3,7 +3,7 @@
 ## Berner–Juhász game statement and tree reconstruction
 
 The final declaration `TopologyChallenge.BernerJuhasz.bernerJuhasz` has type
-`TopologyChallenge.BernerJuhasz.statement`. The proof bundle includes the
+`TopologyChallenge.BernerJuhasz.statement` (`Nonempty X ∧ T1Space X ∧ RegularSpace X ∧ Undetermined X`), matching the original pinned specification verbatim, and `TopologyChallenge.BernerJuhasz.bernerJuhaszCountable` has type `TopologyChallenge.BernerJuhasz.countableStatement` (`Nonempty X ∧ Countable X ∧ T1Space X ∧ RegularSpace X ∧ Undetermined X`), explicitly certifying countability of the Dow tree witness (`DowTree.Node = List ℕ`) in Lean. The proof bundle includes the
 bounding scale, the refinement of the finite-sequence tree, and the two
 counterplays. Replay builds the original pinned statement directly from
 the dossier. A legal round consists of a dense subset of points and a
@@ -23,9 +23,9 @@ bash conjectures/topology-grand-challenge/lean/replay-dow-tree.sh \
 
 The script checks the pinned statements, builds all 20 modules with
 warnings as errors, and runs `leanchecker` in a separate process
-for each module. The final declaration depends on `propext`,
-`Classical.choice`, and `Quot.sound`. The proof is available for
-independent review of its scope and priority. [Build and kernel receipt](lean/DOW-TREE-REPLAY.log) ·
+for each module. Both `bernerJuhasz` and `bernerJuhaszCountable` depend only on `propext`,
+`Classical.choice`, and `Quot.sound`. The proof is open for
+external human specialist review of its scope and priority. [Build and kernel receipt](lean/DOW-TREE-REPLAY.log) ·
 [Direct tree reconstruction](DOW-TREE-RECONSTRUCTION.md)
 
 ## Exact interval certificate

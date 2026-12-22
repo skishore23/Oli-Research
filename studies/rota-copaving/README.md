@@ -120,6 +120,6 @@ def statement : Prop :=
 end RotaCopaving
 ```
 
-[Independent scope and significance review](../../formal/reviews/rota-copaving.json)
+[Automated scope and significance audit](../../formal/reviews/rota-copaving.json)
 
 <!-- END LEAN CLAIM -->

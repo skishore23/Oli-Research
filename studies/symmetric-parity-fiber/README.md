@@ -64,6 +64,6 @@ def NativeDiagonalFiberRankEquality : Prop :=
 end Emergent.SymmetricRank
 ```
 
-[Independent scope and significance review](../../formal/reviews/symmetric-parity-fiber.json)
+[Automated scope and significance audit](../../formal/reviews/symmetric-parity-fiber.json)
 
 <!-- END LEAN CLAIM -->

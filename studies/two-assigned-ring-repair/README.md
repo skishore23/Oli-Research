@@ -130,6 +130,6 @@ def statement : Prop :=
 end RingSpec
 ```
 
-[Independent scope and significance review](../../formal/reviews/two-ring-repair.json)
+[Automated scope and significance audit](../../formal/reviews/two-ring-repair.json)
 
 <!-- END LEAN CLAIM -->
