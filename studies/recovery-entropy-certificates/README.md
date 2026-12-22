@@ -148,6 +148,6 @@ def statement : Prop :=
 end RecoveryEntropy
 ```
 
-[Independent scope and significance review](../../formal/reviews/recovery-entropy-certificates.json)
+[Automated scope and significance audit](../../formal/reviews/recovery-entropy-certificates.json)
 
 <!-- END LEAN CLAIM -->

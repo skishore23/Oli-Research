@@ -171,6 +171,6 @@ def statement : Prop :=
 end GraphMinorPairEntropy
 ```
 
-[Independent scope and significance review](../../formal/reviews/graph-minor-pair-entropy.json)
+[Automated scope and significance audit](../../formal/reviews/graph-minor-pair-entropy.json)
 
 <!-- END LEAN CLAIM -->

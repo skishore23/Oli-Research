@@ -1,8 +1,8 @@
 {
   "decision": "APPROVED",
   "proposer": "Oli formalization session (ADR-AJT-001 Cycle 05 pure-kernel Lean 4.36.0 proof of General Equality Rigidity and Capped Degree-5 Exclusion)",
-  "statement_reviewer": "Independent Statement & Scope Reviewer subagent (separate statement-first scope and edge-case audit)",
-  "final_reviewer": "Independent Final Semantic Fidelity & Significance Reviewer subagent (post-build semantic fidelity and significance audit)",
+  "statement_reviewer": "Automated AI statement & scope audit (research subagent, statement-first scope and edge-case check)",
+  "final_reviewer": "Automated AI semantic fidelity & significance audit (research subagent, post-build semantic fidelity and significance check)",
   "approved_statement_commit": "1c554ef53040c86001226ddb425a63e02b2d4fd3",
   "claim": {
     "title": "Uniform exponential Alon-Jaeger-Tarsi bounds for all primes p >= 5",

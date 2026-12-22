@@ -105,7 +105,7 @@ def review_claim(claim, render):
     claim_block = (
         f"{SPEC_MARKER}\n\n## Lean-checked claim\n\n```lean\n"
         f"{spec_bytes.decode().rstrip()}\n```\n\n"
-        f"[Independent scope and significance review](../../{claim['review']})\n\n{SPEC_END}\n"
+        f"[Automated scope and significance audit](../../{claim['review']})\n\n{SPEC_END}\n"
     )
     render_or_check(study, body + claim_block, render)
     proof_module = ".".join(proof.relative_to(FORMAL).with_suffix("").parts)

@@ -1,8 +1,8 @@
 {
   "decision": "APPROVED",
   "proposer": "Oli formalization session (ADR-RECOVERY-006 pure-kernel Lean 4.36.0 proof of the complete excluded-minor pairwise-entropy classification for all finite simple graphs)",
-  "statement_reviewer": "Independent Statement & Scope Reviewer subagent (631b0b48, statement-first scope and edge-case audit at pinned commit a31f079f)",
-  "final_reviewer": "Independent Final Semantic Fidelity & Significance Reviewer (Claude CLI post-build source, semantic-fidelity, and attribution audit)",
+  "statement_reviewer": "Automated AI statement & scope audit (research subagent 631b0b48, statement-first scope and edge-case check at pinned commit a31f079f)",
+  "final_reviewer": "Automated AI semantic fidelity & significance audit (Claude CLI post-build source, semantic-fidelity, and attribution check)",
   "approved_statement_commit": "a31f079f1f9278f5d69ed91c68cc69bad51c1662",
   "claim": {
     "title": "Complete excluded-minor classification of pairwise entropy on all finite simple graphs",

@@ -59,6 +59,6 @@ def statement : Prop :=
 end FoldedCubeStorage
 ```
 
-[Independent scope and significance review](../../formal/reviews/folded-cube-storage.json)
+[Automated scope and significance audit](../../formal/reviews/folded-cube-storage.json)
 
 <!-- END LEAN CLAIM -->

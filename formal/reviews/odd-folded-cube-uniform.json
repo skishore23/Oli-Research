@@ -1,8 +1,8 @@
 {
   "decision": "APPROVED",
   "proposer": "Oli formalization session (Dimension-uniform odd folded-cube proof built on existing mathematical draft and RecoveryEntropy/Shadows lemmas)",
-  "statement_reviewer": "Independent Statement & Scope Reviewer subagent (separate scope and edge-case audit)",
-  "final_reviewer": "Independent Statement & Scope Reviewer subagent (post-build semantic fidelity and significance audit)",
+  "statement_reviewer": "Automated AI statement & scope audit (research subagent, scope and edge-case check)",
+  "final_reviewer": "Automated AI semantic fidelity & significance audit (research subagent, post-build semantic fidelity and significance check)",
   "approved_statement_commit": "d264705879f5635102cca3664ab65424460bc438",
   "claim": {
     "title": "Dimension-uniform storage upper bound on odd folded cubes",

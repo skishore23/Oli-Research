@@ -45,7 +45,9 @@ The present theorem resolves three structural follow-up questions left open by C
 
 Note also how Part 1 immediately simplifies Part 3: on the $m$-cycle $C_m$, every proper subset $U \subsetneq \mathcal{M}$ induces a subgraph of $C_m$ with max degree $\le 2$ and no cycles (`cycle_proper_subset_is_path`), so no depth-0 pure non-path witness can exist on any strongly contextual model on $C_m$, yielding depth-$(m - 1)$ detection in a few lines directly from Part 1.
 
-Internal statement-first and post-build reviews were conducted by independent AI subagents (recorded in [`formal/reviews/cech-cohomology-stabilization.json`](../../formal/reviews/cech-cohomology-stabilization.json)); independent external human specialist peer review and exhaustive archival priority verification remain open. Corrections, simplifications, or pointers to closely related prior work are welcome.
+*Prior computational refutation note:* Earlier public GitHub research notes in `dmarx/nucleation` ([PR #53](https://github.com/dmarx/nucleation/pull/53) and [PR #54](https://github.com/dmarx/nucleation/pull/54), September 27, 2026) already reported computational failures (through depth 4) of Carù's Conjecture 9.1 and Proposition 8.2. Building on Claim #18's all-depth lifting proof, the present study adds machine-checked universal $|\mathcal{M}| - 1$ finite stabilization over all nontrivial commutative rings, exact depth-0 pure-locus characterization (`HasDepth0PureNonPathWitness`), exact sharpness for all $m \ge 3$, and the $K_4 - e$ identical-intersection-graph separation.
+
+Internal statement-first and post-build checks were automated AI audits (recorded in [`formal/reviews/cech-cohomology-stabilization.json`](../../formal/reviews/cech-cohomology-stabilization.json)); external human specialist peer review and exhaustive archival priority verification remain open. Corrections, simplifications, or pointers to closely related prior work are welcome.
 
 ## Proof structure
 
@@ -1064,6 +1066,6 @@ def statement : Prop :=
 end CechCohomologyStabilization
 ```
 
-[Independent scope and significance review](../../formal/reviews/cech-cohomology-stabilization.json)
+[Automated scope and significance audit](../../formal/reviews/cech-cohomology-stabilization.json)
 
 <!-- END LEAN CLAIM -->

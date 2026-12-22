@@ -68,6 +68,6 @@ def statement : Prop :=
 end Emergent.RepresentationObstruction
 ```
 
-[Independent scope and significance review](../../formal/reviews/phase-quotient-obstruction.json)
+[Automated scope and significance audit](../../formal/reviews/phase-quotient-obstruction.json)
 
 <!-- END LEAN CLAIM -->

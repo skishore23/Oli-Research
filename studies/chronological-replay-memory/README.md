@@ -152,6 +152,6 @@ def statement : Prop :=
 end ChronologicalReplay.Depth
 ```
 
-[Independent scope and significance review](../../formal/reviews/chronological-replay-memory.json)
+[Automated scope and significance audit](../../formal/reviews/chronological-replay-memory.json)
 
 <!-- END LEAN CLAIM -->

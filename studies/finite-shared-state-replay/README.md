@@ -106,6 +106,6 @@ def statement : Prop :=
 end ReplaySpec
 ```
 
-[Independent scope and significance review](../../formal/reviews/finite-shared-state-replay.json)
+[Automated scope and significance audit](../../formal/reviews/finite-shared-state-replay.json)
 
 <!-- END LEAN CLAIM -->

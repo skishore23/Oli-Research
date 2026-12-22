@@ -146,6 +146,6 @@ def SumDeletionFiveHalvesNoNOutputs : Prop :=
 end Emergent.BoundedFanIn
 ```
 
-[Independent scope and significance review](../../formal/reviews/native-five-halves-obstruction.json)
+[Automated scope and significance audit](../../formal/reviews/native-five-halves-obstruction.json)
 
 <!-- END LEAN CLAIM -->

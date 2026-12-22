@@ -73,6 +73,6 @@ def statement : Prop :=
 end LatinSpec
 ```
 
-[Independent scope and significance review](../../formal/reviews/latin-capacity.json)
+[Automated scope and significance audit](../../formal/reviews/latin-capacity.json)
 
 <!-- END LEAN CLAIM -->

@@ -58,7 +58,7 @@ expected = {
     "CutoffAmalgamationProof": {"cutoffAmalgamation"},
     "BoundingScaleProof": {"boundingScale"},
     "ScaleDiagonalProof": {"scaleRestriction", "scaleDiagonal"},
-    "DowTreeProof": {"DowTree.dowTree", "bernerJuhasz"},
+    "DowTreeProof": {"DowTree.dowTree", "bernerJuhasz", "bernerJuhaszCountable"},
 }
 allowlist = {"propext", "Classical.choice", "Quot.sound"}
 for module, names in expected.items():

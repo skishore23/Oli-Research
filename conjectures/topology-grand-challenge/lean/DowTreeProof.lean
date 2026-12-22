@@ -83,7 +83,21 @@ theorem bernerJuhasz : statement := by
   exact ⟨DowTree.Node, τ, inferInstance, ht1, hregular,
     @frechetGame DowTree.Node τ ht1 hfu inferInstance inferInstance hcrowded halpha hpi⟩
 
+def countableStatement : Prop :=
+  ∃ (X : Type) (topology : TopologicalSpace X),
+    letI : TopologicalSpace X := topology
+    Nonempty X ∧ Countable X ∧ T1Space X ∧ RegularSpace X ∧ Undetermined X
+
+theorem bernerJuhaszCountable : countableStatement := by
+  obtain ⟨ι, order, ⟨scale⟩⟩ := boundingScale
+  let τ := refined (DowTree.base scale) DowTree.cone
+  let : TopologicalSpace DowTree.Node := τ
+  obtain ⟨ht1, hregular, hfu, halpha, hcrowded, hpi⟩ := DowTree.dowTree scale
+  exact ⟨DowTree.Node, τ, inferInstance, inferInstance, ht1, hregular,
+    @frechetGame DowTree.Node τ ht1 hfu inferInstance inferInstance hcrowded halpha hpi⟩
+
 #print axioms DowTree.dowTree
 #print axioms bernerJuhasz
+#print axioms bernerJuhaszCountable
 
 end TopologyChallenge.BernerJuhasz
