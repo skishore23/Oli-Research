@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theorem library · Oli Research</title>
+<meta name="description" content="Search Lean 4 proofs from Oli Project by topic or declaration. Read worked examples, reproduce a theorem and find its BibTeX entry.">
+<link rel="canonical" href="https://skishore23.github.io/Oli-Research/">
+<meta property="og:title" content="Theorem library · Oli Research">
+<meta property="og:description" content="Search Lean 4 proofs from Oli Project by topic or declaration. Read worked examples, reproduce a theorem and find its BibTeX entry.">
+<meta property="og:url" content="https://skishore23.github.io/Oli-Research/">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./library.js"></script>
+</head>
+<body>
+<header><a class="brand" href="./"><span aria-hidden="true">∴</span> Oli Research</a>
+<nav><a href="./#library">Library</a><a href="https://github.com/skishore23/Oli-Research/blob/main/REUSE.md">External uses</a><a href="https://github.com/skishore23/Oli-Research">GitHub ↗</a></nav></header>
+<main>
+<section class="feature">
+<div><div class="label">Worked example &nbsp; / &nbsp; Information theory</div>
+<h1>What changes with one more edge?</h1>
+<p>Six observers report how much information they hold, alone and in pairs. On a triangular prism, every report that passes the Shannon constraints can be approximated by real data. Add one diagonal and some impossible reports pass the same checks.</p>
+<a class="more" href="graph-minor-pair-entropy/">Explore the theorem →</a></div>
+<img src="prism.svg" width="700" height="256" alt="Two triangular prisms. Adding the orange edge from vertex 0 to 4 increases the number of observed pairs from nine to ten.">
+</section>
+<section id="library">
+<h2>Theorem library</h2>
+<p>Find a proof, try its Lean 4 example or cite the study. <a href="https://github.com/skishore23/Oli-Research/blob/main/LEAN.md#first-example">First time using Lean?</a></p>
+<form role="search" hidden>
+<label>Search<input type="search" placeholder="Topic, theorem or Lean name" autocomplete="off"></label>
+<label>Subject<select><option value="">All subjects</option><option>Combinatorics</option><option>Contextuality</option><option>Entropy</option><option>Memory</option><option>Optimization</option><option>Storage</option></select></label>
+</form>
+<div class="tally" role="status">19 results</div>
+<ol>
+<li data-topic="Entropy" data-terms="graph-minor-pair-entropy Complete excluded-minor classification of pairwise entropy on all finite simple graphs Publication.GraphMinorPairEntropy.Proof GraphMinorPairEntropy.result Oli2026GraphMinorEntropy GraphMinorPairEntropy.statement For finite simple graphs, the projected Shannon constraints describe the closure of vertex and edge entropies exactly when there is no K₅, W₅ or Prism⁺ minor. Adding the diagonal 0–4 to the triangular prism exposes a violation of one unit."><a href="graph-minor-pair-entropy/">
+<span class="label">Entropy</span><span><strong>One edge changes the answer</strong>
+<small>Complete excluded-minor classification of pairwise entropy on all finite simple graphs</small></span><span aria-hidden="true">↗</span></a></li>
+<li data-topic="Memory" data-terms="chronological-replay-memory Exact memory for chronological replay Publication.ChronologicalReplayProof ChronologicalReplay.Depth.result Oli2026ReplayMemory ChronologicalReplay.Depth.statement At amplitude 2/7, two reflections followed by a half-turn need three states. Put the half-turn between them and matching the entire joint law requires four. The decision rule covers every finite schedule for amplitudes in (0, 1/2]."><a href="chronological-replay-memory/">
+<span class="label">Memory</span><span><strong>When does replay need a fourth state?</strong>
+<small>Exact memory for chronological replay</small></span><span aria-hidden="true">↗</span></a></li>
+<li data-topic="Combinatorics" data-terms="latin-witness-capacity Exact Latin-square query capacity from order three Publication.LatinProof latinCapacity Oli2026LatinQueries LatinSpec.statement In a complete Latin square of order at least three, the maximum is seven if the square can be relabeled as an abelian group table and eight otherwise. Each cell goes to the first query that accepts it."><a href="latin-witness-capacity/">
+<span class="label">Combinatorics</span><span><strong>Seven productive queries or eight?</strong>
+<small>Exact Latin-square query capacity from order three</small></span><span aria-hidden="true">↗</span></a></li>
+<li data-topic="Entropy" data-terms="simplicial-marginal-entropy Complete excluded-minor classification of Shannon-tight marginal scenarios for all finite simplicial complexes Publication.SimplicialMarginalEntropy.Proof SimplicialMarginalEntropy.result Oli2026SimplicialEntropy SimplicialMarginalEntropy.statement For finite downward-closed observation families, five forbidden simplicial minors characterize equality between projected Shannon polymatroids and the closure of achievable entropies. A filled triangle on a four-wheel can change the answer."><a href="simplicial-marginal-entropy/">
+<span class="label">Entropy</span><span><strong>When observers report larger groups</strong>
+<small>Complete excluded-minor classification of Shannon-tight marginal scenarios for all finite simplicial complexes</small></span><span aria-hidden="true">↗</span></a></li>
+<li data-topic="Entropy" data-terms="chordal-pair-entropy Exact forbidden-subgraph characterization of pairwise entropy on chordal graphs Publication.ChordalPairEntropy.Proof ChordalPairEntropy.result Oli2026ChordalEntropy ChordalPairEntropy.statement On finite chordal graphs, projected Shannon constraints describe the closure of pairwise and individual entropies exactly when neither K₅ nor H₆ occurs as an induced subgraph."><a href="chordal-pair-entropy/">
+<span class="label">Entropy</span><span><strong>Two obstructions in chordal graphs</strong>
+<small>Exact forbidden-subgraph characterization of pairwise entropy on chordal graphs</small></span><span aria-hidden="true">↗</span></a></li>
+<li data-topic="Contextuality" data-terms="cech-cohomology-stabilization Finite stabilization, exact depth-0 obstruction, and intersection-graph separation for iterated Cech contextuality Publication.CechCohomologyStabilization.Proof CechCohomologyStabilization.result Oli2026CechStabilization CechCohomologyStabilization.statement With m contexts over a nontrivial commutative ring, the strong test and the local test under the IsLC hypothesis stabilize by depth m − 1. Cycles attain the bound for m ≥ 3."><a href="cech-cohomology-stabilization/">
+<span class="label">Contextuality</span><span><strong>When can the iterated Čech test stop?</strong>
+<small>Finite stabilization, exact depth-0 obstruction, and intersection-graph separation for iterated Cech contextuality</small></span><span aria-hidden="true">↗</span></a></li>
+<li data-topic="Contextuality" data-terms="cech-cohomology-descent Cohomological descent, cyclic completeness, and site classification for iterated Cech contextuality Publication.CechCohomologyDescent.Proof CechCohomologyDescent.result Oli2026CechCohomology CechCohomologyDescent.statement Among connected finite simple graphs, precisely trees and simple cycles are complete for the iterated Čech test in the study. A diamond example with three outcomes escapes detection at every depth."><a href="cech-cohomology-descent/">
+<span class="label">Contextuality</span><span><strong>Which graph scenarios are complete?</strong>
+<small>Cohomological descent, cyclic completeness, and site classification for iterated Cech contextuality</small></span><span aria-hidden="true">↗</span></a></li>
+<li data-topic="Combinatorics" data-terms="alon-jaeger-tarsi-uniform Uniform exponential Alon-Jaeger-Tarsi bounds for all primes p &gt;= 5 Publication.AlonJaegerTarsiUniform.Proof AlonJaegerTarsiUniform.result Oli2026AJT AlonJaegerTarsiUniform.statement For primes p ≥ 5 and dimensions n ≤ 7 · 2^(p − 4) − 2, every invertible matrix over the prime field admits a vector avoiding prescribed coordinates both before and after multiplication. This covers dimension 54 over the field of seven elements."><a href="alon-jaeger-tarsi-uniform/">
+<span class="label">Combinatorics</span><span><strong>Avoiding forbidden coordinates</strong>
+<small>Uniform exponential Alon-Jaeger-Tarsi bounds for all primes p &gt;= 5</small></span><span aria-hidden="true">↗</span></a></li>
+<li data-topic="Combinatorics" data-terms="rota-copaving Rota&#x27;s Basis Conjecture for finite co-paving matroids with disjoint bases Publication.RotaCopaving.Proof RotaCopaving.result Oli2026RotaCopaving RotaCopaving.statement In a finite co-paving matroid of rank n, arrange n disjoint bases into rows so that every column is a basis. Yan-cheng Lin’s earlier theorem also permits overlapping bases. This is a counting proof of the disjoint case."><a href="rota-copaving/">
+<span class="label">Combinatorics</span><span><strong>Rearranging disjoint bases</strong>
+<small>Rota&#x27;s Basis Conjecture for finite co-paving matroids with disjoint bases</small></span><span aria-hidden="true">↗</span></a></li>
+<li data-topic="Storage" data-terms="odd-folded-cube-uniform Dimension-uniform storage upper bound on odd folded cubes Publication.OddFoldedCubeUniform.Proof OddFoldedCubeUniform.result Oli2026OddFoldedCubes OddFoldedCubeUniform.statement The bound applies to odd folded cubes of dimension at least three. In dimension eleven it gives 572 units, compared with the 638-unit vertex-cover bound. See the subsequent resolution for later work."><a href="odd-folded-cube-uniform/">
+<span class="label">Storage</span><span><strong>An upper bound across odd dimensions</strong>
+<small>Dimension-uniform storage upper bound on odd folded cubes</small></span><span aria-hidden="true">↗</span></a></li>
+<li data-topic="Storage" data-terms="folded-cube-storage Shannon storage upper bound of ten on the folded 5-cube Publication.FoldedCubeStorage.Proof FoldedCubeStorage.result Oli2026FoldedFive FoldedCubeStorage.statement On the folded 5-cube, every vertex can recover its symbol from five neighbors. The Shannon upper bound is ten when each vertex stores at most one unit. A known binary code attains it."><a href="folded-cube-storage/">
+<span class="label">Storage</span><span><strong>Ten units on sixteen vertices</strong>
+<small>Shannon storage upper bound of ten on the folded 5-cube</small></span><span aria-hidden="true">↗</span></a></li>
+<li data-topic="Storage" data-terms="recovery-entropy-certificates One-cross recovery entropy and four native graph bounds Publication.RecoveryEntropy.Proof RecoveryEntropy.result Oli2026RecoveryEntropy RecoveryEntropy.statement One submodular inequality combines overlapping recovery sets. On the folded 5-cube, a nine-unit set and one additional unit suffice to bound total entropy by ten."><a href="recovery-entropy-certificates/">
+<span class="label">Storage</span><span><strong>Bounding storage with overlapping sets</strong>
+<small>One-cross recovery entropy and four native graph bounds</small></span><span aria-hidden="true">↗</span></a></li>
+<li data-topic="Optimization" data-terms="two-assigned-ring-repair Exact repair for two assigned rings Publication.RingProof twoRingRepair Oli2026RingRepair RingSpec.statement Swapping successors turns one eight-station cycle into two assigned rings. Grouped labels AAAABBBB need one swap, while alternating labels ABABABAB need five. The theorem gives feasibility and joint optimality under protected slots."><a href="two-assigned-ring-repair/">
+<span class="label">Optimization</span><span><strong>Repairing two rings of stations</strong>
+<small>Exact repair for two assigned rings</small></span><span aria-hidden="true">↗</span></a></li>
+<li data-topic="Memory" data-terms="finite-shared-state-replay Exact joint replay with finite shared state Publication.ReplayProof ReplaySpec.result Oli2026SharedState ReplaySpec.statement Two readers share a finite state and use independent random tapes. The result gives the best total variation error for reproducing two identical copies of a uniform label under the stated state budget."><a href="finite-shared-state-replay/">
+<span class="label">Memory</span><span><strong>Two readers sharing limited memory</strong>
+<small>Exact joint replay with finite shared state</small></span><span aria-hidden="true">↗</span></a></li>
+<li data-topic="Optimization" data-terms="passive-force-calibration Sharp deterministic force-probe count for a passive resistance Publication.CalibrationProof CalibrationSpec.result Oli2026Calibration CalibrationSpec.statement With the clamp readings in this model, n − 1 released force probes are necessary in the deterministic worst case and sufficient in dimension n ≥ 1. Two four-coordinate devices agree until the third probe."><a href="passive-force-calibration/">
+<span class="label">Optimization</span><span><strong>How many probes identify a resistance?</strong>
+<small>Sharp deterministic force-probe count for a passive resistance</small></span><span aria-hidden="true">↗</span></a></li>
+<li data-topic="Optimization" data-terms="phase-quotient-obstruction Exact reachability obstructions for optional phase identifications Publication.PhaseQuotient.Proof Emergent.RepresentationObstruction.result Oli2026PhaseStates Emergent.RepresentationObstruction.statement Label the extra edges created by each identification. Reachability is preserved exactly when every obstruction contains a disabled label. The conclusion applies to the specified identification model."><a href="phase-quotient-obstruction/">
+<span class="label">Optimization</span><span><strong>Merging phase states without creating paths</strong>
+<small>Exact reachability obstructions for optional phase identifications</small></span><span aria-hidden="true">↗</span></a></li>
+<li data-topic="Optimization" data-terms="structural-rounding Sharp rational 4/3 shared-role rounding and exact native transports Publication.StructuralRounding.Proof StructuralRounding.result Oli2026Rounding StructuralRounding.statement When two pivots share an owner, both use the same deletion decision. A common random threshold gives sharp 4/3 rounding for the rational relaxation in the study."><a href="structural-rounding/">
+<span class="label">Optimization</span><span><strong>Sharing a repair decision across pivots</strong>
+<small>Sharp rational 4/3 shared-role rounding and exact native transports</small></span><span aria-hidden="true">↗</span></a></li>
+<li data-topic="Combinatorics" data-terms="symmetric-parity-fiber Exact diagonal-fiber rank equivalence for native binary symmetric parity Publication.SymmetricParityFiber.Proof Emergent.SymmetricRank.nativeDiagonalFiberRankEquality_proved Oli2026ParityRank Emergent.SymmetricRank.NativeDiagonalFiberRankEquality An invertible change of coordinates expresses the binary rank of the symmetric full-parity matrix as the rank of a diagonal-fiber matrix at every dimension."><a href="symmetric-parity-fiber/">
+<span class="label">Combinatorics</span><span><strong>Changing coordinates without changing rank</strong>
+<small>Exact diagonal-fiber rank equivalence for native binary symmetric parity</small></span><span aria-hidden="true">↗</span></a></li>
+<li data-topic="Combinatorics" data-terms="native-five-halves-obstruction A whole-word obstruction for the native five-halves sum-deletion chart Publication.NativeFiveHalves.Proof Emergent.BoundedFanIn.FiveHalvesCertificate.sumDeletionFiveHalvesNoNOutputs_proved Oli2026SumDeletion Emergent.BoundedFanIn.SumDeletionFiveHalvesNoNOutputs For the sum-deletion graph in dimension n ≥ 2, n circular targets of ratio at most 5/2 cannot encode the allowed words with the required separation if one target has strictly smaller ratio."><a href="native-five-halves-obstruction/">
+<span class="label">Combinatorics</span><span><strong>A limit on circular encodings</strong>
+<small>A whole-word obstruction for the native five-halves sum-deletion chart</small></span><span aria-hidden="true">↗</span></a></li></ol></section>
+<aside><h2>Beyond the library</h2>
+<p><a href="https://github.com/skishore23/Oli-Research/tree/main/studies">All studies</a> · <a href="https://github.com/skishore23/Oli-Research/tree/main/conjectures">Open questions and dossiers</a> · <a href="https://github.com/skishore23/Oli-Research/tree/main/contributions">Library contributions</a></p></aside>
+</main>
+<footer><p>Oli is an AI-assisted mathematics project. Lean checks the formal proofs. Scope audits are automated AI assessments. Human peer review and priority remain open unless documented.</p>
+<nav><a href="https://github.com/skishore23/Oli-Research/blob/main/formal/CONTRIBUTING.md">Verification</a><a href="https://github.com/skishore23/Oli-Research/blob/main/CITING.md">Citation guide</a><a href="https://github.com/skishore23/Oli-Research/blob/main/archive/README.md">Corrections</a><a href="https://github.com/skishore23/Oli-Research/issues">Report an issue</a></nav></footer>
+</body>
+</html>

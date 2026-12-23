@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 256" width="700" height="256" role="img" aria-labelledby="title desc">
+<title id="title">One extra pair changes the answer</title>
+<desc id="desc">The left graph has two triangles joined by three edges. The right adds edge 0–4 across a rectangular face. Only on the left do the Shannon constraints suffice up to closure.</desc>
+<defs>
+ <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r=".8" fill="#1e6757" opacity=".24"/></pattern>
+ <g id="shape" stroke="#155746" stroke-width="2.8" stroke-linejoin="round">
+  <path d="M-101 77 0 17 101 77Z M-101 164 0 104 101 164Z" fill="#c3e0d1" fill-opacity=".56"/>
+  <path d="M-101 77V164 M101 77V164 M0 17V104" fill="none"/>
+ </g>
+ <g id="nodes" fill="#143e34">
+  <circle cx="-101" cy="77" r="6"/><circle cx="101" cy="77" r="6"/><circle cy="17" r="6"/>
+  <circle cx="-101" cy="164" r="6"/><circle cx="101" cy="164" r="6"/><circle cy="104" r="6"/>
+  <g font-family="monospace" font-size="17" text-anchor="middle">
+   <text x="-119" y="82">0</text><text x="119" y="82">1</text><text x="19" y="22">2</text>
+   <text x="-119" y="170">3</text><text x="119" y="170">4</text><text x="15" y="99">5</text>
+  </g>
+ </g>
+</defs>
+<rect width="700" height="256" rx="10" fill="#f2f5ed"/><rect width="700" height="256" rx="10" fill="url(#grid)"/>
+<path d="M350 22V234" stroke="#c1d1c6"/>
+<g transform="translate(175 18)"><use href="#shape"/><use href="#nodes"/></g>
+<g transform="translate(525 18)"><use href="#shape"/><path d="M-101 77 101 164" stroke="#c04921" stroke-width="5"/><use href="#nodes"/></g>
+<g fill="#143e34" font-family="sans-serif" font-weight="600" font-size="19" text-anchor="middle">
+ <text x="175" y="225">Prism · 9 pairs</text><text x="525" y="225">Prism + diagonal · 10 pairs</text>
+</g></svg>

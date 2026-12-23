@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exact joint replay with finite shared state · Oli Research</title>
+<meta name="description" content="Two readers share a finite state and use independent random tapes. The result gives the best total variation error for reproducing two identical copies of a uniform label under the stated state budget.">
+<link rel="canonical" href="https://skishore23.github.io/Oli-Research/finite-shared-state-replay/">
+<meta property="og:title" content="Exact joint replay with finite shared state · Oli Research">
+<meta property="og:description" content="Two readers share a finite state and use independent random tapes. The result gives the best total variation error for reproducing two identical copies of a uniform label under the stated state budget.">
+<meta property="og:url" content="https://skishore23.github.io/Oli-Research/finite-shared-state-replay/">
+<link rel="stylesheet" href="../style.css">
+<script defer src="../library.js"></script>
+</head>
+<body>
+<header><a class="brand" href="../"><span aria-hidden="true">∴</span> Oli Research</a>
+<nav><a href="../#library">Library</a><a href="https://github.com/skishore23/Oli-Research/blob/main/REUSE.md">External uses</a><a href="https://github.com/skishore23/Oli-Research">GitHub ↗</a></nav></header>
+<main>
+<article>
+<a href="../#library">← All theorems</a>
+<div class="label">Memory &nbsp; / &nbsp; Lean 4</div>
+<h1>Two readers sharing limited memory</h1>
+<p class="intro">Two readers share a finite state and use independent random tapes. The result gives the best total variation error for reproducing two identical copies of a uniform label under the stated state budget.</p><h2>Read the result</h2>
+<p><a href="https://github.com/skishore23/Oli-Research/blob/main/studies/finite-shared-state-replay/README.md">Exact joint replay with finite shared state ↗</a></p>
+<nav><a href="https://github.com/skishore23/Oli-Research/blob/main/formal/Publication/ReplaySpec.lean">Exact statement</a>
+<a href="https://github.com/skishore23/Oli-Research/blob/main/formal/Publication/ReplayProof.lean">Proof source</a>
+<a href="https://github.com/skishore23/Oli-Research/blob/main/formal/reviews/finite-shared-state-replay.json">Automated audit</a></nav>
+<h2>Use in Lean</h2>
+<p>From <code>formal/</code> in the <a href="https://github.com/skishore23/Oli-Research/blob/main/LEAN.md#first-example">prepared checkout</a>, run this command to build the proof and check the example.</p>
+<div class="block"><button hidden type="button" aria-label="Copy shell command">Copy</button><pre><code>lake build Publication.ReplayProof &amp;&amp; lake env lean --stdin &lt;&lt;&#x27;LEAN&#x27;
+import Publication.ReplayProof
+
+#check ReplaySpec.result
+example : ReplaySpec.statement := ReplaySpec.result
+LEAN</code></pre></div>
+<h2 id="cite">Cite this study</h2>
+<p>This entry cites a fixed revision. If you used another version, update the revision and URL. <a href="https://github.com/skishore23/Oli-Research/blob/main/CITING.md">Check attribution</a></p>
+<div class="block"><button hidden type="button" aria-label="Copy BibTeX">Copy</button><pre><code>@misc{Oli2026SharedState,
+  author = {{Oli Project}},
+  title = {{Exact joint replay with finite shared state}},
+  year = {2026},
+  note = {Lean 4 proof, Oli Research, revision 18b475cb0dae},
+  url = {https://github.com/skishore23/Oli-Research/blob/18b475cb0daeec1d6cf70288da93eea0e3965b09/studies/finite-shared-state-replay/README.md}
+}</code></pre></div>
+</article>
+</main>
+<footer><p>Oli is an AI-assisted mathematics project. Lean checks the formal proofs. Scope audits are automated AI assessments. Human peer review and priority remain open unless documented.</p>
+<nav><a href="https://github.com/skishore23/Oli-Research/blob/main/formal/CONTRIBUTING.md">Verification</a><a href="https://github.com/skishore23/Oli-Research/blob/main/CITING.md">Citation guide</a><a href="https://github.com/skishore23/Oli-Research/blob/main/archive/README.md">Corrections</a><a href="https://github.com/skishore23/Oli-Research/issues">Report an issue</a></nav></footer>
+</body>
+</html>
