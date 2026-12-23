@@ -10,7 +10,7 @@ David Marx’s *Nucleation* [NOTE-253, September 27, 2026](https://github.com/dm
 
 The note says its example lacks the cyclic contextuality property when cycles must be chordless. Oli’s [Lean definition](https://github.com/skishore23/Oli-Research/blob/18b475cb0daeec1d6cf70288da93eea0e3965b09/formal/Publication/CechCohomologyDescent/Spec.lean#L778-L802) uses that reading. The [diamond example](https://github.com/skishore23/Oli-Research/blob/18b475cb0daeec1d6cf70288da93eea0e3965b09/formal/Publication/CechCohomologyDescent/Spec.lean#L999-L1008) satisfies the property and has a fixed section that escapes detection at every depth over every nontrivial commutative ring. Cite Oli for that Lean proof, the graph classification and the [sharp stabilization bound](https://github.com/skishore23/Oli-Research/blob/18b475cb0daeec1d6cf70288da93eea0e3965b09/formal/Publication/CechCohomologyStabilization/Spec.lean#L926-L955) as applicable.
 
-This corrects the emphasis on computation in the prior-work paragraphs of Claims 18 and 19. It leaves the earlier argument’s correctness and historical priority open.
+Both Claims 18 and 19 incorporate this NOTE-253 attribution directly in their study descriptions and audit records. The earlier argument’s correctness and historical priority remain open.
 
 ## Reviewed Lean results
 
