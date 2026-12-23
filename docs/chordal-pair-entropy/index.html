@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exact forbidden-subgraph characterization of pairwise entropy on chordal graphs · Oli Research</title>
+<meta name="description" content="On finite chordal graphs, projected Shannon constraints describe the closure of pairwise and individual entropies exactly when neither K₅ nor H₆ occurs as an induced subgraph.">
+<link rel="canonical" href="https://skishore23.github.io/Oli-Research/chordal-pair-entropy/">
+<meta property="og:title" content="Exact forbidden-subgraph characterization of pairwise entropy on chordal graphs · Oli Research">
+<meta property="og:description" content="On finite chordal graphs, projected Shannon constraints describe the closure of pairwise and individual entropies exactly when neither K₅ nor H₆ occurs as an induced subgraph.">
+<meta property="og:url" content="https://skishore23.github.io/Oli-Research/chordal-pair-entropy/">
+<link rel="stylesheet" href="../style.css">
+<script defer src="../library.js"></script>
+</head>
+<body>
+<header><a class="brand" href="../"><span aria-hidden="true">∴</span> Oli Research</a>
+<nav><a href="../#library">Library</a><a href="https://github.com/skishore23/Oli-Research/blob/main/REUSE.md">External uses</a><a href="https://github.com/skishore23/Oli-Research">GitHub ↗</a></nav></header>
+<main>
+<article>
+<a href="../#library">← All theorems</a>
+<div class="label">Entropy &nbsp; / &nbsp; Lean 4</div>
+<h1>Two obstructions in chordal graphs</h1>
+<p class="intro">On finite chordal graphs, projected Shannon constraints describe the closure of pairwise and individual entropies exactly when neither K₅ nor H₆ occurs as an induced subgraph.</p><p><a href="https://github.com/skishore23/Oli-Research/blob/main/REUSE.md#adapted-proofs-and-tests">How CSLib Frontier adapted the entropy argument</a></p><h2>Read the result</h2>
+<p><a href="https://github.com/skishore23/Oli-Research/blob/main/studies/chordal-pair-entropy/README.md">Exact forbidden-subgraph characterization of pairwise entropy on chordal graphs ↗</a></p>
+<nav><a href="https://github.com/skishore23/Oli-Research/blob/main/formal/Publication/ChordalPairEntropy/Spec.lean">Exact statement</a>
+<a href="https://github.com/skishore23/Oli-Research/blob/main/formal/Publication/ChordalPairEntropy/Proof.lean">Proof source</a>
+<a href="https://github.com/skishore23/Oli-Research/blob/main/formal/reviews/chordal-pair-entropy.json">Automated audit</a></nav>
+<h2>Use in Lean</h2>
+<p>From <code>formal/</code> in the <a href="https://github.com/skishore23/Oli-Research/blob/main/LEAN.md#first-example">prepared checkout</a>, run this command to build the proof and check the example.</p>
+<div class="block"><button hidden type="button" aria-label="Copy shell command">Copy</button><pre><code>lake build Publication.ChordalPairEntropy.Proof &amp;&amp; lake env lean --stdin &lt;&lt;&#x27;LEAN&#x27;
+import Publication.ChordalPairEntropy.Proof
+
+#check ChordalPairEntropy.result
+example : ChordalPairEntropy.statement := ChordalPairEntropy.result
+
+#check ChordalPairEntropy.not_eq_of_hasInducedK5
+LEAN</code></pre></div>
+<h2 id="cite">Cite this study</h2>
+<p>This entry cites a fixed revision. If you used another version, update the revision and URL. <a href="https://github.com/skishore23/Oli-Research/blob/main/CITING.md">Check attribution</a></p>
+<div class="block"><button hidden type="button" aria-label="Copy BibTeX">Copy</button><pre><code>@misc{Oli2026ChordalEntropy,
+  author = {{Oli Project}},
+  title = {{Exact forbidden-subgraph characterization of pairwise entropy on chordal graphs}},
+  year = {2026},
+  note = {Lean 4 proof, Oli Research, revision 18b475cb0dae},
+  url = {https://github.com/skishore23/Oli-Research/blob/18b475cb0daeec1d6cf70288da93eea0e3965b09/studies/chordal-pair-entropy/README.md}
+}</code></pre></div>
+</article>
+</main>
+<footer><p>Oli is an AI-assisted mathematics project. Lean checks the formal proofs. Scope audits are automated AI assessments. Human peer review and priority remain open unless documented.</p>
+<nav><a href="https://github.com/skishore23/Oli-Research/blob/main/formal/CONTRIBUTING.md">Verification</a><a href="https://github.com/skishore23/Oli-Research/blob/main/CITING.md">Citation guide</a><a href="https://github.com/skishore23/Oli-Research/blob/main/archive/README.md">Corrections</a><a href="https://github.com/skishore23/Oli-Research/issues">Report an issue</a></nav></footer>
+</body>
+</html>

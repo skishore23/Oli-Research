@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One-cross recovery entropy and four native graph bounds · Oli Research</title>
+<meta name="description" content="One submodular inequality combines overlapping recovery sets. On the folded 5-cube, a nine-unit set and one additional unit suffice to bound total entropy by ten.">
+<link rel="canonical" href="https://skishore23.github.io/Oli-Research/recovery-entropy-certificates/">
+<meta property="og:title" content="One-cross recovery entropy and four native graph bounds · Oli Research">
+<meta property="og:description" content="One submodular inequality combines overlapping recovery sets. On the folded 5-cube, a nine-unit set and one additional unit suffice to bound total entropy by ten.">
+<meta property="og:url" content="https://skishore23.github.io/Oli-Research/recovery-entropy-certificates/">
+<link rel="stylesheet" href="../style.css">
+<script defer src="../library.js"></script>
+</head>
+<body>
+<header><a class="brand" href="../"><span aria-hidden="true">∴</span> Oli Research</a>
+<nav><a href="../#library">Library</a><a href="https://github.com/skishore23/Oli-Research/blob/main/REUSE.md">External uses</a><a href="https://github.com/skishore23/Oli-Research">GitHub ↗</a></nav></header>
+<main>
+<article>
+<a href="../#library">← All theorems</a>
+<div class="label">Storage &nbsp; / &nbsp; Lean 4</div>
+<h1>Bounding storage with overlapping sets</h1>
+<p class="intro">One submodular inequality combines overlapping recovery sets. On the folded 5-cube, a nine-unit set and one additional unit suffice to bound total entropy by ten.</p><h2>Read the result</h2>
+<p><a href="https://github.com/skishore23/Oli-Research/blob/main/studies/recovery-entropy-certificates/README.md">One-cross recovery entropy and four native graph bounds ↗</a></p>
+<nav><a href="https://github.com/skishore23/Oli-Research/blob/main/formal/Publication/RecoveryEntropy/Spec.lean">Exact statement</a>
+<a href="https://github.com/skishore23/Oli-Research/blob/main/formal/Publication/RecoveryEntropy/Proof.lean">Proof source</a>
+<a href="https://github.com/skishore23/Oli-Research/blob/main/formal/reviews/recovery-entropy-certificates.json">Automated audit</a></nav>
+<h2>Use in Lean</h2>
+<p>From <code>formal/</code> in the <a href="https://github.com/skishore23/Oli-Research/blob/main/LEAN.md#first-example">prepared checkout</a>, run this command to build the proof and check the example.</p>
+<div class="block"><button hidden type="button" aria-label="Copy shell command">Copy</button><pre><code>lake build Publication.RecoveryEntropy.Proof &amp;&amp; lake env lean --stdin &lt;&lt;&#x27;LEAN&#x27;
+import Publication.RecoveryEntropy.Proof
+
+#check RecoveryEntropy.result
+example : RecoveryEntropy.statement := RecoveryEntropy.result
+LEAN</code></pre></div>
+<h2 id="cite">Cite this study</h2>
+<p>This entry cites a fixed revision. If you used another version, update the revision and URL. <a href="https://github.com/skishore23/Oli-Research/blob/main/CITING.md">Check attribution</a></p>
+<div class="block"><button hidden type="button" aria-label="Copy BibTeX">Copy</button><pre><code>@misc{Oli2026RecoveryEntropy,
+  author = {{Oli Project}},
+  title = {{One submodular inequality for recoverable information}},
+  year = {2026},
+  note = {Lean 4 proof, Oli Research, revision 18b475cb0dae},
+  url = {https://github.com/skishore23/Oli-Research/blob/18b475cb0daeec1d6cf70288da93eea0e3965b09/studies/recovery-entropy-certificates/README.md}
+}</code></pre></div>
+</article>
+</main>
+<footer><p>Oli is an AI-assisted mathematics project. Lean checks the formal proofs. Scope audits are automated AI assessments. Human peer review and priority remain open unless documented.</p>
+<nav><a href="https://github.com/skishore23/Oli-Research/blob/main/formal/CONTRIBUTING.md">Verification</a><a href="https://github.com/skishore23/Oli-Research/blob/main/CITING.md">Citation guide</a><a href="https://github.com/skishore23/Oli-Research/blob/main/archive/README.md">Corrections</a><a href="https://github.com/skishore23/Oli-Research/issues">Report an issue</a></nav></footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cohomological descent, cyclic completeness, and site classification for iterated Cech contextuality · Oli Research</title>
+<meta name="description" content="Among connected finite simple graphs, precisely trees and simple cycles are complete for the iterated Čech test in the study. A diamond example with three outcomes escapes detection at every depth.">
+<link rel="canonical" href="https://skishore23.github.io/Oli-Research/cech-cohomology-descent/">
+<meta property="og:title" content="Cohomological descent, cyclic completeness, and site classification for iterated Cech contextuality · Oli Research">
+<meta property="og:description" content="Among connected finite simple graphs, precisely trees and simple cycles are complete for the iterated Čech test in the study. A diamond example with three outcomes escapes detection at every depth.">
+<meta property="og:url" content="https://skishore23.github.io/Oli-Research/cech-cohomology-descent/">
+<link rel="stylesheet" href="../style.css">
+<script defer src="../library.js"></script>
+</head>
+<body>
+<header><a class="brand" href="../"><span aria-hidden="true">∴</span> Oli Research</a>
+<nav><a href="../#library">Library</a><a href="https://github.com/skishore23/Oli-Research/blob/main/REUSE.md">External uses</a><a href="https://github.com/skishore23/Oli-Research">GitHub ↗</a></nav></header>
+<main>
+<article>
+<a href="../#library">← All theorems</a>
+<div class="label">Contextuality &nbsp; / &nbsp; Lean 4</div>
+<h1>Which graph scenarios are complete?</h1>
+<p class="intro">Among connected finite simple graphs, precisely trees and simple cycles are complete for the iterated Čech test in the study. A diamond example with three outcomes escapes detection at every depth.</p><p>David Marx’s NOTE-253 gives an earlier all-depth argument. <a href="https://github.com/skishore23/Oli-Research/blob/main/CITING.md#earlier-work-on-the-iterated-test">Attribution correction and scope</a></p><h2>Read the result</h2>
+<p><a href="https://github.com/skishore23/Oli-Research/blob/main/studies/cech-cohomology-descent/README.md">Cohomological descent, cyclic completeness, and site classification for iterated Cech contextuality ↗</a></p>
+<nav><a href="https://github.com/skishore23/Oli-Research/blob/main/formal/Publication/CechCohomologyDescent/Spec.lean">Exact statement</a>
+<a href="https://github.com/skishore23/Oli-Research/blob/main/formal/Publication/CechCohomologyDescent/Proof.lean">Proof source</a>
+<a href="https://github.com/skishore23/Oli-Research/blob/main/formal/reviews/cech-cohomology-descent.json">Automated audit</a></nav>
+<h2>Use in Lean</h2>
+<p>From <code>formal/</code> in the <a href="https://github.com/skishore23/Oli-Research/blob/main/LEAN.md#first-example">prepared checkout</a>, run this command to build the proof and check the example.</p>
+<div class="block"><button hidden type="button" aria-label="Copy shell command">Copy</button><pre><code>lake build Publication.CechCohomologyDescent.Proof &amp;&amp; lake env lean --stdin &lt;&lt;&#x27;LEAN&#x27;
+import Publication.CechCohomologyDescent.Proof
+
+#check CechCohomologyDescent.result
+example : CechCohomologyDescent.statement := CechCohomologyDescent.result
+LEAN</code></pre></div>
+<h2 id="cite">Cite this study</h2>
+<p>This entry cites a fixed revision. If you used another version, update the revision and URL. <a href="https://github.com/skishore23/Oli-Research/blob/main/CITING.md">Check attribution</a></p>
+<div class="block"><button hidden type="button" aria-label="Copy BibTeX">Copy</button><pre><code>@misc{Oli2026CechCohomology,
+  author = {{Oli Project}},
+  title = {{Cohomological descent, cyclic completeness, and site classification for iterated \v{C}ech contextuality}},
+  year = {2026},
+  note = {Lean 4 proof, Oli Research, revision 18b475cb0dae},
+  url = {https://github.com/skishore23/Oli-Research/blob/18b475cb0daeec1d6cf70288da93eea0e3965b09/studies/cech-cohomology-descent/README.md}
+}</code></pre></div>
+</article>
+</main>
+<footer><p>Oli is an AI-assisted mathematics project. Lean checks the formal proofs. Scope audits are automated AI assessments. Human peer review and priority remain open unless documented.</p>
+<nav><a href="https://github.com/skishore23/Oli-Research/blob/main/formal/CONTRIBUTING.md">Verification</a><a href="https://github.com/skishore23/Oli-Research/blob/main/CITING.md">Citation guide</a><a href="https://github.com/skishore23/Oli-Research/blob/main/archive/README.md">Corrections</a><a href="https://github.com/skishore23/Oli-Research/issues">Report an issue</a></nav></footer>
+</body>
+</html>

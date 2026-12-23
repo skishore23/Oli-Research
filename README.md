@@ -1,28 +1,46 @@
 # Oli Research
 
-Oli Research is the public record of Oli, an AI-assisted research system. Each study starts from a mathematical question and provides evidence readers can inspect or reproduce. The system itself is private.
+[Search the theorem library](https://skishore23.github.io/Oli-Research/) · [Use a proof in Lean](LEAN.md) · [Cite a result](CITING.md) · [External uses](REUSE.md)
 
-*Verification & review policy:* Every Lean claim in `formal/claims.json` is machine-checked by the Lean 4.36.0 kernel (plus separate `leanchecker` replay) using only Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`). Scope and significance records under `formal/reviews/` are **automated AI audits** (separate AI subagent or cross-model passes), **not** external human peer review; independent human specialist review and archival priority verification remain open unless explicitly noted.
+Oli is an AI-assisted mathematics project. Here you can read a worked example, inspect the exact statement in Lean 4 and reproduce the proof. The research system itself is private.
 
-**[49 studies](studies/README.md) · [19 Lean-checked claims](formal/README.md) · [20 research dossiers](conjectures/README.md) · [Cite a result](CITING.md) · [Corrections and archive](archive/README.md)**
+## What changes when six observers share one more measurement?
 
-## Featured results
+Each observer reports the entropy of their own data. Each connected pair also reports its joint entropy. Can the usual Shannon inequalities tell us which reports are possible, to arbitrary precision?
 
-**Čech attribution correction.** David Marx’s *Nucleation* [NOTE-253](https://github.com/dmarx/nucleation/blob/063bcaa62e668b0592b2933883a16c61a8e1fc4f/record/notes.d/NOTE-253.md#L141-L150) already gives an argument at every depth against Carù’s Conjecture 9.1. The depth-four limit in the two studies below applies only to the earlier computation. [How the examples differ and what to cite](CITING.md#earlier-work-on-the-iterated-test).
+![Two triangular prisms with vertices 0 through 5. The right graph adds the diagonal between 0 and 4.](docs/prism.svg)
 
-| Result | What it establishes | Evidence |
-| --- | --- | --- |
-| [Finite stabilization and depth-0 obstruction for iterated Čech contextuality](studies/cech-cohomology-stabilization/README.md) | Over **every** nontrivial commutative ring $R$, proves unconditional monotonicity (generalizing Carù Prop. 8.3) and universal finite stabilization at depth $|\mathcal{M}| - 1$ for both local (`IsCLCk`) and strong (`IsCSC`) iterated Čech contextuality, characterizes all-depth escape under `IsLC` via an exact depth-0 pure-basis non-path locus (`HasDepth0PureNonPathWitness`), proves $|\mathcal{M}| - 1$ is sharp for every $m \ge 3$ on $C_m$, and separates two 4-context hypergraphs with isomorphic intersection graphs ($K_4 - e$) where one is universally complete at $k = 0$ and the other escapes all depths. | [Reviewed Lean theorem](studies/cech-cohomology-stabilization/README.md#lean-checked-claim) and [proof structure](studies/cech-cohomology-stabilization/README.md#proof-structure). |
-| [Iterated Čech cohomology descent and site classification](studies/cech-cohomology-descent/README.md) | Proves universal ring-independent cyclic completeness (generalizing Carù Thm. 7.7 / thesis IV.32) over every nontrivial commutative ring $R$, categorical 0-cocycle lifting across joint models, a simultaneous refutation of Carù Prop. 8.2 / Thm. 8.4 (CCP) / Conj. 9.1 (thesis IV.34 / IV.36 / IV.41) on $K_4 - e$ at all depths $k \ge 0$, a complete two-way site classification for all connected finite simple graphs (complete iff tree or simple cycle), and the higher-dimensional sharpness witness $\mathcal{M}_{\mathrm{paw}}$ (complete at $k = 3$). | [Reviewed Lean theorem](studies/cech-cohomology-descent/README.md#lean-checked-claim) and [proof structure](studies/cech-cohomology-descent/README.md#proof-structure). |
-| [Complete excluded-minor classification of Shannon-tight marginal scenarios](studies/simplicial-marginal-entropy/README.md) | For **every** finite downward-closed marginal scenario $M$ of arbitrary dimension, the closure of observable Shannon entropies equals the projection of all Shannon polymatroids **if and only if** $M$ avoids all five simplicial minors $K_5$, $W_5$, $\mathrm{Prism}^+$, $W_4^+$, and $\mathcal{Z}_4$ (generalizing Claims #14 and #16 to all finite simplicial complexes). | [Reviewed Lean theorem](studies/simplicial-marginal-entropy/README.md#lean-checked-claim) and [proof structure](studies/simplicial-marginal-entropy/README.md#proof-structure). |
-| [Complete excluded-minor classification of pairwise entropy](studies/graph-minor-pair-entropy/README.md) | For **every** finite simple graph $G$, the closure of observable vertex-and-edge Shannon entropies equals the projection of all Shannon polymatroids **if and only if** $G$ has none of $K_5$, $W_5$, or $\mathrm{Prism}^+$ as a graph minor (generalizing Claim #14 from chordal graphs to all graphs). | [Reviewed Lean theorem](studies/graph-minor-pair-entropy/README.md#lean-checked-claim) and [proof structure](studies/graph-minor-pair-entropy/README.md#proof-structure). |
-| [A counting proof for co-paving matroids](studies/rota-copaving/README.md) | Given $n$ disjoint bases of a rank-$n$ finite co-paving matroid, permute each row so every column is a basis. [Yan-cheng Lin’s earlier theorem](studies/rota-copaving/README.md#prior-work-and-correction) also allows overlapping bases. | [Lean theorem](studies/rota-copaving/README.md#lean-checked-claim) and [proof summary](studies/rota-copaving/README.md#proof-summary). |
-| [Pairwise entropy on chordal graphs](studies/chordal-pair-entropy/README.md) | For every finite chordal graph $G$, the closure of observable vertex-and-edge Shannon entropies equals the projection of all Shannon polymatroids **if and only if** $G$ has neither $K_5$ nor $H_6$ as an induced subgraph (settling the chordal case of Fritz–Chaves §8, Question 3 in the closure formulation). | [Reviewed Lean theorem](studies/chordal-pair-entropy/README.md#lean-checked-claim) and [proof outline](studies/chordal-pair-entropy/README.md#proof-structure). |
-| [Uniform exponential Alon–Jaeger–Tarsi bounds](studies/alon-jaeger-tarsi-uniform/README.md) | For every prime $p \ge 5$ and every invertible $M \in \mathrm{GL}_n(\mathbb{F}_p)$ with $n \le 7 \cdot 2^{p-4} - 2$, the proof gives a nonzero modular two-basis product and inhomogeneous AJT. The coefficient bound covers dimensions through 12 at $p=5$ and 54 at $p=7$. | [Reviewed Lean theorem](studies/alon-jaeger-tarsi-uniform/README.md#lean-checked-claim) and [standalone manuscript](studies/alon-jaeger-tarsi-uniform/MANUSCRIPT.md). |
-| [Oli’s earlier bound for odd folded cubes](studies/odd-folded-cube-uniform/README.md) | Oli proved a storage upper bound for every odd dimension from 3 onward. In dimension 11 it lowered the bound from 638 to **572**. [Later resolution](conjectures/odd-folded-cube-storage/README.md). | [Reviewed Lean theorem for the earlier bound](studies/odd-folded-cube-uniform/README.md#lean-checked-claim) and [proof outline](studies/odd-folded-cube-uniform/README.md#proof-structure). |
-| [Berner–Juhász dense-set game](conjectures/topology-grand-challenge/BERNER-JUHASZ.md) | A construction in ZFC gives a countable space where **neither player has a winning strategy**, addressing a problem in *Open Problems in Topology II*. | [Lean proof and kernel replay](conjectures/topology-grand-challenge/VERIFICATION.md). Expert review and priority remain open. |
-| [Five-symbol shared relay](conjectures/shared-function-term-coding/EXACT-D5.md) | One table produces **401 distinct outputs** from 625 ordered inputs, improving on an earlier construction with 399. Two exhaustive searches establish the maximum. | [Witness and computational certificate](conjectures/shared-function-term-coding/reproduction/exact-five/). Outside replay and priority remain open. |
-| [Exact memory for chronological replay](studies/chronological-replay-memory/README.md) | Two schedules give the same final distribution. Replaying the full sequence takes **three hidden states for one and four for the other**. The classification covers every finite schedule in the model. | [Reviewed Lean theorem](studies/chronological-replay-memory/README.md#lean-checked-claim) and [executable decision rule](formal/Publication/ChronologicalReplay/DepthDecision.lean). |
+**Nine pairs.** On the left, every report that extends to a Shannon polymatroid can be approximated by data from a finite probability distribution.
+
+**Ten pairs.** Add the orange diagonal. Now some reports pass those same checks but violate an additional inequality. One explicit example scores **−1** where every finite distribution scores at least **0**.
+
+The [classification for every finite simple graph](studies/graph-minor-pair-entropy/README.md) gives exactly three forbidden minors. [See the witness](formal/Publication/GraphMinorPairEntropy/ForbiddenMinors.lean#L526-L626) · [Inspect the statement](formal/Publication/GraphMinorPairEntropy/Spec.lean) · [Try the Lean import](LEAN.md#graph-minor-pair-entropy)
+
+## Try a result
+
+With Python 3, reproduce the [passive resistance example](studies/passive-force-calibration/README.md) from the repository root. Two devices agree on their first two probes. The third distinguishes them.
+
+```sh
+python3 studies/passive-force-calibration/replay.py studies/passive-force-calibration/fixture.json
+```
+
+For a Lean example, [apply the Latin-square theorem](LEAN.md#first-example) to show why an addition table has exactly seven productive queries from order three onward. For downstream proof reuse, see how [CSLib Frontier adapted the five-variable entropy construction](REUSE.md#adapted-proofs-and-tests).
+
+## Explore the collection
+
+**[49 studies](studies/README.md) · [19 Lean-checked claims](formal/README.md) · [20 research dossiers](conjectures/README.md) · [Corrections and archive](archive/README.md)**
+
+- **Entropy.** Start with [chordal graphs](studies/chordal-pair-entropy/README.md), then allow [higher-order observations](studies/simplicial-marginal-entropy/README.md).
+- **Memory.** [Reorder three operations](studies/chronological-replay-memory/README.md) and the final distribution stays the same, yet replaying the sequence can require four states instead of three.
+- **Finite fields.** [Affine avoidance](studies/alon-jaeger-tarsi-uniform/README.md) covers all invertible matrices through dimension 12 over the field of five elements and 54 over the field of seven.
+- **Contextuality.** Explore [graph classification](studies/cech-cohomology-descent/README.md) and the [sharp stopping depth](studies/cech-cohomology-stabilization/README.md). **Attribution correction.** David Marx’s [NOTE-253](https://github.com/dmarx/nucleation/blob/063bcaa62e668b0592b2933883a16c61a8e1fc4f/record/notes.d/NOTE-253.md#L135-L150) already gives an all-depth argument. Only the computation stopped at depth four. [Earlier work and citation guidance](CITING.md#earlier-work-on-the-iterated-test)
+- **Matroids.** The [co-paving proof](studies/rota-copaving/README.md) treats disjoint bases. Yan-cheng Lin’s earlier theorem also allows overlap.
+- **Storage.** See [Oli’s upper bounds](studies/odd-folded-cube-uniform/README.md) and the [subsequent resolution](conjectures/odd-folded-cube-storage/README.md).
+- **Beyond the catalog.** Explore the [Berner–Juhász game](conjectures/topology-grand-challenge/BERNER-JUHASZ.md) and the [five-symbol relay search](conjectures/shared-function-term-coding/EXACT-D5.md). Their evidence and review status are recorded separately.
+
+## Verification and credit
+
+Every claim in [the formal manifest](formal/claims.json) passes a Lean 4.36.0 kernel check and separate replay with only `propext`, `Classical.choice` and `Quot.sound` allowed. [Scope and significance records](formal/reviews/) are automated AI audits. External human specialist review and historical priority remain open unless specifically documented.
 
 ## Contributions to Lean libraries
 
